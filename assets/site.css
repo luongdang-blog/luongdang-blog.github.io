@@ -21,6 +21,7 @@ img,svg{max-width:100%}
 /* Thanh menu chung */
 .nav{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:18px 0 4px}
 .brand{font:700 21px/1.1 "Playfair Display",Georgia,serif;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px}
+.brand .bt{display:flex;flex-direction:column;line-height:1.1}.brand small{font:500 13.5px/1.2 "Be Vietnam Pro",system-ui,sans-serif;color:var(--muted);letter-spacing:.03em;margin-top:4px}
 .brand b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--wine);color:var(--goldlt);font-size:16px}
 .nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 .nav ul{gap:12px}
