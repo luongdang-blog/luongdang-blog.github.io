@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The Sauce Pot No One May Scrape Dry · Level 1 · The Story</title><style>
+:root{--paper:#fdf8e1;--card:#fffdf3;--ink:#2f2a22;--ink2:#6a5f4e;--line:#e2d4a8;
+--wine:#7d2f2b;--moss:#55663a;--ochre:#a3702a;--stone:#3f5a6b;--plum:#5b3f63;--rose:#9b3d55;--brown:#6b4f2a;--teal:#2f6f6a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Times New Roman",Times,serif;font-size:18px;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px 40px}
+header.top{background:var(--wine);color:#fff8ec;padding:34px 18px 28px;text-align:center;position:relative}
+header.top .k{letter-spacing:.25em;font-size:13px;opacity:.85}
+header.top h1{margin:.15em 0 .05em;font-size:52px;font-weight:normal;letter-spacing:.02em}
+header.top .s{font-style:italic;font-size:21px;opacity:.92}
+header.top .t{margin-top:.8em;font-size:14px;opacity:.8}
+.sowhat{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:center;margin:30px 0 8px}
+.sowhat .big{font-size:23px;line-height:1.45}
+.sowhat .big b{color:var(--wine)}
+.sowhat ul{margin:.6em 0 0;padding-left:1.1em;color:var(--ink2);font-size:17px}
+.quote{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ochre);border-radius:8px;padding:16px 20px;font-style:italic;font-size:19px;color:var(--brown)}
+.quote small{display:block;font-style:normal;font-size:14px;color:var(--ink2);margin-top:.4em}
+h2.band{text-align:center;color:var(--wine);font-weight:normal;font-size:34px;margin:38px 0 4px;letter-spacing:.03em}
+h2.band span{display:block;font-size:17px;color:var(--ink2);font-style:italic;letter-spacing:0;margin-top:2px}
+.rule{width:120px;height:2px;background:var(--ochre);margin:12px auto 24px;opacity:.7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .hd{color:#fff;padding:10px 14px;font-size:20px;display:flex;align-items:center;gap:10px}
+.card .hd .n{font-size:15px;background:rgba(255,255,255,.22);border-radius:50%;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.card .ic{display:flex;justify-content:center;padding:14px 0 4px}
+.card .ic svg{width:230px;height:168px}
+.card .ess{text-align:center;font-style:italic;font-size:18px;padding:2px 16px 8px;line-height:1.4}
+.card ul{margin:0;padding:0 16px 0 34px;font-size:16.5px;flex:1}
+.card ul li{margin:.3em 0}
+.card .ap{margin:12px 14px 14px;padding:9px 12px;border-radius:7px;font-size:15.5px;line-height:1.4}
+.card .ap b{font-variant:small-caps;letter-spacing:.04em}
+.card .ch{font-size:13.5px;color:var(--ink2);padding:0 14px 12px;text-align:right}
+.card .ch a{color:inherit}
+.card.wide{grid-column:span 3;flex-direction:row}
+.wheel{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center}
+.wheel svg{width:100%;height:auto}
+.wheel .side{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px}
+.wheel .side h3{margin:0 0 .4em;color:var(--teal);font-weight:normal;font-size:23px}
+.wheel .side ol{margin:.3em 0 .6em;padding-left:1.3em}
+.wheel .side li{margin:.35em 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.three div{text-align:center;border-radius:8px;padding:9px 6px;font-size:15px;line-height:1.35;color:#fff}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lv{border-radius:10px;padding:16px 18px;border:1px solid var(--line);background:var(--card)}
+.lv .h{font-size:21px;margin-bottom:.15em}
+.lv .m{font-size:14px;color:var(--ink2);letter-spacing:.08em}
+.lv p{margin:.5em 0 0;font-size:16.5px}
+footer{text-align:center;color:var(--ink2);font-size:14px;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:820px){
+ header.top h1{font-size:38px}
+ .sowhat,.wheel{grid-template-columns:1fr}
+ .grid,.levels{grid-template-columns:1fr}
+ .card.wide{grid-column:auto;flex-direction:column}
+ h2.band{font-size:27px}
+}
+
+.story{max-width:740px;margin:0 auto}
+.story p{text-align:justify;margin:.7em 0;font-size:19px;line-height:1.7}
+.story .pre{font-style:italic;color:var(--ink2);text-align:center;font-size:17.5px;margin:26px auto 10px;max-width:640px}
+.leg{margin:46px 0 10px;text-align:center;scroll-margin-top:60px}
+.leg .no{display:inline-block;font-size:14px;letter-spacing:.2em;color:var(--ochre)}
+.leg h2{font-weight:normal;color:var(--wine);font-size:31px;margin:.15em 0 .05em}
+.leg .pl{font-variant:small-caps;letter-spacing:.12em;color:var(--ink2);font-size:16px}
+.leg .orn{color:var(--ochre);margin-top:6px}
+.story p.first::first-letter{float:left;font-size:3.4em;line-height:.85;margin:.06em .1em 0 0;color:var(--wine)}
+.story .say{font-style:italic}
+.note{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ochre);border-radius:8px;padding:12px 16px;margin:18px 0;font-size:17.5px;line-height:1.6}
+.keys{width:100%;border-collapse:collapse;font-size:16.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.keys th{background:var(--wine);color:#fff8ec;font-weight:normal;padding:9px 10px;text-align:left}
+.keys td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top}
+.keys td:first-child{white-space:nowrap;color:var(--ochre)}
+.keys a{color:var(--wine)}
+.keyintro{max-width:760px;margin:0 auto 16px;text-align:center}
+@media (max-width:640px){.leg,h2.band{scroll-margin-top:140px!important}.story p{font-size:18px;text-align:left}.leg h2{font-size:25px}.keys td:first-child{white-space:normal}}
+
+.tiernav{position:sticky;top:0;z-index:50;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;background:#5e2420;padding:7px 10px;font-size:15px}
+.tiernav a{color:#f8e6d8;text-decoration:none;padding:4px 12px;border-radius:16px;border:1px solid rgba(255,255,255,.25)}
+.tiernav a.on{background:#fff8ec;color:#7d2f2b}
+.card .ch a,.deep a,.lv .m a{color:inherit}
+a.lvlink{text-decoration:none;color:inherit;display:block}
+a.lvlink .lv:hover{box-shadow:0 3px 10px rgba(80,50,20,.18)}
+.more{display:block;text-align:right;font-size:14.5px;padding:0 14px 6px;color:var(--wine)}
+
+.tierbox{margin-top:20px}
+.tierbox .guide{font-size:17px;line-height:1.5;margin:0 0 14px;background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:12px 16px}
+.tierbox .guide .gt{display:block;font-weight:bold;color:#7d2f2b;margin-bottom:4px}
+.tierbox .guide b{color:#7d2f2b}
+a.btn3d{display:block;text-decoration:none;color:#fff8ec;text-align:center;margin:0 0 18px;padding:15px 16px 13px;border-radius:12px;
+ background:linear-gradient(180deg,#d04a40 0%,#ad3229 55%,#8e2620 100%);border:1px solid #6e1d18;
+ box-shadow:0 7px 0 #5e1c18,0 11px 18px rgba(60,20,15,.38),inset 0 2px 0 rgba(255,255,255,.35);
+ text-shadow:0 1px 1px rgba(0,0,0,.4);transition:transform .08s,box-shadow .08s;border-bottom:0}
+a.btn3d b{display:block;font-size:21px;letter-spacing:.03em;line-height:1.3}
+a.btn3d small{display:block;font-size:15.5px;opacity:.95;margin-top:2px}
+a.btn3d:hover{background:linear-gradient(180deg,#dc554a 0%,#b93a30 55%,#982b24 100%)}
+a.btn3d:active{transform:translateY(6px);box-shadow:0 1px 0 #5e1c18,0 3px 6px rgba(60,20,15,.3),inset 0 1px 0 rgba(255,255,255,.25)}
+a.btn3d.here{outline:4px solid #e0b43c;outline-offset:3px}
+.tierbox .guide{text-align:left}
+.sowhat{align-items:start!important}
+.kbadge.dark{background:#7d2f2b;color:#fff8ec;box-shadow:0 3px 0 #4a1a16}
+@media (max-width:640px){.kbadge{font-size:17px;padding:6px 14px}}
+.kbadge{display:inline-block;background:#f6d46b;color:#4a1a16;font-weight:bold;font-size:22px;letter-spacing:.08em;padding:7px 20px;border-radius:30px;box-shadow:0 3px 0 #b8902a;text-shadow:none;opacity:1!important}
+
+.toc-btn{position:fixed;top:58px;right:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:19px;letter-spacing:.06em;cursor:pointer;box-shadow:0 4px 14px rgba(150,20,20,.35)}
+.toc-btn:hover{background:#ef3434}
+.toc-btn .ic{font-size:1.35em;line-height:1}
+#drawer{position:fixed;top:0;right:0;height:100%;width:min(380px,88vw);background:#fffdf3;border-left:1px solid #e2d4a8;box-shadow:-6px 0 18px rgba(60,30,10,.15);transform:translateX(105%);transition:transform .28s ease;z-index:70;overflow-y:auto;padding:20px 22px 80px;font-size:17px}
+#drawer.open{transform:none}
+#drawer .dh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2d4a8;margin-bottom:10px}
+#drawer .dh b{font-weight:normal;color:#7d2f2b;font-size:1.25em}
+#drawer .x{border:0;background:none;font-size:1.7em;cursor:pointer;color:#6a5f4e}
+#drawer ol{margin:.3em 0;padding-left:0;list-style:none}#drawer li{margin:.4em 0}
+#drawer ol ol{padding-left:1.1em;font-size:.95em}
+#drawer a{color:#2f2a22;text-decoration:none;border-bottom:1px dotted #a3702a}
+#drawer .other{margin-top:16px;padding-top:10px;border-top:1px solid #e2d4a8;font-size:.95em}
+#drawer .other a{display:block;margin:.4em 0;border:0;color:#7d2f2b}
+#scrim{position:fixed;inset:0;background:rgba(40,25,10,.25);z-index:65;display:none}
+#scrim.open{display:block}
+@media (max-width:640px){.toc-btn{top:94px;right:10px;padding:8px 14px 8px 11px;font-size:15px}header.top{padding-top:62px!important}}
+h2.band{scroll-margin-top:60px}
+a.home3d{position:fixed;right:18px;bottom:22px;z-index:60;width:70px;height:70px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ text-decoration:none;color:#fff8ec;font-family:"Times New Roman",serif;font-size:13px;font-weight:bold;letter-spacing:.05em;line-height:1.1;
+ background:radial-gradient(circle at 35% 30%,#e0605a 0%,#b5352d 45%,#8a241f 100%);border:1px solid #5e1c18!important;
+ box-shadow:0 6px 0 #5e1c18,0 10px 18px rgba(60,20,15,.45),inset 0 2px 0 rgba(255,255,255,.4)!important;text-shadow:0 1px 1px rgba(0,0,0,.4);transition:transform .08s,box-shadow .08s;opacity:1!important}
+a.home3d .ic{font-size:26px;line-height:1;margin-bottom:2px}
+a.home3d:hover{background:radial-gradient(circle at 35% 30%,#ea6c65 0%,#c03d34 45%,#952a24 100%)}
+a.home3d:active{transform:translateY(5px);box-shadow:0 1px 0 #5e1c18,0 3px 6px rgba(60,20,15,.35)!important}
+@media (max-width:640px){a.home3d{width:60px;height:60px;right:12px;bottom:16px}}
+
+.chars{max-width:740px;margin:22px auto 6px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 20px;font-size:16.5px;line-height:1.5}
+.chars .ct{color:var(--wine);font-size:21px;margin-bottom:6px;font-variant:small-caps;letter-spacing:.06em}
+.chars .cr{padding:6px 0;border-top:1px dotted var(--line)}.chars .cr:first-of-type{border-top:0}
+.chars .ag{color:var(--ochre);font-size:14.5px}
+.tw{overflow-x:auto}
+
+.kbox{max-width:740px;margin:16px auto 24px;background:#eef5f3;border:1px solid #bcd6d1;border-left:6px solid var(--teal);border-radius:10px;padding:12px 18px 10px;font-size:17px;line-height:1.55;text-align:left}
+.kbox .kt{color:var(--teal);font-size:14px;letter-spacing:.14em;margin-bottom:2px}
+.kbox .kn{font-size:21px;color:#1f4f4b;margin-bottom:4px}
+.kbox p{margin:0;font-size:17px!important;line-height:1.55!important;text-align:left!important}
+.kbox .kl{margin-top:8px;font-size:17px;line-height:1.7;text-align:right;font-weight:bold;color:var(--wine)}
+.kbox .kl a{color:var(--wine);font-weight:bold}
+.ktwrap{max-width:900px;margin:0 auto;overflow-x:auto}
+.ktable{width:100%;border-collapse:collapse;font-size:17px;background:var(--card)}
+.ktable th{background:var(--wine);color:#fff8ec;text-align:left;padding:12px 14px;font-weight:bold;white-space:nowrap}
+.ktable tr{scroll-margin-top:80px}
+.ktable td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.ktable tbody tr:nth-child(even) td{background:#f8efd2}
+.ktable td.n{text-align:center;width:52px}
+.ktable a{color:var(--wine);font-weight:bold}
+@media (max-width:640px){.ktable tr{scroll-margin-top:140px}.ktable{font-size:15px}.ktable th,.ktable td{padding:9px 8px}.ktable th:nth-child(3),.ktable th:nth-child(4){white-space:normal}}
+.klist{max-width:740px;margin:0 auto;columns:2;column-gap:28px;font-size:16.5px}
+.klist li{margin:.25em 0;break-inside:avoid}
+.klist a{color:var(--wine)}
+
+.kbox{scroll-margin-top:70px}
+@media (max-width:640px){.klist{columns:1}.kbox{margin:14px 0 20px;scroll-margin-top:140px}}
+.guide2{max-width:740px;margin:22px auto 6px;background:#fffdf3;border:2px solid var(--ochre);border-radius:12px;padding:14px 20px 12px;font-size:17px;line-height:1.55;scroll-margin-top:70px}
+.guide2 .gt{color:var(--wine);font-size:22px;font-variant:small-caps;letter-spacing:.06em;margin-bottom:6px}
+.guide2 ol{margin:0;padding-left:1.3em}
+.guide2 li{margin:.45em 0}
+.guide2 .mk{display:inline-block;font-size:13.5px;letter-spacing:.06em;padding:1px 9px;border-radius:12px;color:#fff;white-space:nowrap;vertical-align:1px}
+.mk.kb{background:var(--teal)}.mk.bk{background:#2f6f6a;border-radius:50%;padding:1px 8px}.mk.hm{background:#b5352d}.mk.tc{background:#d62828}.mk.ch{background:#55663a}
+.mk.ln{background:none;color:var(--wine);text-decoration:underline;padding:0;font-size:16px;letter-spacing:0}
+.guide2 .tip{margin-top:8px;font-size:15.5px;color:var(--ink2);font-style:italic}
+@media (max-width:640px){.guide2{scroll-margin-top:140px;padding:12px 14px}}
+
+/* khung khái niệm chữ to, ba phần (cập nhật 7/12/2026) */
+.kbox{font-size:19px;line-height:1.7;padding:16px 22px 14px}
+.kbox .kt{font-size:15px}
+.kbox .kn{font-size:25px;margin-bottom:8px;line-height:1.3}
+.kbox p{font-size:19px!important;line-height:1.7!important;margin:0 0 10px!important}
+.kbox p:last-child{margin-bottom:0!important}
+.kbox .kh{color:#1f4f4b}
+@media (max-width:640px){.kbox{padding:14px 16px 12px}.kbox p{font-size:18px!important}.kbox .kn{font-size:22px}}
+</style><style id="gon-trang">
+details.sodo-gap{margin:10px auto 26px;max-width:860px}
+details.sodo-gap>summary{list-style:none;cursor:pointer;text-align:center;font-weight:700;font-size:21px;color:var(--wine,#7a2a25);background:#fffaf0;border:2px solid var(--wine,#7a2a25);border-radius:12px;padding:12px 18px}
+details.sodo-gap>summary::-webkit-details-marker{display:none}
+details.sodo-gap[open]>summary{margin-bottom:14px}
+.guide2 p.gon{font-size:22px!important;line-height:1.65;margin:8px 0 0;font-style:normal;color:#1d6b62!important;font-weight:600}
+.guide2 p.gon b{color:#c0392b!important;font-weight:800}
+@media (max-width:640px){.guide2 p.gon{font-size:20px!important}}
+</style><style id="hinh-css">
+.figs{display:flex;flex-wrap:wrap;gap:12px;margin:.3em 0 1.2em}
+.figs a.fig{display:block;width:200px;text-decoration:none;color:#6a5f4e;background:#fffdf3;border:1px solid #e2d4a8;border-radius:8px;padding:6px;box-shadow:0 2px 6px rgba(60,40,20,.12)}
+.figs a.fig img{display:block;width:100%;height:120px;object-fit:cover;border-radius:5px}
+.figs a.fig span{font-size:18px;line-height:1.35;margin-top:5px;font-style:italic;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.figs a.fig:hover,.figs a.fig:focus{border-color:#7d2f2b}
+.figs a.fig::after{content:"🔍 click to enlarge";display:block;font-size:17px;color:#7d2f2b;margin-top:3px}
+#lb{position:fixed;inset:0;z-index:200;background:rgba(20,14,10,.88);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:94vw;max-height:76vh;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+#lb p{color:#fff8ec;font-size:21px;line-height:1.5;max-width:760px;text-align:center;margin:12px 0 0}
+#lb button{position:absolute;top:12px;right:16px;width:52px;height:52px;border-radius:50%;border:0;background:#7d2f2b;color:#fff;font-size:30px;cursor:pointer}
+@media (max-width:520px){.figs a.fig{width:calc(50% - 6px)}.figs a.fig img{height:100px}}
+</style><style id="chu-to-nguoi-lon">
+/* === Chữ to cho người đọc lớn tuổi: chữ chính 20–21px, chữ phụ ≥18px === */
+nav.tiernav a{font-size:18px!important}
+header.top .t,header.top .t i{font-size:18px!important}
+header.top .s{font-size:20px!important}
+header.top .kbadge{font-size:18px!important}
+footer,footer i,.foot{font-size:18px!important;line-height:1.6}
+/* Tầng 1 */
+.story p,.story li{font-size:20px!important;line-height:1.75}
+.story p.pre{font-size:20px!important}
+.leg .no{font-size:18px!important;letter-spacing:.06em}
+.leg .pl{font-size:18px!important}
+.chars .cr,.chars .cr b{font-size:18px!important;line-height:1.55}
+.chars .ag{font-size:18px!important}
+.guide2 li,.guide2 li b{font-size:19px!important;line-height:1.6}
+.guide2 .tip{font-size:18px!important}
+.mk{font-size:17px!important}
+aside.kbox .kt{font-size:18px!important}
+aside.kbox p{font-size:20px!important;line-height:1.7}
+table td,table th{font-size:19px!important}
+.lv p{font-size:18px!important} .lv .m{font-size:18px!important} .lv .h{font-size:20px!important}
+.other a{font-size:18px!important}
+#drawer li a,#drawer a{font-size:18px!important}
+#drawer h5{font-size:18px!important}
+h2.band span{font-size:18px!important}
+/* Tầng 2 */
+.sec p,.sowhat p{font-size:20px!important;line-height:1.65}
+.sec p.lead{font-size:21px!important}
+.bx{font-size:19px!important;line-height:1.6}
+.bx .t{font-size:18px!important}
+.deep,.deep a{font-size:18px!important}
+aside .q{font-size:19px!important} aside .q small,.quote small{font-size:18px!important;line-height:1.45}
+.toc li a,.toc a{font-size:18px!important}
+.three div{font-size:18px!important} .three small{font-size:17px!important}
+.wheel .side li,.wheel .side p{font-size:19px!important}
+/* Tầng 3 (trang đầy đủ) */
+.fab{font-size:18px!important}
+.step{font-size:19px!important} .step b{font-size:18px!important}
+.pair{font-size:19px!important} .pair small{font-size:18px!important}
+.ch-nav,.ch-nav a{font-size:19px!important} .ch-nav a small{font-size:18px!important}
+.ch-head .lbl,.part-head .lbl,.cover .tag,.pt-head .lbl{font-size:18px!important}
+.ch-head .ent{font-size:20px!important}
+#drawer li.sub a{font-size:18px!important}
+a.btn3d small{font-size:18px!important}
+.tierbox .guide{font-size:19px!important}
+/* Nút tròn */
+a.home3d,a.back3d{font-size:16px!important} a.back3d{font-size:15px!important}
+/* Hình minh họa */
+.figs a.fig{width:200px!important}
+.figs a.fig span{font-size:18px!important}
+.figs a.fig::after{font-size:17px!important}
+#lb p{font-size:21px!important}
+@media (max-width:640px){.wheel svg g text{font-size:17px!important}.wheel svg g text:nth-child(3n+2){font-size:20px!important}.wheel svg>text{font-size:19px!important}.story p,.sec p,.sowhat p{font-size:19px!important}aside.kbox p{font-size:19px!important}.figs a.fig{width:calc(50% - 6px)!important}}
+</style><style id="lang-sw">
+.langcover{padding:0 0 14px;text-align:left}
+.langsw{display:flex;gap:10px;justify-content:flex-start;align-items:center;flex-wrap:wrap}
+.langsw a{display:inline-block;min-width:118px;text-align:center;padding:10px 18px;border-radius:10px;background:#111;color:#fff!important;border:2px solid #fff;font:700 19px/1.2 Arial,"Helvetica Neue",Helvetica,sans-serif!important;letter-spacing:0!important;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.langsw a.on{background:#d32f2f}
+.langsw a:hover{filter:brightness(1.15)}
+.langcover img.bia{display:block;margin:16px auto 0;width:min(300px,78vw);height:auto;border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+@media (min-width:900px){header.lc-row{display:flex;align-items:flex-start;gap:40px;text-align:left;max-width:1180px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+header.lc-row>.langcover{flex:0 0 320px;padding:0}
+header.lc-row>.hdmain{flex:1;min-width:0;text-align:center}
+header.lc-row .langcover img.bia{width:320px;margin:18px 0 0}}
+@media (max-width:640px){.langsw a{min-width:104px;padding:9px 12px;font-size:17px!important}}
+</style></head>
+<body><style id="ldback-css">#ldback{position:fixed;top:14px;left:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:19px;letter-spacing:.06em;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 4px 14px rgba(150,20,20,.35)}#ldback:hover{background:#ef3434}#ldback .ic{font-size:1.2em;line-height:1}@media print{#ldback{display:none}}</style><a id="ldback" href="../index.html"><span class="ic">←</span>BACK TO BOOKSHELF</a><script>(function(){function f(){var a=document.getElementById("ldback"),t=document.getElementById("btnToc");if(!a)return;if(t){var s=getComputedStyle(t);if(s.display!=="none"){a.style.top=s.top;a.style.fontSize=s.fontSize;a.style.padding=s.padding;}}var g=document.querySelector(".langsw");if(g){g.style.marginTop="";var ar=a.getBoundingClientRect(),gr=g.getBoundingClientRect(),need=(parseFloat(a.style.top||14)+ar.height+10)-(gr.top+window.scrollY);if(need>0&&gr.left<ar.right){g.style.marginTop=(parseFloat(getComputedStyle(g).marginTop)||0)+need+"px";}}}window.addEventListener("load",function(){f();setTimeout(f,300);});window.addEventListener("resize",f);})();</script>
+<nav class="tiernav"><a class="on" href="en-tang1.html">Level 1 · The Story</a><a href="en-tang2.html">Level 2 · 30 minutes</a><a href="en-index.html">Level 3 · Full text</a></nav>
+<header class="top lc-row" id="top"><div class="langcover"><div class="langsw"><a href="tang1.html">Tiếng Việt</a><a href="en-tang1.html" class="on">English</a></div><img class="bia" src="img/bia.jpg" alt="Book cover: Finite and Infinite Games, James P. Carse"></div><!--/langcover--><div class="hdmain">
+<div class="k"><span class="kbadge">A 44-MINUTE STORY · LEVEL 1 / 3</span></div>
+<h1>The Sauce Pot No One May Scrape Dry</h1>
+<div class="s">The ideas of James P. Carse, told through ten days beside Shinobazu Pond, Tokyo</div>
+<div class="t">A fictional story based on <i>Finite and Infinite Games</i> · James P. Carse, 1986</div>
+</div><!--/hdmain--></header>
+<div class="wrap"><div class="story">
+<p class="pre">This is a work of fiction; it does not appear in the original book. It follows a four-generation eel restaurant beside Shinobazu Pond in Tokyo, and a Vietnamese family living on the 10th floor of the building next door, during the ten days before the Day of the Ox, when the restaurant is invited onto a television contest. Along the way, the ideas of James P. Carse appear one by one. You will also take a stroll around the lotus pond, through Ameyoko market and the old streets of Yanaka, and taste Tokyo's charcoal-grilled eel.</p>
+<div class="guide2" id="cach-doc"><div class="gt">How to read this page</div><p class="gon"><b>Tip:</b> the first time, just read the whole story in one go and only glance at the blue boxes. When you have finished, use the table at the end to go to Level 2 or Level 3 and dig into each idea.</p></div>
+<div class="chars"><div class="ct">Characters</div><div class="cr"><b>Old Gen (源)</b> <span class="ag">78</span><br/>Owner of the Hasu-an eel restaurant by Shinobazu Pond, fourth generation. Keeps the topped-up sauce pot from his great-grandfather's day. A man of few words who likes to joke with the old sayings of the eel trade.</div><div class="cr"><b>Đức</b> <span class="ag">54</span><br/>A bún chả cook from Hàng Mành Street in Hanoi, eight years in Tokyo, Gen's business partner. In the evenings he grills his pork over the same charcoal as the eel.</div><div class="cr"><b>Thoa</b> <span class="ag">51</span><br/>Đức's wife, a former literature teacher, runs the dining room and makes the tea. Her tongue is quicker than her hands, and her hands are quicker than anyone's.</div><div class="cr"><b>Nam</b> <span class="ag">24</span><br/>Son of Đức and Thoa, a new design graduate. Lives on the 10th floor of Ikenohata Sky Heights; every night he writes one line in his sketchbook.</div><div class="cr"><b>Ryū (竜)</b> <span class="ag">31</span><br/>Sous-chef, highly skilled, hungry to win. Wears a stopwatch around his neck and keeps score of everything. Has entered the restaurant in the "Eel King" contest.</div><div class="cr"><b>Masaru (勝)</b> <span class="ag">56</span><br/>Eel dealer in Ameyoko market; his name means "Victory". His wall is covered in certificates, and he haggles like a swordsman.</div><div class="cr"><b>Nanami (七海)</b> <span class="ag">22</span><br/>Waitress who dreams of becoming famous online. Checks the restaurant's star rating every single day.</div><div class="cr"><b>Kenji</b> <span class="ag">40</span><br/>Producer of the TV show "Eel King".</div></div>
+<div class="leg" id="mo-dau"><div class="no">PROLOGUE · TEN DAYS TO THE DAY OF THE OX</div><h2>Seven in the morning, the lotus opens</h2><div class="pl">10th floor, Ikenohata Sky Heights · Hasu-an by Shinobazu Pond, Tokyo</div><div class="orn">❦</div></div>
+<p class="first">The lotuses of Shinobazu Pond open only in the morning. Around seven, the pink buds, each the size of a fist, part their petals; by nine they half close again, like Tokyo shopkeepers who roll up their shutters and then hurry back inside. From the 10th-floor balcony of Ikenohata Sky Heights, at 2-1-39 Ikenohata, Nam could see a carpet of green leaves covering half the pond, and in the middle of it the curved tiled roof of Bentendō temple on its little island. People say the island was built up in the 17th century in imitation of Chikubu Island on Lake Biwa, so that the people of Edo would not have to travel far to see a beautiful view. His mother, Thoa, stood beside him with a teapot and said what she had said every morning since the family moved in: <span class="say">"Our lotuses on West Lake smell sweeter, but these ones get up earlier."</span></p><div class="figs" data-hinh="1"><a class="fig" href="img/h01.jpg" data-cap="From the 10th-floor balcony of Ikenohata Sky Heights, 2-1-39 Ikenohata, looking down on the lotus pond of Shinobazu."><img src="img/h01_t.jpg" alt="From the 10th-floor balcony of Ikenohata Sky Heights, 2-1-39 Ikenohata, looking down on the lotus pond of Shinobazu." loading="lazy"><span>From the 10th-floor balcony of Ikenohata Sky Heights, 2-1-39 Ikenohata, looking down on the lotus pond of Shinobazu.</span></a></div><!--/figs-->
+<p>Eight years earlier, Đức, Nam's father, had come to Tokyo with two grilling racks, a can of fish sauce and a three-generation bún chả trade from Hàng Mành Street in Hanoi. His first year, he washed dishes. His second year, he was still washing dishes, but now at the Hasu-an eel restaurant at the foot of this very building, and the owner began to notice how he lit the charcoal. In the third year, the owner asked him, in the clipped Japanese of old Tokyo: <span class="say">"My charcoal grill sits empty in the evenings. Would you like to cook that pork dish of yours on it?"</span> From then on the restaurant had two names. At lunchtime it was the Hasu-an eel house, which means <span class="say">"Lotus Hermitage"</span>. In the evening, the regulars jokingly called it <span class="say">"one grill, two homelands"</span>.</p>
+<p>The owner's name was Gen (源). He was seventy-eight, the fourth generation of a family that had grilled eel beside the pond. Every morning before opening, he did something Nam had watched more than a hundred times without tiring of it. He lifted the lid of a dark brown earthenware pot, its rim glossy black from smoke, took a wooden ladle, scooped a ladleful of freshly made sauce of soy, mirin and sugar from the jar beside it, and poured it into the pot. That pot of sauce dated from his great-grandfather's time, around 1897. It had never been thrown out and never been started again from scratch. Every day hundreds of skewers of grilled eel were dipped into it, each leaving behind a little fat, a little smoke, a little flavour; whatever the sauce lost, he topped it up by the same amount. The Japanese call this kind of sauce <i>tsugi-tare</i>, topped-up sauce.</p>
+<p>When he was sixteen, Nam had asked: <span class="say">"Grandpa Gen, when will this sauce be finished?"</span></p>
+<p>Old Gen tapped the ladle twice against the side of the pot, as if knocking on a door. <span class="say">"Asking when the sauce will be finished is like asking when the river will arrive. This pot has only one rule: no one scrapes it dry."</span></p>
+<p>This morning Ryū (竜), the thirty-one-year-old sous-chef, came in half an hour earlier than usual. He wore a silver stopwatch around his neck the way other people wear a chain. He held up a colour printout, eyes shining: <span class="say">"Gen-san, I've signed us up! We're in the final of 'Eel King'. Live, nationwide, on the Day of the Ox. Five restaurants grill eel in front of the cameras, the judges score them. The winner gets a gold cup and a year of advertising on television."</span> Nanami (七海), the twenty-two-year-old waitress who was wiping the windows, let out a shriek and photographed the sheet at once to post it online.</p>
+<p>The midsummer Day of the Ox, <i>Doyō no Ushi no Hi</i> in Japanese, falls around late July, and on that day the whole of Japan eats eel. The story goes that in the Edo period an eel shop with no customers in the heat of summer asked the scholar Hiraga Gennai for advice. He told the owner to hang a sign at the door saying <span class="say">"Today is the Day of the Ox"</span>, because folk belief held that eating something starting with <span class="say">"u"</span> on the day of the Ox would keep you strong through the summer, and the Japanese word for eel is <i>unagi</i>. The shop was packed. Nobody knows whether the tale is true, but to this day roughly three-tenths of all the eel Japan eats in a year is eaten in midsummer.</p>
+<p>Old Gen read the sheet for a long time. <span class="say">"And after the contest?"</span></p>
+<p><span class="say">"Then we're the Eel King!"</span> said Ryū.</p>
+<p><span class="say">"And the day after?"</span></p>
+<p>Ryū hesitated. <span class="say">"The day after... we're still the Eel King. Until next year."</span></p>
+<p>Old Gen nodded, folded the sheet in four and slipped it into his pocket. He did not say yes and he did not say no. He poured the rest of the ladle into the pot and put the lid back on.</p>
+<aside class="kbox" id="k1"><div class="kt">CONCEPT 1</div><div class="kn">Finite games and infinite games</div><p><b class="kh">Carse's idea:</b> Carse divides all play into two kinds. A <b>finite game</b> is played to win: the rules are set in advance, someone wins, and once someone has won the game is over. An <b>infinite game</b> is played so that the play can continue: no one needs to win, and the rules are changed when necessary so that the game does not stop.</p><p><b class="kh">In the story:</b> The "Eel King" contest is a finite game: there is a contest day, a scoreboard and a cup, and Ryū cannot answer the question "and the day after?". Old Gen's sauce pot is an infinite game: it goes down every day, it is topped up every day, and its only rule is that no one scrapes it dry.</p><p><b class="kh">The takeaway:</b> Every life has contests to win. The question worth asking is: after I win, can I keep playing, or have I scraped my own pot dry?</p></aside>
+<p>Towards noon the phone rang. On the line was Masaru (勝), the eel dealer who had supplied Hasu-an for over twenty years. His name means <span class="say">"Victory"</span>, and he always sounded as if he were standing in the middle of an auction. <span class="say">"Gen, young eels are scarce this year. On the Day of the Ox the price goes up by half. If you want stock, sign an exclusive contract with me before Friday."</span> He hung up before Gen could answer.</p>
+<p>That evening Nam sat at his desk on the 10th floor and opened the green sketchbook he had kept since his design school days. He drew the wooden ladle and the earthenware pot, and underneath he wrote a single line, the way sailors keep a ship's log:</p>
+<p><span class="say">"10 days to the Day of the Ox. Sauce pot: one more ladle. Ryū: starts keeping score."</span></p>
+<div class="leg" id="chang-1"><div class="no">NINE DAYS TO GO</div><h2>Split down the back, not the belly</h2><div class="pl">The Hasu-an kitchen · Ikenohata</div><div class="orn">❦</div></div>
+<p class="first">In the Hasu-an kitchen there is a saying every newcomer must hear before touching a knife: <span class="say">"Three years to skewer, eight years to split, a lifetime to grill."</span> This old saying of the eel trade means it takes three years to learn to thread eel onto bamboo skewers, eight years to learn to split it, and learning to grill it is never finished. Ryū had done his three years of skewering and his eight years of splitting. He thought the "lifetime" part was just old men being modest.</p>
+<p>In Tokyo eel is prepared in its own way. In the Kansai region they split the eel along the belly; in Tokyo they split it along the back, because old Edo was full of samurai, and cutting open a belly called to mind ritual suicide, an unlucky thought. Once split, the eel is skewered, grilled plain without sauce to dry it, steamed for about half an hour to make it tender and less fatty, and only then dipped in the sauce pot and grilled again over charcoal. The charcoal must be <i>binchōtan</i>, white oak charcoal from Kishu; two sticks knocked together ring like porcelain, and it burns long with almost no smoke.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h02.jpg" data-cap="Once split, the eel is skewered, grilled plain to dry it, steamed for about half an hour, then dipped in the sauce pot and grilled again over charcoal."><img src="img/h02_t.jpg" alt="Once split, the eel is skewered, grilled plain to dry it, steamed for about half an hour, then dipped in the sauce pot and grilled again over charcoal." loading="lazy"><span>Once split, the eel is skewered, grilled plain to dry it, steamed for about half an hour, then dipped in the sauce pot and grilled again over charcoal.</span></a></div><!--/figs-->
+<p>This morning Ryū turned a corner of the kitchen into a training room. He taped a sheet to the wall: <span class="say">"Skin side 90 seconds. Flesh side 75 seconds. Dip in sauce 3 times. Total: 6 minutes 40 seconds."</span> He pressed the stopwatch, turned the eel, pressed the stopwatch, turned the eel. Every eel came off the grill at exactly 6 minutes 40 seconds. He photographed each one and compared its colour against a printed colour chart.</p>
+<p><span class="say">"The judges score to a standard,"</span> he explained to Nam, who sat sketching in the corner. <span class="say">"Colour, gloss, time. Hit the standard and you get the points."</span></p>
+<p>Old Gen walked past without a word, pinched a piece of the eel Ryū had just grilled and popped it into his mouth. Then he took another eel from the tub, split it, skewered it and laid it on the grill. He did not look at a clock. He tilted his head and listened. Fat dripped onto the charcoal and sizzled, now thick, now sparse. He fanned with his paper fan, moved the skewer a little to the left, then back to the right.</p>
+<p><span class="say">"This one's from Kagoshima, fatter than yesterday's. Eel has more fat this season than in spring. Listen to the fat and you know it needs a little longer."</span></p>
+<p><span class="say">"How many seconds longer?"</span> asked Ryū, his finger already on the button.</p>
+<p><span class="say">"I don't know. Ask the eel."</span></p>
+<p>Ryū laughed, the laugh of a man who thinks he has just heard an old man's joke. Nam quickly sketched two hands side by side: one holding a stopwatch, the other a fan.</p>
+<aside class="kbox" id="k2"><div class="kt">CONCEPT 2</div><div class="kn">Training and education</div><p><b class="kh">Carse's idea:</b> Carse writes: to be prepared against surprise is to be <b>trained</b>; to be prepared for surprise is to be <b>educated</b>. The trained person repeats exactly what is already known. The educated person lets something new change them.</p><p><b class="kh">In the story:</b> Ryū tapes up his "6 minutes 40 seconds" chart and grills every eel exactly like the last, because the contest scores to a standard. Old Gen listens to the fat dripping onto the charcoal to know how much longer this season's Kagoshima eel needs, and tells Ryū to "ask the eel". The saying "a lifetime to grill" says just that: the educated person never finishes learning.</p><p><b class="kh">The takeaway:</b> Training is necessary, but if there is only training, every surprise becomes a threat. Keep a place in your work for the things you do not yet know.</p></aside>
+<p>At lunchtime a long queue formed along the edge of the pond. The house dish is <i>unajū</i>: white rice in a lacquered box, topped with two pieces of grilled eel glossy as amber, sprinkled with a little green <i>sanshō</i> pepper that numbs the tip of your tongue, served with a clear soup holding a sliver of eel liver, called <i>kimo-sui</i>. Thoa carried the tea and read out the dishes in Japanese with a Hanoi accent, and every customer who heard her smiled.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h03.jpg" data-cap="The house dish is unajū: rice in a lacquered box topped with two pieces of amber-glossy grilled eel and a little sanshō pepper, served with kimo-sui, a clear eel-liver soup."><img src="img/h03_t.jpg" alt="The house dish is unajū: rice in a lacquered box topped with two pieces of amber-glossy grilled eel and a little sanshō pepper, served with kimo-sui, a clear eel-liver soup." loading="lazy"><span>The house dish is unajū: rice in a lacquered box topped with two pieces of amber-glossy grilled eel and a little sanshō pepper, served with kimo-sui, a clear eel-liver soup.</span></a></div><!--/figs-->
+<p>At three in the afternoon the restaurant was quiet. Ryū sat alone behind the kitchen, took off his stopwatch and polished it over and over. Đức, who was slicing pork belly for the evening's grilled patties, pulled up a stool beside him.</p>
+<p><span class="say">"Why do you have to win that cup so badly?"</span></p>
+<p><span class="say">"Because I have no choice, Đức."</span> Ryū answered fast, like a line learned by heart. <span class="say">"Gen-san is seventy-eight, and there's no one to take over this place. If I don't win, nobody will know who I am. Nobody hands a restaurant to a nameless sous-chef. I have to win."</span></p>
+<p>Đức didn't answer right away. He pointed his knife at the wooden sliding door at the back of the kitchen, the one that opened onto the little alley. <span class="say">"Is that door locked?"</span></p>
+<p><span class="say">"No. It's never locked."</span></p>
+<p><span class="say">"Eight years ago I stood at that door holding a grilling rack. Nobody made me come in. And nobody is making you stay now."</span> Đức smiled. <span class="say">"You say 'I have to win' the way people say 'I have to breathe'. But you don't have to. You want to. And wanting is a lot finer than having to."</span></p>
+<p>Ryū looked at the door for a long time. Then he hung the stopwatch back around his neck.</p>
+<aside class="kbox" id="k3"><div class="kt">CONCEPT 3</div><div class="kn">Whoever must play cannot play</div><p><b class="kh">Carse's idea:</b> Carse says: <b>whoever must play cannot play</b>. All real play is voluntary. When we say "I have no choice", we are in fact still choosing; it is just that the other option carries a price we do not want to pay, so we hide it, even from ourselves.</p><p><b class="kh">In the story:</b> Ryū says "I have no choice, I have to win", as if someone were forcing him. But the kitchen's back door has never been locked: Đức walked in through it of his own accord, and Ryū could just as freely walk out. The price Ryū fears is having to live as a nobody.</p><p><b class="kh">The takeaway:</b> Turning "I have to" into "I choose to" is a small change with a large effect. We take back our freedom, and we begin to see other choices.</p></aside>
+<p>That night Nam wrote in his sketchbook, under the drawing of the two hands:</p>
+<p><span class="say">"9 days to the Day of the Ox. Sauce pot: one more ladle. Ryū: 6 minutes 40 seconds, every single eel."</span></p>
+<div class="leg" id="chang-2"><div class="no">SEVEN DAYS TO GO</div><h2>A thousand yen a bag</h2><div class="pl">Ameyoko market · under the tracks between Ueno and Okachimachi stations</div><div class="orn">❦</div></div>
+<p class="first">Ameyoko market lies beneath the elevated railway between Ueno and Okachimachi stations, about a fifteen-minute walk from the restaurant around the edge of the pond. After the war it was a black market; people sold sweets made from sweet potato when sugar was scarce, and so the market got its name, "candy alley", <i>Ame-ya Yokochō</i>. Today candy alley sells everything under the sun: tuna, salmon roe, slices of melon on sticks, sneakers, watches, and bowls of seafood <i>kaisendon</i> piled high as mountains, cheaper than almost anywhere else in Tokyo.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h04.jpg" data-cap="Ameyoko market lies beneath the elevated railway between Ueno and Okachimachi stations."><img src="img/h04_t.jpg" alt="Ameyoko market lies beneath the elevated railway between Ueno and Okachimachi stations." loading="lazy"><span>Ameyoko market lies beneath the elevated railway between Ueno and Okachimachi stations.</span></a></div><!--/figs-->
+<p>Nanami asked Nam to come with her to buy seaweed and sesame seeds for the restaurant, but she walked as slowly as a model on a catwalk, raising her phone to film every five steps. She had twenty-three thousand followers and was waiting for twenty-five thousand so that <span class="say">"the brands will notice me"</span>. Every hour she opened Tabelog, the app where Japanese diners rate restaurants with stars, to see how many stars Hasu-an had.</p>
+<p><span class="say">"3.58,"</span> she sighed. <span class="say">"The place across the pond has 3.71. If we win 'Eel King', we'll go up to 3.8. I'll be known as 'the waitress at the Eel King restaurant'."</span></p>
+<p><span class="say">"You're Nanami,"</span> said Nam.</p>
+<p><span class="say">"Who's heard of Nanami?"</span> she replied, without noticing what she had just said.</p>
+<p>They passed a small stall packed with people. The stallholder, a towel wrapped around his head, stood on a box holding a plastic bag and shouted in a hoarse voice: <span class="say">"A thousand yen! A thousand yen! One bar, two bars, three bars..."</span> He scooped chocolate from a crate into the bag a handful at a time, counting non-stop, then pretended to be heartbroken and threw in one more handful. <span class="say">"Fine! I'll take the loss! Extra for this young lady!"</span> The crowd roared with laughter. An old woman raised her hand. He tossed the bag of chocolate over three rows of people and she caught it cleanly. This way of selling is called <i>tataki-uri</i>, knock-down selling. The stallholder had been shouting that same price for decades, and every day he shouted it as if for the first time.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h05.jpg" data-cap="This way of selling is called tataki-uri, knock-down selling. The stallholder has shouted the same price for decades, and every day as if for the first time."><img src="img/h05_t.jpg" alt="This way of selling is called tataki-uri, knock-down selling. The stallholder has shouted the same price for decades, and every day as if for the first time." loading="lazy"><span>This way of selling is called tataki-uri, knock-down selling. The stallholder has shouted the same price for decades, and every day as if for the first time.</span></a></div><!--/figs-->
+<p>Nam laughed until he cried. Nanami filmed, then suddenly lowered her phone. <span class="say">"Is he really losing money?"</span></p>
+<p><span class="say">"Probably not,"</span> said Nam. <span class="say">"But he's really playing."</span></p>
+<p>At the end of the alley was Masaru's shop: a stall of live eels with a dozen bubbling tanks, and a wall covered in framed certificates: <span class="say">"Outstanding Eel Supplier 2009"</span>, <span class="say">"Day of the Ox Sales Record 2014"</span>, <span class="say">"Top Ten Dealers of Taitō Ward"</span>. Masaru stood beneath the wall in a stiffly starched white shirt, calculator in hand, haggling with a restaurant owner from Asakusa like two men fencing: no smiles, not a word too many, eyes never leaving the numbers.</p>
+<p><span class="say">"Fifty-two thousand yen a kilo. Not a yen less. Young eels are scarce this year, you know that. Anyone who doesn't sign before Friday spends the Day of the Ox staring at empty tanks."</span></p>
+<p>Seeing Nanami and Nam, he gave a very quick nod. <span class="say">"Tell Gen: Friday."</span></p>
+<aside class="kbox" id="k4"><div class="kt">CONCEPT 4</div><div class="kn">Seriousness and playfulness</div><p><b class="kh">Carse's idea:</b> Carse distinguishes being <b>serious</b> from being <b>playful</b>. The serious person dreads an unexpected outcome, so wants everything to follow the script and be measurable in numbers. The playful person is not shallow at all: they do real work, but they accept that things may turn out otherwise, and they enjoy that.</p><p><b class="kh">In the story:</b> The chocolate seller has shouted one price for decades, yet every time he throws a bag over the crowd it is like the first time; he does real business and plays for real with his customers. Masaru haggles like a fencer, without a single spare smile, because for him every kilo of eel is a battle to be won.</p><p><b class="kh">The takeaway:</b> Being playful does not mean doing things half-heartedly. We can give ourselves wholly to something and still feel light, as long as we do not insist that everything end the way we want.</p></aside>
+<p>On the way back they stopped at an <i>anmitsu</i> shop near the station for bowls of agar jelly with red beans, rice-flour dumplings and dark sugar syrup to cool off. Back at the restaurant, Nam paused at the door and looked at Hasu-an's <i>noren</i> curtain. The indigo cloth had faded so much that the word <span class="say">"Hasu"</span> could only be read if you already knew what it said. The restaurant had never hung a single certificate. Regulars of forty years still called the owner <span class="say">"Gen-san"</span> and nothing more.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h06.jpg" data-cap="On the way back, the two stop at an anmitsu shop near the station for agar jelly with red beans, rice-flour dumplings and dark sugar syrup."><img src="img/h06_t.jpg" alt="On the way back, the two stop at an anmitsu shop near the station for agar jelly with red beans, rice-flour dumplings and dark sugar syrup." loading="lazy"><span>On the way back, the two stop at an anmitsu shop near the station for agar jelly with red beans, rice-flour dumplings and dark sugar syrup.</span></a></div><!--/figs-->
+<aside class="kbox" id="k5"><div class="kt">CONCEPT 5</div><div class="kn">Titles and names</div><p><b class="kh">Carse's idea:</b> The winner of a finite game receives a <b>title</b>. A title always looks to the past: it records a match that is over, and it is worth something only when others see it and acknowledge it. A <b>name</b> is what we carry with us while we are alive and still playing.</p><p><b class="kh">In the story:</b> Nanami wants to be "the waitress at the Eel King restaurant", counts every hundredth of a star, and blurts out "who's heard of Nanami?". Masaru covers his wall with certificates from years gone by. Outside Hasu-an there is only a faded curtain, and regulars of forty years still call the owner "Gen-san".</p><p><b class="kh">The takeaway:</b> Titles are not wrong, but they always need someone else's applause. When we call ourselves by a title instead of by our name, we have put our worth into the hands of the audience.</p></aside>
+<p>That night Nam wrote:</p>
+<p><span class="say">"7 days to the Day of the Ox. Sauce pot: one more ladle. Ryū: still keeping score. Nanami: 3.58."</span></p>
+<div class="leg" id="chang-3"><div class="no">SIX DAYS TO GO</div><h2>A man named Victory</h2><div class="pl">Hasu-an · Yanaka Ginza street</div><div class="orn">❦</div></div>
+<p class="first">On Friday morning Masaru came to Hasu-an himself, carrying a printed contract. An exclusive contract for three years: the restaurant could buy eel only from him, at prices he set; in return, he guaranteed three hundred eels for the Day of the Ox.</p>
+<p>Old Gen read it through and laid the paper on the table. <span class="say">"For three years I can't buy eel from anyone else, not even the old man in Mikawa who sold eel to my father?"</span></p>
+<p><span class="say">"Not even him. Nobody does business on sentiment these days."</span></p>
+<p><span class="say">"Then I won't sign."</span></p>
+<p>Masaru stood up. <span class="say">"Then you'll spend the Day of the Ox staring at empty tanks. I've already told two other dealers in Ueno: anyone who sells to Hasu-an can forget about buying from me."</span> He walked out and slammed the sliding door so hard the <i>noren</i> curtain flew up.</p>
+<p>Ryū went pale. <span class="say">"Gen-san! Without eels, what do we compete with? We have to sign!"</span></p>
+<p>Old Gen did something no one expected. That afternoon he brought twelve small earthenware jars out of the storeroom, ladled a little sauce from the big pot into each, and stuck on a label with the name of a household. Then he told Nam and Ryū to carry the jars and come for a walk with him.</p>
+<p>They walked north, past Nezu Shrine, into the Yanaka district. Yanaka was barely touched by the bombing of 1945, so its streets still keep the look of old Tokyo: two-storey wooden houses, winding lanes, a cemetery shaded by cherry trees. Yanaka Ginza street is short and narrow, lined with rice-cracker shops, dried-goods shops, pottery shops, and cats lying belly-up on the doorsteps as if they owned the place. At the top of the street are the stone steps called Yūyake Dandan, <span class="say">"the sunset steps"</span>, where people sit in the evening to watch the sun go down.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h07.jpg" data-cap="Yanaka Ginza street is short and narrow, lined with rice-cracker, dried-goods and pottery shops, and cats sprawled on the doorsteps as if they owned the place."><img src="img/h07_t.jpg" alt="Yanaka Ginza street is short and narrow, lined with rice-cracker, dried-goods and pottery shops, and cats sprawled on the doorsteps as if they owned the place." loading="lazy"><span>Yanaka Ginza street is short and narrow, lined with rice-cracker, dried-goods and pottery shops, and cats sprawled on the doorsteps as if they owned the place.</span></a></div><!--/figs-->
+<p>Old Gen stopped at a grilled-chicken shop with only six seats, run by a stooped old woman. He set a jar of sauce on the counter. <span class="say">"Last year rats knocked over your sauce pot, didn't they? Here, start it up again."</span> The old woman hugged the jar and cried. He stopped at a shop selling breaded minced-meat cutlets, <i>menchi-katsu</i>, where customers queue for crisp, piping-hot cutlets to eat right there in the street; he traded a jar of sauce for three cutlets and shared them with Ryū and Nam. He stopped at the little rice restaurant of a young couple who had opened only three months before. By nightfall the twelve jars of sauce were sitting in twelve different kitchens.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h08.jpg" data-cap="The menchi-katsu shop, where customers queue for crisp, piping-hot minced-meat cutlets to eat right there in the street."><img src="img/h08_t.jpg" alt="The menchi-katsu shop, where customers queue for crisp, piping-hot minced-meat cutlets to eat right there in the street." loading="lazy"><span>The menchi-katsu shop, where customers queue for crisp, piping-hot minced-meat cutlets to eat right there in the street.</span></a></div><!--/figs-->
+<p><span class="say">"If you give it all away like that, what if they end up cooking better than us?"</span> asked Ryū, still chewing his <i>menchi-katsu</i>.</p>
+<p><span class="say">"Then the whole neighbourhood tastes better,"</span> said Old Gen. <span class="say">"People come up to Yanaka for grilled chicken, then walk down to the pond for eel. My sauce isn't lost. It's just gone on a little trip."</span></p>
+<p>That evening, the three of them had barely got back to the restaurant when the phone rang three times in a row. The first call was from the old eel farmer in Mikawa, Aichi Prefecture: he had read online that Hasu-an's supply had been cut, so he would drive up a hundred eels himself and sell them at the old price. The second was the grandson of the old woman with the chicken shop, who worked at the fish market and asked how many the restaurant needed. The third was the young couple, recommending a small eel farm in Shizuoka run by a friend. Nobody had forced any of them to call.</p>
+<aside class="kbox" id="k6"><div class="kt">CONCEPT 6</div><div class="kn">Power and strength</div><p><b class="kh">Carse's idea:</b> <b>Power</b> is the ability to make others do what we want. It is measured by how much others lose, and it lasts only as long as people are afraid. <b>Strength</b> is the ability to make it possible for others to play, and to keep playing, in their own way.</p><p><b class="kh">In the story:</b> Masaru uses power: an exclusive contract, threats to the other dealers, the wish to see Gen "staring at empty tanks". Old Gen uses strength: he carries twelve jars of sauce up to Yanaka and helps the old woman restart her spilled sauce pot. That very evening, those same people go looking for eels for him, and no one is forced to.</p><p><b class="kh">The takeaway:</b> Power wears down the more it is used, because it creates losers. Strength grows the more it is given away, because it creates people who want to play with us.</p></aside>
+<p>That night, taking the long way home around the pond, Nam saw Masaru sitting alone on a stone bench under the willows. His white shirt was crumpled, and he was talking on the phone in a voice that no longer sounded like fencing: <span class="say">"So few young eels came in this year, son. Two farms in Kagoshima have given up. What I pay has doubled since last year. If I don't sell everything this Day of the Ox, I can't make the rent on the shop..."</span> Nam stayed hidden behind a willow trunk. For the first time, he saw how afraid of losing the man named <span class="say">"Victory"</span> really was. He told no one, and only drew a stone bench with a man slumped on it.</p>
+<p>When he got home, he wrote:</p>
+<p><span class="say">"6 days to the Day of the Ox. Sauce pot: one more ladle, twelve jars given away. Ryū: still keeping score, but ate all three menchi-katsu."</span></p>
+<div class="leg" id="chang-4"><div class="no">FIVE DAYS TO GO</div><h2>Looking down from the 10th floor</h2><div class="pl">The Hasu-an kitchen · the roof of Ikenohata Sky Heights</div><div class="orn">❦</div></div>
+<p class="first">With the eels sorted, Ryū turned to a new worry: the kitchen. The TV crew had said the kitchen must be tidy so the cameras could pan freely, so he taped the kitchen floor into squares with red tape, each with a sign: <span class="say">"Competition zone – Ryū"</span>, <span class="say">"Grill zone – Đức"</span>, <span class="say">"Walkway"</span>. Đức's grill was moved right up against the back door. No one was allowed across the red line while Ryū was practising.</p>
+<p>That afternoon Thoa, carrying a tray of tea, stepped on the line by accident. Ryū jumped as if someone had run onto the pitch in the middle of a match: <span class="say">"Thoa! That square is the competition zone!"</span></p>
+<p><span class="say">"Oh really? So now the teapot needs a permit?"</span> asked Thoa. The whole kitchen burst out laughing, except Ryū.</p>
+<p>That night, at ten o'clock, it was still thirty degrees. Đức invited Ryū up to the roof of the building where his family lived. The lift went only as far as the 10th floor; they climbed a short iron staircase and pushed open a heavy door. The wind came up off the pond, smelling of mud and lotus.</p>
+<p>Down in the kitchen, Ryū could see only the wall, the alley and the row of willows outside the door. Up here, all of Ueno spread out before him. Shinobazu Pond lay dark, like a mirror someone had covered with a cloth. The Skytree tower glowed blue and violet to the east. Shinkansen trains slid into Ueno station like threads of light. To the south, somewhere in the dark mass of trees, lay the old Kyu-Iwasaki-tei garden, where the Western-style mansion built in 1896 for the family that founded Mitsubishi still stood in silence.</p>
+<p><span class="say">"Standing in the kitchen, what's the farthest thing you can see?"</span> Đức asked.</p>
+<p><span class="say">"The tape line,"</span> Ryū said, and laughed at himself.</p>
+<p><span class="say">"From up here you can see to the Skytree. From the top of that tower, on a clear day, you could probably see Mount Fuji. And once you're up there, you'd see somewhere even farther."</span> Đức pointed towards the horizon, faintly red with city lights. <span class="say">"Wherever you go, the horizon moves back just as far. It isn't a line to stand inside. It just tells you there's still farther to go."</span></p>
+<aside class="kbox" id="k7"><div class="kt">CONCEPT 7</div><div class="kn">Boundaries and horizons</div><p><b class="kh">Carse's idea:</b> The finite player lives within <b>boundaries</b>: fixed lines that mark what is mine and where the field of play is, who may come in and who must stay out. The infinite player lives with <b>horizons</b>: a horizon is a limit of vision, not of the world, and every step opens a new horizon.</p><p><b class="kh">In the story:</b> Ryū tapes the kitchen floor into a red "competition zone", so that even Thoa's teapot becomes an intruder. On the 10th-floor roof, Đức shows Ryū that the higher you climb, the farther the horizon recedes: from the alley to the Skytree, then to Mount Fuji, then to places no one can see from here.</p><p><b class="kh">The takeaway:</b> A match needs boundaries. But if we spend our whole life inside boundaries, we will think the world is only as wide as our own playing field.</p></aside>
+<p>The two of them sat down on a concrete step still warm from the sun. Ryū took off his stopwatch, switched it to countdown mode and set it on his knee. The red digits ticked backwards: 119 hours 58 minutes 12 seconds, 11 seconds, 10 seconds. <span class="say">"Five days left, Đức. Seven thousand two hundred minutes. I'm counting every one."</span></p>
+<p><span class="say">"Gen-san counts too,"</span> said Đức.</p>
+<p><span class="say">"What does he count?"</span></p>
+<p><span class="say">"Every morning he writes a number in his cloth-bound notebook: how many ladles of sauce have been added to the pot since his great-grandfather's day. This morning it was ladle number 47,030."</span> Đức smiled. <span class="say">"His number only ever goes up."</span></p>
+<p>Ryū looked at the red digits on his knee, ticking back towards zero. He said nothing, but he switched the stopwatch off.</p>
+<aside class="kbox" id="k8"><div class="kt">CONCEPT 8</div><div class="kn">Time used up and time generated</div><p><b class="kh">Carse's idea:</b> The finite player lives in <b>time that is used up</b>: time is something running out towards a deadline, and every minute that passes is a minute lost. The infinite player lives in <b>time that is generated</b>: each moment is a beginning, and the past is not something finished but something still being extended.</p><p><b class="kh">In the story:</b> Ryū's stopwatch counts down from 120 hours to zero, so each minute is a minute lost. Old Gen's notebook records the ladles of sauce added since his great-grandfather's time: ladle number 47,030, a number that only goes up, and every morning brings a new ladle.</p><p><b class="kh">The takeaway:</b> Some things need deadlines. But if we live our whole life as a countdown, we only see time being lost, never what it is bringing into being.</p></aside>
+<p>On the way down, Ryū stopped at the 10th-floor flat. Thoa pressed a glass of iced lotus tea into his hand. <span class="say">"Drink up, cool that head of yours."</span> Nam wrote in his book:</p>
+<p><span class="say">"5 days to the Day of the Ox. Sauce pot: ladle number 47,030. Ryū: switched off the stopwatch at 119 hours 57 minutes."</span></p>
+<div class="leg" id="chang-5"><div class="no">THREE DAYS TO GO</div><h2>A script for a single tear</h2><div class="pl">Hasu-an · the TV crew's rehearsal</div><div class="orn">❦</div></div>
+<p class="first">The TV crew arrived at nine in the morning with four cameras, two vans and a producer named Kenji, who talked so fast that one word had not finished before the next arrived. He brought the whole restaurant a box of <i>dorayaki</i> from Usagiya, a Ueno sweet shop open since 1913: two soft, spongy pancakes sandwiching sweet red-bean paste, still warm. Then he handed everyone a thick script. Page 7 read: <span class="say">"Minute 14: The old owner looks at the sauce pot, silent for 3 seconds, and says: 'This is the soul of my family.' Eyes glistening. Music swells."</span> Page 9 read: <span class="say">"Minute 22: The young sous-chef bows in thanks to his master. Close-up on hands."</span></p>
+<p><span class="say">"Gen-san, let's rehearse the 'soul' line. Just three times,"</span> said Kenji.</p>
+<p>Old Gen looked at the sauce pot, silent for exactly three seconds, and said: <span class="say">"This is a sauce pot."</span></p>
+<p><span class="say">"No, no. 'The soul of my family'."</span></p>
+<p><span class="say">"It is a sauce pot,"</span> he repeated, very politely. <span class="say">"Nobody can dip an eel into a soul."</span></p>
+<p>Thoa had to turn and face the wall to hide her laughter.</p>
+<p>Ryū, on the other hand, knew the script better than anyone. He bowed at exactly the right angle, said exactly the right line, looked straight into the lens. Kenji praised him as <span class="say">"natural as a professional actor"</span>. Ryū was happy all morning.</p>
+<p>In the middle of the rehearsal, an elderly regular came in with his cane, as he did every Tuesday. He ordered two <i>unajū</i> as always: one for himself, one set at the empty seat opposite. For three years, ever since his wife died, he had ordered two every week. Today he sat down, picked up his chopsticks, and suddenly buried his face in his hands and wept. He had just realised that today was the third anniversary of her death, and he had forgotten. The whole restaurant fell silent. Old Gen turned off the grill, came out, sat down in the chair opposite, in his wife's place, and ate that meal with his old friend without saying a word.</p>
+<p>Kenji frantically signalled to the cameraman, but the cameraman had lowered his camera some time before. The truest moment of that morning was in no script, and nobody filmed it.</p>
+<aside class="kbox" id="k9"><div class="kt">CONCEPT 9</div><div class="kn">Theatrical and dramatic</div><p><b class="kh">Carse's idea:</b> Carse distinguishes two ways of living. To live <b>theatrically</b> is to play a role whose ending is already written, for the sake of an audience. To live <b>dramatically</b> is to live a story no one knows the end of, where anyone may do something surprising that changes its course.</p><p><b class="kh">In the story:</b> Kenji's script sets out the three seconds of silence and the tear at minute 14; Ryū delivers every line exactly and is praised for it. But the old man weeping because he forgot his wife's anniversary, and Old Gen quietly taking her seat, are things no script could have written in advance. It is that moment that silences the whole room.</p><p><b class="kh">The takeaway:</b> Following a script is safe, but the moments that change us usually come from outside the script. Leave room for them.</p></aside>
+<p>That afternoon Thoa brought out something that was not on the menu. The evening before, she had bought a few lotus flowers at the florist beside the temple, then done what her grandmother used to do in Quảng An village by Hanoi's West Lake: gently open the petals, pour a pinch of green tea into the heart of the flower, close the petals and tie them with a strip of bamboo, and leave them overnight so the tea takes on the scent. This afternoon she brewed a pot, poured it into small cups and offered it to Old Gen after his eel, along with one of Kenji's <i>dorayaki</i>.</p>
+<p>Old Gen took a sip and kept his eyes closed for a long time. <span class="say">"Eel sauce is sweet and heavy. This tea washes it away without erasing it. Like a shower after a hot day."</span></p>
+<p><span class="say">"I just do it the way my grandmother did,"</span> said Thoa.</p>
+<p><span class="say">"And whose way did your grandmother follow?"</span></p>
+<p>Thoa thought for a moment. <span class="say">"Nobody's, I suppose. She saw the flowers open, and the idea came to her."</span></p>
+<p>From that day on, Hasu-an had one more dish to end the meal, written in chalk on the blackboard: <span class="say">"West Lake lotus tea, scented with Shinobazu lotus"</span>. Nanami photographed the cup, and for the first time that day she forgot to check the restaurant's stars.</p>
+<aside class="kbox" id="k10"><div class="kt">CONCEPT 10</div><div class="kn">Being your own genius</div><p><b class="kh">Carse's idea:</b> For Carse, <b>genius</b> is not a title reserved for a few special people. It is the part of each of us that can begin something new, assigned by no one and copied from no one. The infinite player is the one who lets that part speak.</p><p><b class="kh">In the story:</b> Nobody asked Thoa to make a new dish, and the contest has no category for tea. She remembered how her grandmother in Quảng An scented tea inside lotus flowers, and scented Tokyo lotuses the West Lake way. Her grandmother did not "follow anyone" either: she saw the flowers open, and the idea came.</p><p><b class="kh">The takeaway:</b> Everyone has a place where something new can begin. It is often in the things we carry from home and from memory, things we assume are worth nothing.</p></aside>
+<p>That night Nam wrote:</p>
+<p><span class="say">"3 days to the Day of the Ox. Sauce pot: one more ladle. Ryū: knows the script. Gen-san: doesn't."</span></p>
+<div class="leg" id="chang-6"><div class="no">TWO DAYS TO GO</div><h2>The eel no one can raise from an egg</h2><div class="pl">The path around the lotus pond · Masaru's shop · the evening grill</div><div class="orn">❦</div></div>
+<p class="first">Early in the morning, Old Gen took Ryū and Nam out to the pond just as the lotuses opened. They walked slowly along the path beside the lotus pond, among leaves as big as umbrellas, beads of dew rolling back and forth across them. Old Gen told them that Shinobazu was the first lotus pond in Edo, and that long ago there was a teahouse on Bentendō island that served lotus rice. He pointed down into the murky water. Under that mud, lotus roots joined one another in long chains, segment after segment. In winter the leaves wither and fall, and people who don't know think the pond has died. In spring the lotus grows again from those very roots.</p>
+<p><span class="say">"Do you know where eels are born?"</span> he asked Ryū.</p>
+<p><span class="say">"On the farms?"</span></p>
+<p><span class="say">"The farms only raise them. Japanese eels spawn far out in the open sea, near the Mariana Islands, more than two thousand kilometres from here. The young eels are as clear as glass threads; they drift on the ocean currents back to their river mouths, and people net them and raise them on farms. Even now, scientists still can't raise eels from eggs in numbers large enough to sell. Every eel you grill comes from a place no one has ever seen."</span></p>
+<p>Ryū looked at the water, where the lotus buds were slowly opening. For the first time in days, there was not a single number in his head.</p>
+<p>On the way back, Old Gen dropped in at Masaru's shop in Ameyoko. Masaru was showing a customer his new purchase: an automatic eel-sorting machine. The eels rode along a conveyor belt while the machine weighed them, measured their length and sorted them into grades A, B and C; any that fell short of standard were knocked by a steel arm into a bin marked <span class="say">"rejects"</span>. <span class="say">"Ten seconds an eel. No people needed,"</span> said Masaru, not bothering to look at Gen.</p>
+<p><span class="say">"Where do the rejects go?"</span> asked Old Gen.</p>
+<p><span class="say">"Sold to a factory for fish feed."</span></p>
+<p>Old Gen reached into the reject bin and lifted out a small, long, thin eel. <span class="say">"Grill this one with sauce and it'll taste better than your grade A. It's thin because it swam a lot."</span></p>
+<p><span class="say">"The machine doesn't know how much it swam,"</span> said Masaru.</p>
+<p><span class="say">"Exactly. The machine only knows what people have taught it."</span> Old Gen paid for the whole bin of rejects and carried it home.</p>
+<aside class="kbox" id="k11"><div class="kt">CONCEPT 11</div><div class="kn">The machine and the garden</div><p><b class="kh">Carse's idea:</b> Carse contrasts two ways of treating the world. The one who builds a <b>machine</b> wants to control nature and make it repeat exactly what was planned. The <b>gardener</b> knows that nature always has a part that cannot be put into words or predicted, and so tends life so that it grows in its own way. Carse calls nature the realm of the unspeakable.</p><p><b class="kh">In the story:</b> Masaru's sorting machine grades eels at ten seconds apiece by weight and length, and throws out the thin eel that Old Gen knows is the tastiest. By the pond, Gen explains that people still cannot raise eels from eggs in numbers large enough to sell, and that the lotus roots under the mud keep quietly joining segment to segment through the winter.</p><p><b class="kh">The takeaway:</b> Machines help us do quickly what we already know. But what is alive is always larger than what we can measure, so it needs tending more than controlling.</p></aside>
+<p>That evening Đức lit the grill for the night shift. On the same <i>binchōtan</i> charcoal that had grilled eel at lunchtime, he laid out slices of pork belly marinated in fish sauce, sugar and shallots, and patties of minced pork wrapped in betel leaves. The smoke smelled of fish sauce caramelising at the edges. At first, Japanese passers-by had wrinkled their noses; now they queued. There was one dish he had started only last year, found neither in Hanoi nor in Tokyo: pork patties brushed with a thin coat of Old Gen's eel sauce, eaten with rice vermicelli and Japanese <i>shiso</i> leaves. Tonight he used the thin eels from the reject bin to make an eel version too. Whether Old Gen or Đức had thought up that dish, neither of them could remember any more.</p>
+<p>A middle-aged Japanese customer tried it and frowned: <span class="say">"A hundred-year-old eel house putting fish sauce in its sauce? What's left of tradition?"</span></p>
+<p>Old Gen laughed. <span class="say">"My great-grandfather opened this place in 1897. Back then even steaming the eel before grilling it was brand new; the old Edo cooks never steamed. My sauce was once a novelty too."</span> He tapped the ladle against the pot. <span class="say">"Tradition isn't a sealed box. It's a pot. It only lasts if someone keeps adding to it."</span></p>
+<p>The customer took another bite, then ordered another plate.</p>
+<aside class="kbox" id="k12"><div class="kt">CONCEPT 12</div><div class="kn">Society and culture</div><p><b class="kh">Carse's idea:</b> Carse distinguishes <b>society</b> from <b>culture</b>. Society is the sum of finite games: rules, titles and boundaries that must be kept unchanged to protect what already exists. Culture is an infinite game: a tradition stays alive as long as people dare to renew it, and culture has no enemies, only new players.</p><p><b class="kh">In the story:</b> The customer wants to keep "the tradition of a hundred-year-old eel house" like a sealed box. Old Gen reminds him that even steaming eel before grilling was once new, and that the pork patties brushed with eel sauce and eaten with <i>shiso</i> belong to both homelands, so much so that no one remembers who thought of them first.</p><p><b class="kh">The takeaway:</b> Keeping a tradition does not mean freezing it. A living tradition always has room for newcomers to add to it.</p></aside>
+<p>Khuya, Nam ghi:</p>
+<p><span class="say">"2 days to the Day of the Ox. Sauce pot: one more ladle, with a hint of fish sauce. Ryū: hasn't pressed the stopwatch all day."</span></p>
+<div class="leg" id="chang-7"><div class="no">THE DAY OF THE OX</div><h2>The ground shakes at seventeen minutes past twelve</h2><div class="pl">Hasu-an · the live final of "Eel King"</div><div class="orn">❦</div></div>
+<p class="first">On the Day of the Ox it was thirty-five degrees. From six in the morning customers queued all the way around the pond, shirts soaked in sweat, fanning themselves with paper fans printed with eels that the restaurants handed out for free. Hasu-an was one of five restaurants in the final; each had its own camera crew, linked live to the studio. The old man from Mikawa kept his word and drove up a hundred eels before dawn. Masaru was there too, leaning against his eel truck parked outside the door. No one had invited him. He had come to watch Gen staring at empty tanks, but every tank was full, so he just stood there, his face stony.</p>
+<p>At twelve o'clock sharp, the red light on the camera came on. Ryū stood in his red-taped square, stopwatch around his neck, fan in hand. Nanami stood right behind him, live-streaming on her own phone: eighteen thousand people were watching. Old Gen sat on a stool beside the sauce pot, as on any other day.</p>
+<p>At seventeen minutes past twelve, the ground shook.</p>
+<p>Tokyo people are used to small earthquakes, but this one was much stronger. Everyone's phone screamed its alarm at once. Bowls leapt off the shelves. The wooden shelf on the kitchen wall tore loose from its nails and crashed down. The earthenware sauce pot, one hundred and twenty-nine years old, slid off its stand, smashed onto the stone floor and split with a long crack from rim to base. Dark brown sauce spread across the floor and ran over the red tape line. At the same moment a skewer of eel fell into the charcoal, the fat flared into flame, and the flames licked up the bamboo blind hanging over the grill and caught the old wooden beam.</p>
+<p>Old Gen did not run. He knelt and, with his bare hands, scooped the sauce on the floor back into the broken pot.</p>
+<p><span class="say">"Gen-san! Get out!"</span> Ryū shouted.</p>
+<p>On the little monitor beside the camera, the studio was still broadcasting. Kenji's voice yelled in the cameraman's earpiece: <span class="say">"Keep rolling! Keep rolling! This is the best shot of the season!"</span> Ryū had eleven minutes left in his round. His five skewers of eel lay on the grill at exactly 4 minutes 10 seconds, their colour just at its finest.</p>
+<p>Ryū looked at the stopwatch. Then he tore it from his neck, threw it on the floor and plunged into the smoke. He grabbed Old Gen and pulled him to his feet. The old man fought him off, his hands still full of sauce. <span class="say">"The pot!"</span> <span class="say">"Forget the pot!"</span> Ryū hoisted him onto his shoulder like a sack of rice, managed to grab the cracked pot with his other arm, and ran out through the back door, the door that had never been locked.</p>
+<p>In the front room, Nanami switched off her phone. She climbed onto a chair, raised her arm high like the chocolate seller in Ameyoko, and shouted in the loudest voice of her life: <span class="say">"Everyone follow me! Out towards the pond! Slowly! Granny, hold my hand!"</span> Forty customers followed her out, and no one pushed.</p>
+<p>Đức shut off the gas valve. Thoa dragged the hose from the dishwashing sink. And the first person to run in with a fire extinguisher was Masaru. He grabbed the extinguisher from his truck and sprayed it straight at the burning beam, his starched white shirt blackened with smoke. Four minutes later the fire was out. The fire engines arrived when it was all over.</p>
+<p>No one was badly hurt. Old Gen had minor burns on both hands. He sat on the stone steps by the pond, staring at the cracked pot that Ryū had carried out. At the bottom was only a thin layer of sauce mixed with ash.</p>
+<p><span class="say">"One hundred and twenty-nine years,"</span> he said very softly. <span class="say">"And in my time, it gets scraped dry."</span></p>
+<p>On someone's phone screen, <span class="say">"Eel King"</span> was still on air. A restaurant from Asakusa won. Next to Hasu-an's name appeared the words: <span class="say">"Withdrew"</span>.</p>
+<aside class="kbox" id="k13"><div class="kt">CONCEPT 13</div><div class="kn">Death and immortality</div><p><b class="kh">Carse's idea:</b> Carse writes that the finite player seeks <b>immortality</b> in the sense of a title: a name inscribed for ever on a cup or a plaque, never to be forgotten. The paradox is that such a title can only be won once the game has stopped. The infinite player accepts that they will die in the middle of the game, and that is not frightening, because the game goes on after them.</p><p><b class="kh">In the story:</b> At that moment Ryū could still have had his name put on the gold cup: his five skewers were at their finest, with only eleven minutes to go. He threw his stopwatch to the floor, carried Old Gen out of the back door, and accepted the word "withdrew". Old Gen, on the other hand, nearly risked his life for the pot, as if his game would die with it.</p><p><b class="kh">The takeaway:</b> Ask yourself: am I holding on to this so that I will be remembered, or so that life can go on? Sometimes those two things pull us in opposite directions.</p></aside>
+<p>That evening, after the TV crews had all gone, Masaru was still sitting on the stone steps, his shirt black with smoke. He was silent for a long time. Then he said, without looking at Gen: <span class="say">"I didn't use that extinguisher for you. It's because this is where my father used to sit and drink."</span></p>
+<p>Old Gen got up and went into the scorched restaurant. A little later he came back with a yellowed cloth-bound notebook and laid it on Masaru's knees. <span class="say">"Your father left this here in 1998."</span></p>
+<p>Masaru opened it. It was his father's debt ledger. That year his father had sunk all his capital, and borrowed everywhere, into buying up young eels, hoping to set the price for the whole Ueno area. Then an unusually large number of young eels arrived, the price collapsed, and his father went bankrupt. Masaru was twenty-eight at the time, and he never forgot one thing: Old Gen was the only one who refused to sign a contract to buy his father's eels. For twenty-eight years he had believed that Gen was the man who sank his father.</p>
+<p>On the last pages of the ledger, each debt had been crossed out in red ink, and beside each was a small signature: <span class="say">"Gen. Paid on his behalf."</span></p>
+<p><span class="say">"Your father made me promise never to tell,"</span> said Old Gen. <span class="say">"He wanted you to remember him as a winner. I kept my word for twenty-eight years. Today I'm not keeping it any more, because I can see you walking the very road he walked."</span></p>
+<p>Masaru held the ledger for a long time. Then the man named <span class="say">"Victory"</span> lowered his head onto his knees. For the first time in his life, he was not bargaining with anyone.</p>
+<aside class="kbox" id="k14"><div class="kt">CONCEPT 14</div><div class="kn">Storytelling and listening</div><p><b class="kh">Carse's idea:</b> Carse says the finite player <b>explains</b>: they want to close the story once and for all, who was right and who was wrong. The infinite player <b>tells stories</b>: a story is told so that the listener can carry it on and tell it differently. Real storytelling needs someone who knows how to <b>listen</b>, and listening can change the listener.</p><p><b class="kh">In the story:</b> For twenty-eight years Masaru lived with an explanation that was closed: Gen ruined his father. Old Gen kept his promise of silence until he saw the old story repeating itself in the son. When he handed over the ledger and told what happened, Masaru listened for the first time, and the story of his father was told again in a different way.</p><p><b class="kh">The takeaway:</b> We all have stories we closed long ago. Let others tell the part we did not know; sometimes it is we who will be changed.</p></aside>
+<p>Late that night, Nam wrote under his drawing of the cracked pot:</p>
+<p><span class="say">"The Day of the Ox. Sauce pot: broken, a thin layer left at the bottom. Ryū: withdrew. Stopwatch: lying on the floor."</span></p>
+<div class="leg" id="chang-8"><div class="no">THE DAY AFTER THE DAY OF THE OX</div><h2>Thirteen little jars of sauce</h2><div class="pl">The scorched Hasu-an · beside Shinobazu Pond</div><div class="orn">❦</div></div>
+<p class="first">The next morning at seven, the lotuses on the pond opened as if there had never been an earthquake. In the scorched restaurant, Old Gen sat in front of a brand-new earthenware pot he had brought out of the storeroom. It was empty. The cracked pot stood beside it, a thin layer of sauce at the bottom like dried ink.</p>
+<p>Thoa came down from the 10th floor holding a glass jar. <span class="say">"Gen-san, do you remember? Our first week here, you gave me a jar of sauce to take home and cook for Nam. In eight years I never used it up; every month I asked you for a little more to add to it, so it wouldn't get lonely."</span> She set the jar on the table. <span class="say">"It was in our fridge, up on the 10th floor. The earthquake couldn't get to it."</span></p>
+<p>Old Gen looked at the jar and could not speak.</p>
+<p>Then the old woman from the chicken shop in Yanaka arrived, bent double, carrying the jar of sauce he had given her six days earlier. She had seen the fire on the news. Then the owner of the <i>menchi-katsu</i> shop came. Then the young couple. Then, one after another, the other kitchens of Yanaka. No one had called them. By nine o'clock, as the lotuses on the pond began to close, there were thirteen little jars of sauce on the table.</p>
+<p>Old Gen poured each jar into the new pot. Each one had lived a life of its own in a different kitchen: the jar from the chicken shop smelled of chicken fat and grilled spring onion; the jar from the <i>menchi-katsu</i> shop had a touch of pepper; Thoa's carried a hint of fried garlic. He took a spoonful, tasted it, and closed his eyes.</p>
+<p><span class="say">"It's not the same as before,"</span> he said.</p>
+<p><span class="say">"Not as good?"</span> asked Ryū.</p>
+<p><span class="say">"No. Different."</span> He opened his eyes. <span class="say">"Different means it's still alive."</span></p>
+<p>Then he scooped a ladle of fresh sauce from the jar and poured it in. Ladle number 47,036.</p>
+<p>Masaru arrived last. He brought no jar of sauce, because he had never had one. He carried in a crate of eels, every one of them skinny, from the reject bin of his sorting machine. <span class="say">"Grill these,"</span> he said curtly. <span class="say">"Let's see if an eel that swims a lot really tastes better."</span></p>
+<p>As everyone sat around the counter eating the first eel meal in the scorched restaurant, Nam opened his sketchbook, tore out eight pages and laid them along the counter beside the new pot. The first page showed the wooden ladle and the gold cup. The second showed the unlocked back door. The third showed two hands, one holding a stopwatch, one holding a fan. The fourth showed a bag of chocolate flying over a crowd, next to the wall of certificates. Page 5 showed twelve jars of sauce on their way up to Yanaka. Page 6 showed the red tape line and the horizon seen from the 10th floor. Page 7 showed Old Gen sitting in the late wife's chair. Page 8 showed the segments of lotus root joined together under the mud.</p>
+<p>No one lectured. Each person picked up a page and said one sentence. Ryū took the page with the two hands: <span class="say">"I can time an eel. I can't time you, Gen-san."</span> Nanami took the page with the wall of certificates: <span class="say">"I'm Nanami."</span> Thoa took the page with the tape line and laughed: <span class="say">"The teapot can come and go as it likes now."</span> Đức took the page with the door: <span class="say">"A door left open is so people can come in of their own accord."</span> Masaru took the page with the twelve jars, looked at it for a long time, then put it down without a word. Old Gen took the page with the lotus roots and nodded.</p>
+<p>Towards noon Kenji phoned. The cameraman had kept his camera rolling the whole time the day before: Ryū throwing away his stopwatch and carrying Old Gen out of the back door, Nanami standing on a chair leading the customers to the pond, Masaru running in with the fire extinguisher. The station had received thousands of messages. Next year they wanted to invite Hasu-an back to compete.</p>
+<p>Ryū held the phone and looked at Old Gen, as if asking.</p>
+<p><span class="say">"Of course we'll go,"</span> said Old Gen. <span class="say">"Compete for the fun of it. If we win, we win; if we lose, we come home and keep grilling."</span> He pointed the ladle at the new pot. <span class="say">"If you bring a cup home, you can put it next to the sauce pot. Just don't put it on the lid."</span></p>
+<aside class="kbox" id="k15"><div class="kt">CONCEPT 15</div><div class="kn">The infinite game can contain finite games</div><p><b class="kh">Carse's idea:</b> Carse does not tell us to give up every game played to win. The infinite player can still take part in <b>finite games</b>: still compete, still try to win. But they play them as small rounds <b>within</b> a larger game, and never let the small round swallow the larger one.</p><p><b class="kh">In the story:</b> The new sauce pot is restarted from thirteen jars that had "gone on a trip": it can live on because it had been given away. When the TV station invites the restaurant back next year, Old Gen tells Ryū to go: if they win, they win; if they lose, they come home and keep grilling; the cup can sit next to the sauce pot, "just don't put it on the lid".</p><p><b class="kh">The takeaway:</b> We do not have to choose between competing and living at ease. We only need to know which is the small round and which is the larger game, and never let the cup weigh down the lid of the pot.</p></aside>
+<p>Ryū picked his stopwatch up out of the ash. The glass was broken and the hands stood still at 4 minutes 10 seconds. He wiped it on his shirt and set it on the shelf beside the cracked pot.</p>
+<p>That night Nam wrote:</p>
+<p><span class="say">"One day after the Day of the Ox. Sauce pot: thirteen jars, one more ladle. Ryū: stopwatch stopped at 4 minutes 10 seconds."</span></p>
+<div class="leg" id="ket"><div class="no">EPILOGUE · THE DAY OF THE OX, A YEAR LATER</div><h2>One more ladle</h2><div class="pl">Hasu-an · Shinobazu Pond in lotus season</div><div class="orn">❦</div></div>
+<p class="first">A year later, Hasu-an had been repaired. The scorched wooden beam was not replaced; Old Gen had it planed smooth and made into a long shelf. On the shelf sat the cracked pot, mended by a potter from Yanaka in the <i>kintsugi</i> way: the crack joined with lacquer mixed with gold powder, so that now a golden line ran from its rim to its base. Beside it lay the stopwatch with its broken glass, the hands still at 4 minutes 10 seconds.</p>
+<p>Masaru still dealt in eels, still haggled, still wore a stiffly starched white shirt. But he had taken down half his wall of certificates and hung in their place his father's debt ledger, in a glass frame. Every Day of the Ox he set aside part of his profit for a research group working to raise eels from eggs, and he sold the thin eels from his reject bin cheaply to the small restaurants of Yanaka. <span class="say">"My name is still Victory,"</span> he said. <span class="say">"It's just that now I count how many restaurants are still open."</span></p>
+<p>Nanami still made videos, but now she filmed the chocolate seller in Ameyoko, the old woman at the chicken shop, the lotus buds at seven in the morning. Her follower count went up and down, and she no longer checked it every hour. The restaurant still had 3.6 stars.</p>
+<p>Ryū still liked to win. This year he went to "Eel King" and came second; he was happy for three days, then came back and kept grilling. He still taped up the kitchen floor, but now with green tape, and with a wide path left for Thoa's teapot. Now and then, when the restaurant was very busy, people could still hear him muttering <span class="say">"6 minutes 40 seconds"</span>. Then he would tilt his head, listen to the fat, and leave the eel on the grill a little longer.</p>
+<p>At seven in the morning on that year's Day of the Ox, the lotuses on the pond opened again. Old Gen, now seventy-nine, lifted the lid of the sauce pot. He did not pour the first ladle of the day as he always had. He handed the wooden ladle to Ryū.</p>
+<p><span class="say">"Today, you pour."</span></p>
+<p>Ryū took the ladle, his hand trembling slightly. <span class="say">"And tomorrow?"</span></p>
+<p><span class="say">"We'll see about tomorrow."</span></p>
+<p>Ryū scooped a ladle of fresh sauce from the jar, poured it into the pot, and tapped the ladle twice against the side, as if knocking on a door. Old Gen opened his cloth-bound notebook and handed Ryū the pen. Ryū wrote a number: 47,401.</p>
+<aside class="kbox" id="k16"><div class="kt">CONCEPT 16</div><div class="kn">There is only one infinite game</div><p><b class="kh">Carse's idea:</b> Carse closes his book with the thought that <b>there is only one infinite game</b>, and its only purpose is that the play should not stop. The infinite player does not need to announce who has won or who will take over; they invite others into the game and let its rules change gradually with each new player.</p><p><b class="kh">In the story:</b> Old Gen hands over neither the restaurant nor a title. He simply gives Ryū the ladle and says "today, you pour", and tomorrow they will see. The cracked pot, mended with gold, sits on the shelf, while the new pot, restarted from thirteen jars of sauce from thirteen kitchens, is still topped up every morning.</p><p><b class="kh">The takeaway:</b> What is most worth keeping is usually not a victory, but the fact that someone goes on playing after us. Today, what ladle can I add to the game we all share?</p></aside>
+<p>On the 10th-floor balcony, Thoa poured lotus tea into two cups. Đức had already lit the grill for the evening shift. Nam stood looking down at the pond covered in green leaves, where the pink lotus buds were opening, then opened his second sketchbook and wrote its first line:</p>
+<p><span class="say">"This year's Day of the Ox has passed. Sauce pot: one more ladle. Nobody's counting."</span></p>
+</div>
+<h2 class="band" id="s-doc">READ ON · GO DEEPER<span>Three levels of reading, depending on your time</span></h2><div class="rule"></div>
+<p class="keyintro">You have just met 16 concepts in the story. Click a concept name to go back to its box in the story, or click a link in the Level 2 or Level 3 column to read more:</p><div class="ktwrap"><table class="ktable"><thead><tr><th>STT</th><th>Concept</th><th>Level 2 · Summary</th><th>Level 3 · Full text</th></tr></thead><tbody><tr id="kr1"><td class="n">1</td><td><a href="#k1">Finite games and infinite games</a></td><td><a href="en-tang2.html#s2-1">Summary, idea 1</a></td><td><a href="en-index.html#ch1">Chapter 1</a></td></tr><tr id="kr2"><td class="n">2</td><td><a href="#k2">Training and education</a></td><td><a href="en-tang2.html#s2-4">Summary, idea 4</a></td><td><a href="en-index.html#ch2">Chapter 2</a></td></tr><tr id="kr3"><td class="n">3</td><td><a href="#k3">Whoever must play cannot play</a></td><td><a href="en-tang2.html#s2-2">Summary, idea 2</a></td><td><a href="en-index.html#ch2">Chapter 2</a></td></tr><tr id="kr4"><td class="n">4</td><td><a href="#k4">Seriousness and playfulness</a></td><td><a href="en-tang2.html#s2-2">Summary, idea 2</a></td><td><a href="en-index.html#ch2">Chapter 2</a>, <a href="en-index.html#ch5">Chapter 5</a></td></tr><tr id="kr5"><td class="n">5</td><td><a href="#k5">Titles and names</a></td><td><a href="en-tang2.html#s2-3">Summary, idea 3</a></td><td><a href="en-index.html#ch3">Chapter 3</a></td></tr><tr id="kr6"><td class="n">6</td><td><a href="#k6">Power and strength</a></td><td><a href="en-tang2.html#s2-3">Summary, idea 3</a></td><td><a href="en-index.html#ch3">Chapter 3</a>, <a href="en-index.html#ch9">Chapter 9</a></td></tr><tr id="kr7"><td class="n">7</td><td><a href="#k7">Boundaries and horizons</a></td><td><a href="en-tang2.html#s2-6">Summary, idea 6</a></td><td><a href="en-index.html#ch8">Chapter 8</a></td></tr><tr id="kr8"><td class="n">8</td><td><a href="#k8">Time used up and time generated</a></td><td><a href="en-tang2.html#s2-4">Summary, idea 4</a></td><td><a href="en-index.html#ch7">Chapter 7</a></td></tr><tr id="kr9"><td class="n">9</td><td><a href="#k9">Theatrical and dramatic</a></td><td><a href="en-tang2.html#s2-2">Summary, idea 2</a></td><td><a href="en-index.html#ch2">Chapter 2</a>, <a href="en-index.html#ch9">Chapter 9</a></td></tr><tr id="kr10"><td class="n">10</td><td><a href="#k10">Being your own genius</a></td><td><a href="en-tang2.html#s2-4">Summary, idea 4</a></td><td><a href="en-index.html#ch6">Chapter 6</a></td></tr><tr id="kr11"><td class="n">11</td><td><a href="#k11">The machine and the garden</a></td><td><a href="en-tang2.html#s2-7">Summary, idea 7</a></td><td><a href="en-index.html#ch10">Chapter 10</a></td></tr><tr id="kr12"><td class="n">12</td><td><a href="#k12">Society and culture</a></td><td><a href="en-tang2.html#s2-6">Summary, idea 6</a></td><td><a href="en-index.html#ch8">Chapter 8</a></td></tr><tr id="kr13"><td class="n">13</td><td><a href="#k13">Death and immortality</a></td><td><a href="en-tang2.html#s2-5">Summary, idea 5</a></td><td><a href="en-index.html#ch4">Chapter 4</a></td></tr><tr id="kr14"><td class="n">14</td><td><a href="#k14">Storytelling and listening</a></td><td><a href="en-tang2.html#s2-8">Summary, idea 8</a></td><td><a href="en-index.html#ch11">Chapter 11</a></td></tr><tr id="kr15"><td class="n">15</td><td><a href="#k15">The infinite game can contain finite games</a></td><td><a href="en-tang2.html#s2-1">Summary, idea 1</a></td><td><a href="en-index.html#ch1">Chapter 1</a>, <a href="en-index.html#ch12">Chapter 12</a></td></tr><tr id="kr16"><td class="n">16</td><td><a href="#k16">There is only one infinite game</a></td><td><a href="en-tang2.html#s2-8">Summary, idea 8</a></td><td><a href="en-index.html#ch12">Chapter 12</a>, <a href="en-index.html#ket">Conclusion</a></td></tr></tbody></table></div><div style="height:22px"></div>
+<div class="levels">
+<a class="lvlink" href="en-tang1.html"><div class="lv" style="border-top:4px solid var(--wine);background:#f2dfdb"><div class="h">Level 1 · The Story</div><div class="m">44 MINUTES · THIS PAGE</div><p>The Sauce Pot No One May Scrape Dry: ten days beside Shinobazu Pond, Tokyo, when a four-generation eel restaurant is invited to compete on "Eel King".</p></div></a>
+<a class="lvlink" href="en-tang2.html"><div class="lv" style="border-top:4px solid var(--ochre)"><div class="h">Level 2 · The Summary</div><div class="m">30 MINUTES</div><p>Each pillar idea on its own page: explanation, examples, a line to remember, ways to apply it.</p></div></a>
+<a class="lvlink" href="en-index.html"><div class="lv" style="border-top:4px solid var(--moss)"><div class="h">Level 3 · Full text</div><div class="m">14 CHAPTERS</div><p>Fourteen essays and a conclusion, each with a diagram to help you remember.</p></div></a>
+</div>
+<footer>A fictional story written by the editor to illustrate the ideas of James P. Carse; it does not appear in the original book. The Hasu-an restaurant, the "Eel King" show, all the characters, the earthquake and the fire are fictional; the Ikenohata Sky Heights building is used only as a setting, and every detail about the building in the story is imagined. Real details used: Shinobazu Pond in Ueno Park, its lotuses in full bloom in July and August, opening roughly from seven to nine in the morning; Bentendō temple on the pond's island, built up in the 17th century in imitation of Chikubu Island on Lake Biwa; the Edo-period teahouse serving lotus rice; the midsummer Day of the Ox (Doyō no Ushi no Hi) and the tale of Hiraga Gennai; the eel-trade saying "three years to skewer, eight years to split, a lifetime to grill"; Tokyo-style eel split down the back, grilled plain, steamed, then dipped in sauce (steaming dates from the Meiji era); binchōtan charcoal from Kishu, sanshō pepper, kimo-sui eel-liver soup, unajū eel rice; the topped-up sauce (tsugi-tare) of long-established eel houses, one of which kept its sauce in an air-raid shelter in 1945; Ameyoko market under the railway tracks and its shouted-price chocolate selling (tataki-uri); anmitsu; Yanaka Ginza street, the Yūyake Dandan steps, Yanaka's escape from most of the 1945 destruction, menchi-katsu; Nezu Shrine; Kyu-Iwasaki-tei garden (1896); the Skytree tower; Usagiya's dorayaki (1913); Japanese eels spawning in the sea near the Mariana Islands and not yet raised from eggs on a commercial scale; the kintsugi art of mending pottery with lacquer and gold; tea scented inside lotus flowers in Quảng An village on Hanoi's West Lake; Hanoi bún chả.</footer>
+</div>
+<button class="toc-btn" id="btnToc" title="Open contents" type="button"><span class="ic">☰</span>CONTENTS</button>
+<div id="scrim"></div>
+<aside aria-label="Contents" id="drawer"><div class="dh"><b>Contents</b><button aria-label="Close" class="x" id="btnClose" type="button">×</button></div>
+<ol><li><a href="#cach-doc">How to read this page</a></li><li><a href="#mo-dau">Prologue: Seven in the morning, the lotus opens</a></li><li><a href="#chang-1">Nine days to go: Split down the back, not the belly</a></li><li><a href="#chang-2">Seven days to go: A thousand yen a bag</a></li><li><a href="#chang-3">Six days to go: A man named Victory</a></li><li><a href="#chang-4">Five days to go: Looking down from the 10th floor</a></li><li><a href="#chang-5">Three days to go: A script for a single tear</a></li><li><a href="#chang-6">Two days to go: The eel no one can raise from an egg</a></li><li><a href="#chang-7">The Day of the Ox: The ground shakes at seventeen minutes past twelve</a></li><li><a href="#chang-8">The day after: Thirteen little jars of sauce</a></li><li><a href="#ket">Epilogue: One more ladle</a></li><li><a href="#s-doc">List of concepts · Read on</a></li></ol><div class="other"><a href="en-tang2.html">→ Level 2 · The Summary (30-minute read)</a><a href="en-index.html">→ Level 3 · Full text</a><a href="en-index.html#chon-tang">→ Back to choosing a level</a></div></aside>
+<script>(function(){var d=document.getElementById('drawer'),s=document.getElementById('scrim');
+function o(){d.classList.add('open');s.classList.add('open');}function c(){d.classList.remove('open');s.classList.remove('open');}
+document.getElementById('btnToc').addEventListener('click',o);document.getElementById('btnClose').addEventListener('click',c);s.addEventListener('click',c);
+d.addEventListener('click',function(e){if(e.target.closest('a'))c();});document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script>
+<a class="home3d" href="en-index.html#chon-tang" title="Back to choosing a reading level"><span class="ic">⌂</span>HOME</a><script>
+(function(){
+  try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch(e){}
+  var fromHome=false;
+  try{ fromHome=sessionStorage.getItem('kwHome')==='1'; sessionStorage.removeItem('kwHome'); }catch(e){}
+  function top(){ window.scrollTo(0,0); }
+  if(location.hash==='#chon-tang' && !fromHome){
+    try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){}
+    top(); window.addEventListener('load',top);
+  } else if(!location.hash){
+    top(); window.addEventListener('load',top);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a.home3d, a[href$="#chon-tang"]');
+    if(a){ try{ sessionStorage.setItem('kwHome','1'); }catch(err){} }
+  },true);
+})();
+</script><script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.kbox .kl a, .ktable a[href^="en-tang2"], .ktable a[href^="en-index"]');if(!a)return;var b=a.closest('.kbox, tr');try{sessionStorage.setItem('kwBack','en-tang1.html#'+b.id);}catch(err){}},true);</script>
+<!--SUA-BEGIN-->
+<style id="sua-style">
+#suabar{position:fixed;left:14px;bottom:18px;z-index:9999;display:flex;flex-direction:column;gap:8px;font-family:"Times New Roman",serif}
+#suabar button{font:bold 16px "Times New Roman",serif;letter-spacing:.04em;padding:11px 16px;border-radius:24px;border:1px solid #2b4f4c;cursor:pointer;color:#fff;background:#2f6f6a;box-shadow:0 4px 0 #1e4744,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.img{background:#55663a;border-color:#3a4727;box-shadow:0 4px 0 #3a4727,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.del{background:#6a5f4e;border-color:#4a4134;box-shadow:0 4px 0 #4a4134,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.save{background:#a3702a;border-color:#6e4a18;box-shadow:0 4px 0 #6e4a18,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.off{background:#7d2f2b;border-color:#5e1c18;box-shadow:0 4px 0 #5e1c18,0 6px 12px rgba(0,0,0,.25)}
+#suabar .note{background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:8px 12px;font-size:15px;max-width:260px;line-height:1.4;color:#2f2a22;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+body.sua-on [data-sid]:hover{outline:2px dashed #a3702a;outline-offset:2px}
+body.sua-on [data-sid]:focus-within{outline:2px solid #2f6f6a}
+body.sua-on .sua-changed{background:#fff3c4}
+#suafmt{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:9999;display:none;flex-wrap:wrap;align-items:center;gap:6px;max-width:min(760px,calc(100vw - 340px));background:#fffdf3;border:1px solid #e2d4a8;border-radius:14px;padding:8px 10px;box-shadow:0 4px 16px rgba(0,0,0,.2);font:15px "Times New Roman",serif;color:#2f2a22}
+#suafmt .lb{font-weight:bold;margin-right:2px}
+#suafmt button{font:bold 16px "Times New Roman",serif;min-width:34px;height:34px;padding:0 8px;border:1px solid #cdbf94;border-radius:8px;background:#fff;color:#2f2a22;cursor:pointer}
+#suafmt button:hover{background:#f6ecd0}
+#suafmt select{font:15px "Times New Roman",serif;height:34px;border:1px solid #cdbf94;border-radius:8px;background:#fff;padding:0 4px}
+#suafmt .sw{width:26px;min-width:26px;height:26px;padding:0;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #bbb}
+#suafmt .sep{width:1px;height:26px;background:#e2d4a8;margin:0 2px}
+@media (max-width:900px){#suafmt{top:56px;bottom:auto;max-width:calc(100vw - 20px)}}
+@media print{#suabar,#suafmt{display:none}}
+</style>
+<script id="sua-script">
+(function(){
+  var local = location.protocol === 'file:' || /[?&]sua=1/.test(location.search);
+  if (!local) return;
+  var BL = 'h1,h2,h3,h4,h5,h6,p,li,td,th,figcaption,blockquote,dt,dd,div';
+  function leaves(){
+    return [].filter.call(document.body.querySelectorAll(BL), function(e){
+      return !e.closest('#suabar,#suafmt,script,style,svg,noscript') && !e.querySelector(BL) && (e.textContent.trim() || e.querySelector('img'));
+    });
+  }
+  var P = {};
+  var seq = 0, orig = {}, editing = false, dirty = false;
+  function clean(h){ return h.replace(/\s(data-sid|contenteditable|spellcheck)="[^"]*"/g, '').replace(/\s?class="sua-changed"/g, ''); }
+  function init(){
+    var dataEl = document.getElementById('sua-data');
+    try { if (dataEl) P = JSON.parse(dataEl.textContent); } catch(err) {}
+    var L = leaves();
+    L.forEach(function(e){ var s = +e.getAttribute('data-sid'); if (s > seq) seq = s; });
+    Object.keys(P).forEach(function(s){ if (+s > seq) seq = +s; });
+    L.forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (!s || orig[s]) { seq++; s = String(seq); e.setAttribute('data-sid', s); }
+      orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+    });
+  }
+  function collect(){
+    var seen = {}, prev = null, n = 0;
+    leaves().forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (s && !seen[s] && orig[s]) {
+        seen[s] = 1;
+        if (e.innerHTML !== orig[s].html) {
+          var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+          p.after = clean(e.innerHTML);
+        }
+        prev = s;
+      } else {
+        seq++; s = String(seq); e.setAttribute('data-sid', s);
+        var cl = (e.className || '').replace('sua-changed', '').trim();
+        P[s] = { before: null, tag: e.tagName.toLowerCase(), anchor: prev, after: clean(e.innerHTML) };
+        if (cl) P[s].cls = cl;
+        if (prev) P[s].anchorText = (P[prev] && P[prev].before != null) ? P[prev].before : (orig[prev] ? orig[prev].text : null);
+        if (e.getAttribute('style')) P[s].style = e.getAttribute('style');
+        orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+        seen[s] = 1; prev = s;
+      }
+    });
+    Object.keys(orig).forEach(function(s){
+      if (seen[s]) return;
+      if (P[s] && P[s].before === null) { delete P[s]; return; }
+      var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+      p.deleted = true;
+    });
+    Object.keys(P).forEach(function(s){ n++; });
+    return n;
+  }
+  function save(){
+    var n = collect();
+    var root = document.documentElement.cloneNode(true);
+    var bar = root.querySelector('#suabar'); if (bar) bar.remove(); var fm = root.querySelector('#suafmt'); if (fm) fm.remove();
+    var b = root.querySelector('body'); b.removeAttribute('contenteditable'); b.classList.remove('sua-on');
+    [].forEach.call(root.querySelectorAll('.sua-changed'), function(e){ e.classList.remove('sua-changed'); if (!e.className) e.removeAttribute('class'); });
+    var old = root.querySelector('#sua-data'); if (old) old.remove();
+    var d = document.createElement('script'); d.type = 'application/json'; d.id = 'sua-data';
+    d.textContent = JSON.stringify(P).replace(/</g, '\\u003c');
+    root.querySelector('body').appendChild(d);
+    var html = '<!DOCTYPE html>\n' + root.outerHTML;
+    var name = (location.pathname.split('/').pop() || 'trang.html').replace(/(-DA-SUA)?\.html?$/i, '') + '-DA-SUA.html';
+    var blob = new Blob([html], { type: 'text/html' });
+    function fallback(){
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      dirty = false;
+      note('Đã lưu tệp <b>' + name + '</b> (' + n + ' chỗ sửa) vào thư mục <b>Downloads (Tải về)</b>. Bấm Ctrl+J để xem. Gửi tệp này vào chat cho Claude.');
+    }
+    if (window.showSaveFilePicker) {
+      window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Trang HTML', accept: { 'text/html': ['.html'] } }] })
+        .then(function(h){ return h.createWritable().then(function(w){ return w.write(blob).then(function(){ return w.close(); }); }).then(function(){
+          dirty = false;
+          note('Đã lưu tệp <b>' + h.name + '</b> (' + n + ' chỗ sửa) vào đúng thư mục bạn vừa chọn. Gửi tệp này vào chat cho Claude.');
+        }); })
+        .catch(function(err){ if (err && err.name === 'AbortError') { note('Bạn đã bấm Hủy, chưa lưu. Bấm <b>💾 LƯU</b> lại khi sẵn sàng.'); } else { fallback(); } });
+    } else { fallback(); }
+  }
+  var bar, btnEdit, btnSave, btnImg, btnDel, fileIn, noteEl, lastRange = null;
+  document.addEventListener('selectionchange', function(){
+    if (!editing) return;
+    var sel = window.getSelection();
+    if (sel && sel.rangeCount && !(sel.anchorNode && sel.anchorNode.parentElement && sel.anchorNode.parentElement.closest('#suabar,#suafmt'))) lastRange = sel.getRangeAt(0).cloneRange();
+  });
+  function curLeaf(){
+    var n = lastRange && lastRange.startContainer; if (!n) return null;
+    var el = n.nodeType === 1 ? n : n.parentElement;
+    return el && el.closest('[data-sid]');
+  }
+  function removeBox(){
+    var n = lastRange && lastRange.startContainer;
+    var el = n && (n.nodeType === 1 ? n : n.parentElement);
+    if (!el || el.closest('#suabar,#suafmt')) { note('Hãy bấm vào khung hoặc đoạn muốn xóa trước, rồi bấm <b>🗑 XÓA KHUNG</b>.'); return; }
+    function desc(x){ var t = (x.innerText || x.textContent || '').replace(/\s+/g, ' ').trim(); return x.querySelector('img') && !t ? 'hình này' : (t ? '«' + t.slice(0, 60) + (t.length > 60 ? '…' : '') + '»' : 'khung trống này'); }
+    var outer = el.closest('aside, figure, blockquote, .sua-img, .kbox, .callout, .tip, .chars, .guide2');
+    var inner = el.closest('li, p, h1, h2, h3, h4, h5, h6, td, [data-sid]');
+    var box = null;
+    if (outer && outer !== document.body) {
+      if (window.confirm('Xóa CẢ KHUNG ' + desc(outer) + '?')) box = outer;
+      else if (inner && inner !== outer && outer.contains(inner) && window.confirm('Chỉ xóa ĐOẠN ' + desc(inner) + '?')) box = inner;
+      else return;
+    } else if (inner && inner !== document.body) {
+      if (!window.confirm('Xóa ' + desc(inner) + '?')) return;
+      box = inner;
+    } else { note('Không tìm thấy khung để xóa ở chỗ này.'); return; }
+    box.parentNode.removeChild(box);
+    dirty = true; lastRange = null;
+    note('Đã xóa. Muốn lấy lại: bấm Ctrl+Z ngay, hoặc mở lại tệp trước khi lưu. Xong bấm <b>💾 LƯU</b>.');
+  }
+  function insertImage(file){
+    var leaf = curLeaf();
+    if (!leaf) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi chèn hình lại.'); return; }
+    var rd = new FileReader();
+    rd.onload = function(){
+      var im = new Image();
+      im.onload = function(){
+        var W = Math.min(1100, im.naturalWidth), H = Math.round(im.naturalHeight * W / im.naturalWidth);
+        var c = document.createElement('canvas'); c.width = W; c.height = H;
+        var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(im, 0, 0, W, H);
+        var url = c.toDataURL('image/jpeg', 0.82);
+        var cap = window.prompt('Chú thích dưới hình (có thể để trống):', '') || '';
+        var p = document.createElement('p'); p.className = 'sua-img';
+        p.setAttribute('style', 'text-align:center;margin:1.2em 0');
+        p.innerHTML = '<img src="' + url + '" alt="' + cap.replace(/"/g, '&quot;') + '" style="max-width:100%;height:auto;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.18)">' + (cap ? '<br><i style="font-size:.9em;color:#6a5f4e">' + cap.replace(/</g, '&lt;') + '</i>' : '');
+        leaf.parentNode.insertBefore(p, leaf.nextSibling);
+        p.classList.add('sua-changed'); dirty = true;
+        note('Đã chèn hình bên dưới đoạn bạn chọn. Muốn bỏ hình: bấm vào hình rồi nhấn Delete. Xong bấm <b>💾 LƯU</b>.');
+      };
+      im.src = rd.result;
+    };
+    rd.readAsDataURL(file);
+  }
+
+  var fmt;
+  function restore(){
+    if (!lastRange) return false;
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(lastRange); return true;
+  }
+  function cmd(name, val, css){
+    if (!restore()) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi trước, rồi mới chọn màu, cỡ chữ hay kiểu chữ.'); return; }
+    if (lastRange.collapsed && name !== 'removeFormat') { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi (kéo chuột qua chữ), rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, css !== false);
+    document.execCommand(name, false, val);
+    dirty = true;
+    var sel = window.getSelection(); if (sel.rangeCount) lastRange = sel.getRangeAt(0).cloneRange();
+  }
+  function setSize(px){
+    if (!restore() || lastRange.collapsed) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi cỡ, rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, false);
+    document.execCommand('fontSize', false, '7');
+    [].forEach.call(document.querySelectorAll('font[size="7"]'), function(f){
+      var sp = document.createElement('span'); sp.style.fontSize = px + 'px'; sp.style.lineHeight = '1.5';
+      while (f.firstChild) sp.appendChild(f.firstChild);
+      f.parentNode.replaceChild(sp, f);
+    });
+    dirty = true;
+  }
+  function buildFmt(){
+    fmt = document.createElement('div'); fmt.id = 'suafmt'; fmt.setAttribute('contenteditable', 'false');
+    function btn(label, title, fn, cls, bg){
+      var b = document.createElement('button'); b.type = 'button'; b.innerHTML = label; b.title = title; if (cls) b.className = cls; if (bg) b.style.background = bg;
+      b.onmousedown = function(e){ e.preventDefault(); }; b.onclick = fn; fmt.appendChild(b); return b;
+    }
+    function sel(title, opts, fn){
+      var x = document.createElement('select'); x.title = title;
+      opts.forEach(function(o){ var op = document.createElement('option'); op.value = o[0]; op.textContent = o[1]; x.appendChild(op); });
+      x.onchange = function(){ if (x.value) fn(x.value); x.selectedIndex = 0; }; fmt.appendChild(x); return x;
+    }
+    function sep(){ var d = document.createElement('span'); d.className = 'sep'; fmt.appendChild(d); }
+    var lb = document.createElement('span'); lb.className = 'lb'; lb.textContent = 'Chữ:'; fmt.appendChild(lb);
+    btn('<b>B</b>', 'In đậm (Ctrl+B)', function(){ cmd('bold', null, false); });
+    btn('<i>I</i>', 'In nghiêng (Ctrl+I)', function(){ cmd('italic', null, false); });
+    btn('<u>U</u>', 'Gạch dưới (Ctrl+U)', function(){ cmd('underline', null, false); });
+    sep();
+    sel('Cỡ chữ', [['', 'Cỡ chữ'], ['15', 'Nhỏ (15)'], ['17', 'Hơi nhỏ (17)'], ['19', 'Vừa (19)'], ['22', 'To (22)'], ['26', 'Rất to (26)'], ['32', 'Tiêu đề (32)']], function(v){ setSize(v); });
+    sel('Kiểu chữ', [['', 'Kiểu chữ'], ['Times New Roman', 'Times New Roman'], ['Arial', 'Arial'], ['Tahoma', 'Tahoma'], ['Verdana', 'Verdana'], ['Georgia', 'Georgia'], ['Segoe UI', 'Segoe UI']], function(v){ cmd('fontName', v); });
+    sep();
+    var lb2 = document.createElement('span'); lb2.className = 'lb'; lb2.textContent = 'Màu:'; fmt.appendChild(lb2);
+    [['#2f2a22', 'Đen'], ['#7d2f2b', 'Đỏ rượu'], ['#c0392b', 'Đỏ tươi'], ['#a3702a', 'Vàng đất'], ['#55663a', 'Xanh rêu'], ['#2f6f6a', 'Xanh ngọc'], ['#2c5d8a', 'Xanh dương'], ['#5b3f63', 'Tím mận']].forEach(function(c){
+      btn('', 'Chữ màu ' + c[1], function(){ cmd('foreColor', c[0]); }, 'sw', c[0]);
+    });
+    sep();
+    btn('<span style="background:#fff1a8;padding:0 4px">Tô vàng</span>', 'Tô nền vàng cho chữ', function(){ cmd('hiliteColor', '#fff1a8'); });
+    btn('Xóa định dạng', 'Bỏ màu, cỡ, kiểu chữ của đoạn đang bôi đen', function(){ cmd('removeFormat', null, false); });
+    document.body.appendChild(fmt);
+  }
+  function note(h){ noteEl.innerHTML = h; noteEl.style.display = h ? 'block' : 'none'; }
+  function toggle(){
+    editing = !editing;
+    document.body.contentEditable = editing ? 'true' : 'false';
+    document.body.spellcheck = false;
+    document.body.classList.toggle('sua-on', editing);
+    bar.setAttribute('contenteditable', 'false');
+    btnEdit.textContent = editing ? '✓ XONG SỬA' : '✎ SỬA';
+    btnEdit.className = editing ? 'off' : '';
+    btnSave.style.display = editing || dirty ? 'block' : 'none';
+    btnImg.style.display = editing ? 'block' : 'none';
+    btnDel.style.display = editing ? 'block' : 'none';
+    if (fmt) fmt.style.display = editing ? 'flex' : 'none';
+    note(editing ? 'Bấm vào chữ bất kỳ để sửa, như sửa Word. Ctrl+Z để hoàn tác. Đổi màu, cỡ, kiểu chữ: <b>bôi đen</b> chữ rồi chọn trên thanh <b>Chữ / Màu</b>. Thêm hình: bấm vào đoạn văn rồi bấm <b>🖼 CHÈN HÌNH</b>. Xóa một khung hay đoạn (kể cả khung trống): bấm vào nó rồi bấm <b>🗑 XÓA KHUNG</b> (hoặc dán hình bằng Ctrl+V). Xong bấm <b>💾 LƯU</b>.' : '');
+  }
+  function build(){
+    bar = document.createElement('div'); bar.id = 'suabar'; bar.setAttribute('contenteditable', 'false');
+    noteEl = document.createElement('div'); noteEl.className = 'note'; noteEl.style.display = 'none';
+    btnEdit = document.createElement('button'); btnEdit.textContent = '✎ SỬA'; btnEdit.onclick = toggle;
+    btnSave = document.createElement('button'); btnSave.className = 'save'; btnSave.textContent = '💾 LƯU'; btnSave.style.display = 'none'; btnSave.onclick = save;
+    fileIn = document.createElement('input'); fileIn.type = 'file'; fileIn.accept = 'image/*'; fileIn.style.display = 'none';
+    fileIn.onchange = function(){ if (fileIn.files[0]) insertImage(fileIn.files[0]); fileIn.value = ''; };
+    btnImg = document.createElement('button'); btnImg.className = 'img'; btnImg.textContent = '🖼 CHÈN HÌNH'; btnImg.style.display = 'none';
+    btnImg.onmousedown = function(e){ e.preventDefault(); };
+    btnImg.onclick = function(){ if (!curLeaf()) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi bấm 🖼 CHÈN HÌNH.'); return; } fileIn.click(); };
+    btnDel = document.createElement('button'); btnDel.className = 'del'; btnDel.textContent = '🗑 XÓA KHUNG'; btnDel.style.display = 'none';
+    btnDel.onmousedown = function(e){ e.preventDefault(); }; btnDel.onclick = removeBox;
+    bar.appendChild(noteEl); bar.appendChild(btnDel); bar.appendChild(btnImg); bar.appendChild(btnSave); bar.appendChild(btnEdit); bar.appendChild(fileIn);
+    document.body.appendChild(bar);
+  }
+  document.addEventListener('click', function(e){
+    if (!editing) return;
+    var a = e.target.closest && e.target.closest('a');
+    if (a && !a.closest('#suabar,#suafmt')) { e.preventDefault(); }
+  }, true);
+  document.addEventListener('input', function(e){
+    if (!editing) return;
+    dirty = true;
+    var el = e.target.nodeType === 1 ? e.target : e.target.parentElement;
+    var sel = window.getSelection(); var n = sel && sel.anchorNode;
+    var leaf = n && (n.nodeType === 1 ? n : n.parentElement); leaf = leaf && leaf.closest('[data-sid]');
+    if (leaf) leaf.classList.add('sua-changed');
+  }, true);
+  document.addEventListener('paste', function(e){
+    if (!editing) return;
+    e.preventDefault();
+    var cd = e.clipboardData || window.clipboardData;
+    var items = cd && cd.items ? [].slice.call(cd.items) : [];
+    var imgItem = items.filter(function(it){ return it.kind === 'file' && /^image\//.test(it.type); })[0];
+    if (imgItem) { insertImage(imgItem.getAsFile()); return; }
+    var t = cd.getData('text/plain');
+    document.execCommand('insertText', false, t);
+  }, true);
+  document.addEventListener('drop', function(e){
+    if (!editing) return;
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    e.preventDefault();
+    if (f && /^image\//.test(f.type)) {
+      var r = document.caretRangeFromPoint && document.caretRangeFromPoint(e.clientX, e.clientY);
+      if (r) lastRange = r;
+      insertImage(f);
+    }
+  }, true);
+  document.addEventListener('dragover', function(e){ if (editing) e.preventDefault(); }, true);
+  window.addEventListener('beforeunload', function(e){ if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+  function start(){ init(); build(); buildFmt(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!--SUA-END-->
+<div id="lb" role="dialog" aria-label="Large image"><button type="button" aria-label="Close">×</button><img alt=""><div><p></p></div></div>
+<script id="hinh-js">(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img'),cp=lb.querySelector('p');
+function close(){lb.classList.remove('on');im.src='';}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.fig');if(a){e.preventDefault();im.src=a.getAttribute('href');im.alt=a.dataset.cap;cp.textContent=a.dataset.cap;lb.classList.add('on');return;}
+if(lb.classList.contains('on')&&!e.target.closest('#lb img'))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();</script><script id="lang-sw-js">(function(){function f(){var n=document.querySelector('nav.tiernav'),b=document.getElementById('btnToc');if(!n||!b)return;b.style.top=(n.getBoundingClientRect().height+8)+'px';}window.addEventListener('load',f);window.addEventListener('resize',f);f();})();</script></body></html>
