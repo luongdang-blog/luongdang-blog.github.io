@@ -1,4 +1,4 @@
-# LUONG DANG – NHẠC, SÁCH, TIẾNG ANH
+# LUONG DANG – NHẠC VÀ SÁCH
 
 Trang chủ: **https://luongdang-blog.github.io**
 
@@ -7,7 +7,6 @@ Trang chủ: **https://luongdang-blog.github.io**
 | Trang cổng | `index.html` | / |
 | Nhạc | `nhac/` | /nhac/ |
 | Sách tóm tắt – phân tích | `sach/` | /sach/ |
-| Học nghe và đàm thoại tiếng Anh | `tieng-anh/` | /tieng-anh/ |
 
 Kiểu chữ, màu, thanh menu dùng chung: `assets/site.css`.
 Thêm sách: đặt file bài phân tích vào `sach/` (tên không dấu, nối bằng gạch ngang), rồi thêm một dòng vào mảng `BOOKS` trong `sach/index.html`, điền `url`.
