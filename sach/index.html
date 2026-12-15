@@ -92,8 +92,6 @@
 /* THÊM SÁCH MỚI: thư mục sách đặt ở sach/<dir>/ (index.html, tang1.html, tang2.html, en-*.html, img/bia.jpg).
    Chép một dòng bên dưới, đặt LÊN ĐẦU danh sách (sách mới nhất ở trên cùng). */
 const BOOKS = [
-  {dir:'tro-choi-huu-han-va-vo-han',    title:'Trò chơi Hữu hạn và Vô hạn',        author:'James P. Carse'},
-  {dir:'nguoi-thanh-cong-nghi-the-nao', title:'Người thành công nghĩ như thế nào', author:'John C. Maxwell'}
 ];
 const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('shelf').innerHTML = BOOKS.length ? BOOKS.map(b=>{
