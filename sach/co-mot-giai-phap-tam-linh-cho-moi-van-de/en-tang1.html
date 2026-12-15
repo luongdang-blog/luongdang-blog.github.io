@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>One Spoonful Short · Level 1 · The Story</title><style>
+:root{--paper:#fdf8e1;--card:#fffdf3;--ink:#2f2a22;--ink2:#6a5f4e;--line:#e2d4a8;
+--wine:#7d2f2b;--moss:#55663a;--ochre:#a3702a;--stone:#3f5a6b;--plum:#5b3f63;--rose:#9b3d55;--brown:#6b4f2a;--teal:#2f6f6a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Times New Roman",Times,serif;font-size:18px;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px 40px}
+header.top{background:var(--wine);color:#fff8ec;padding:34px 18px 28px;text-align:center;position:relative}
+header.top .k{letter-spacing:.25em;font-size:13px;opacity:.85}
+header.top h1{margin:.15em 0 .05em;font-size:52px;font-weight:normal;letter-spacing:.02em}
+header.top .s{font-style:italic;font-size:21px;opacity:.92}
+header.top .t{margin-top:.8em;font-size:14px;opacity:.8}
+.sowhat{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:center;margin:30px 0 8px}
+.sowhat .big{font-size:23px;line-height:1.45}
+.sowhat .big b{color:var(--wine)}
+.sowhat ul{margin:.6em 0 0;padding-left:1.1em;color:var(--ink2);font-size:17px}
+.quote{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ochre);border-radius:8px;padding:16px 20px;font-style:italic;font-size:19px;color:var(--brown)}
+.quote small{display:block;font-style:normal;font-size:14px;color:var(--ink2);margin-top:.4em}
+h2.band{text-align:center;color:var(--wine);font-weight:normal;font-size:34px;margin:38px 0 4px;letter-spacing:.03em}
+h2.band span{display:block;font-size:17px;color:var(--ink2);font-style:italic;letter-spacing:0;margin-top:2px}
+.rule{width:120px;height:2px;background:var(--ochre);margin:12px auto 24px;opacity:.7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .hd{color:#fff;padding:10px 14px;font-size:20px;display:flex;align-items:center;gap:10px}
+.card .hd .n{font-size:15px;background:rgba(255,255,255,.22);border-radius:50%;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.card .ic{display:flex;justify-content:center;padding:14px 0 4px}
+.card .ic svg{width:230px;height:168px}
+.card .ess{text-align:center;font-style:italic;font-size:18px;padding:2px 16px 8px;line-height:1.4}
+.card ul{margin:0;padding:0 16px 0 34px;font-size:16.5px;flex:1}
+.card ul li{margin:.3em 0}
+.card .ap{margin:12px 14px 14px;padding:9px 12px;border-radius:7px;font-size:15.5px;line-height:1.4}
+.card .ap b{font-variant:small-caps;letter-spacing:.04em}
+.card .ch{font-size:13.5px;color:var(--ink2);padding:0 14px 12px;text-align:right}
+.card .ch a{color:inherit}
+.card.wide{grid-column:span 3;flex-direction:row}
+.wheel{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center}
+.wheel svg{width:100%;height:auto}
+.wheel .side{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px}
+.wheel .side h3{margin:0 0 .4em;color:var(--teal);font-weight:normal;font-size:23px}
+.wheel .side ol{margin:.3em 0 .6em;padding-left:1.3em}
+.wheel .side li{margin:.35em 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.three div{text-align:center;border-radius:8px;padding:9px 6px;font-size:15px;line-height:1.35;color:#fff}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lv{border-radius:10px;padding:16px 18px;border:1px solid var(--line);background:var(--card)}
+.lv .h{font-size:21px;margin-bottom:.15em}
+.lv .m{font-size:14px;color:var(--ink2);letter-spacing:.08em}
+.lv p{margin:.5em 0 0;font-size:16.5px}
+footer{text-align:center;color:var(--ink2);font-size:14px;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:820px){
+ header.top h1{font-size:38px}
+ .sowhat,.wheel{grid-template-columns:1fr}
+ .grid,.levels{grid-template-columns:1fr}
+ .card.wide{grid-column:auto;flex-direction:column}
+ h2.band{font-size:27px}
+}
+
+.story{max-width:740px;margin:0 auto}
+.story p{text-align:justify;margin:.7em 0;font-size:19px;line-height:1.7}
+.story .pre{font-style:italic;color:var(--ink2);text-align:center;font-size:17.5px;margin:26px auto 10px;max-width:640px}
+.leg{margin:46px 0 10px;text-align:center;scroll-margin-top:60px}
+.leg .no{display:inline-block;font-size:14px;letter-spacing:.2em;color:var(--ochre)}
+.leg h2{font-weight:normal;color:var(--wine);font-size:31px;margin:.15em 0 .05em}
+.leg .pl{font-variant:small-caps;letter-spacing:.12em;color:var(--ink2);font-size:16px}
+.leg .orn{color:var(--ochre);margin-top:6px}
+.story p.first::first-letter{float:left;font-size:3.4em;line-height:.85;margin:.06em .1em 0 0;color:var(--wine)}
+.story .say{font-style:italic}
+.note{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ochre);border-radius:8px;padding:12px 16px;margin:18px 0;font-size:17.5px;line-height:1.6}
+.keys{width:100%;border-collapse:collapse;font-size:16.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.keys th{background:var(--wine);color:#fff8ec;font-weight:normal;padding:9px 10px;text-align:left}
+.keys td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top}
+.keys td:first-child{white-space:nowrap;color:var(--ochre)}
+.keys a{color:var(--wine)}
+.keyintro{max-width:760px;margin:0 auto 16px;text-align:center}
+@media (max-width:640px){.leg,h2.band{scroll-margin-top:140px!important}.story p{font-size:18px;text-align:left}.leg h2{font-size:25px}.keys td:first-child{white-space:normal}}
+
+.tiernav{position:sticky;top:0;z-index:50;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;background:#5e2420;padding:7px 10px;font-size:15px}
+.tiernav a{color:#f8e6d8;text-decoration:none;padding:4px 12px;border-radius:16px;border:1px solid rgba(255,255,255,.25)}
+.tiernav a.on{background:#fff8ec;color:#7d2f2b}
+.card .ch a,.deep a,.lv .m a{color:inherit}
+a.lvlink{text-decoration:none;color:inherit;display:block}
+a.lvlink .lv:hover{box-shadow:0 3px 10px rgba(80,50,20,.18)}
+.more{display:block;text-align:right;font-size:14.5px;padding:0 14px 6px;color:var(--wine)}
+
+.tierbox{margin-top:20px}
+.tierbox .guide{font-size:17px;line-height:1.5;margin:0 0 14px;background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:12px 16px}
+.tierbox .guide .gt{display:block;font-weight:bold;color:#7d2f2b;margin-bottom:4px}
+.tierbox .guide b{color:#7d2f2b}
+a.btn3d{display:block;text-decoration:none;color:#fff8ec;text-align:center;margin:0 0 18px;padding:15px 16px 13px;border-radius:12px;
+ background:linear-gradient(180deg,#d04a40 0%,#ad3229 55%,#8e2620 100%);border:1px solid #6e1d18;
+ box-shadow:0 7px 0 #5e1c18,0 11px 18px rgba(60,20,15,.38),inset 0 2px 0 rgba(255,255,255,.35);
+ text-shadow:0 1px 1px rgba(0,0,0,.4);transition:transform .08s,box-shadow .08s;border-bottom:0}
+a.btn3d b{display:block;font-size:21px;letter-spacing:.03em;line-height:1.3}
+a.btn3d small{display:block;font-size:15.5px;opacity:.95;margin-top:2px}
+a.btn3d:hover{background:linear-gradient(180deg,#dc554a 0%,#b93a30 55%,#982b24 100%)}
+a.btn3d:active{transform:translateY(6px);box-shadow:0 1px 0 #5e1c18,0 3px 6px rgba(60,20,15,.3),inset 0 1px 0 rgba(255,255,255,.25)}
+a.btn3d.here{outline:4px solid #e0b43c;outline-offset:3px}
+.tierbox .guide{text-align:left}
+.sowhat{align-items:start!important}
+.kbadge.dark{background:#7d2f2b;color:#fff8ec;box-shadow:0 3px 0 #4a1a16}
+@media (max-width:640px){.kbadge{font-size:17px;padding:6px 14px}}
+.kbadge{display:inline-block;background:#f6d46b;color:#4a1a16;font-weight:bold;font-size:22px;letter-spacing:.08em;padding:7px 20px;border-radius:30px;box-shadow:0 3px 0 #b8902a;text-shadow:none;opacity:1!important}
+
+.toc-btn{position:fixed;top:58px;right:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:19px;letter-spacing:.06em;cursor:pointer;box-shadow:0 4px 14px rgba(150,20,20,.35)}
+.toc-btn:hover{background:#ef3434}
+.toc-btn .ic{font-size:1.35em;line-height:1}
+#drawer{position:fixed;top:0;right:0;height:100%;width:min(380px,88vw);background:#fffdf3;border-left:1px solid #e2d4a8;box-shadow:-6px 0 18px rgba(60,30,10,.15);transform:translateX(105%);transition:transform .28s ease;z-index:70;overflow-y:auto;padding:20px 22px 80px;font-size:17px}
+#drawer.open{transform:none}
+#drawer .dh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2d4a8;margin-bottom:10px}
+#drawer .dh b{font-weight:normal;color:#7d2f2b;font-size:1.25em}
+#drawer .x{border:0;background:none;font-size:1.7em;cursor:pointer;color:#6a5f4e}
+#drawer ol{margin:.3em 0;padding-left:0;list-style:none}#drawer li{margin:.4em 0}
+#drawer ol ol{padding-left:1.1em;font-size:.95em}
+#drawer a{color:#2f2a22;text-decoration:none;border-bottom:1px dotted #a3702a}
+#drawer .other{margin-top:16px;padding-top:10px;border-top:1px solid #e2d4a8;font-size:.95em}
+#drawer .other a{display:block;margin:.4em 0;border:0;color:#7d2f2b}
+#scrim{position:fixed;inset:0;background:rgba(40,25,10,.25);z-index:65;display:none}
+#scrim.open{display:block}
+@media (max-width:640px){.toc-btn{top:94px;right:10px;padding:8px 14px 8px 11px;font-size:15px}header.top{padding-top:62px!important}}
+h2.band{scroll-margin-top:60px}
+a.home3d{position:fixed;right:18px;bottom:22px;z-index:60;width:70px;height:70px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ text-decoration:none;color:#fff8ec;font-family:"Times New Roman",serif;font-size:13px;font-weight:bold;letter-spacing:.05em;line-height:1.1;
+ background:radial-gradient(circle at 35% 30%,#e0605a 0%,#b5352d 45%,#8a241f 100%);border:1px solid #5e1c18!important;
+ box-shadow:0 6px 0 #5e1c18,0 10px 18px rgba(60,20,15,.45),inset 0 2px 0 rgba(255,255,255,.4)!important;text-shadow:0 1px 1px rgba(0,0,0,.4);transition:transform .08s,box-shadow .08s;opacity:1!important}
+a.home3d .ic{font-size:26px;line-height:1;margin-bottom:2px}
+a.home3d:hover{background:radial-gradient(circle at 35% 30%,#ea6c65 0%,#c03d34 45%,#952a24 100%)}
+a.home3d:active{transform:translateY(5px);box-shadow:0 1px 0 #5e1c18,0 3px 6px rgba(60,20,15,.35)!important}
+@media (max-width:640px){a.home3d{width:60px;height:60px;right:12px;bottom:16px}}
+
+.chars{max-width:740px;margin:22px auto 6px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 20px;font-size:16.5px;line-height:1.5}
+.chars .ct{color:var(--wine);font-size:21px;margin-bottom:6px;font-variant:small-caps;letter-spacing:.06em}
+.chars .cr{padding:6px 0;border-top:1px dotted var(--line)}.chars .cr:first-of-type{border-top:0}
+.chars .ag{color:var(--ochre);font-size:14.5px}
+.tw{overflow-x:auto}
+
+.kbox{max-width:740px;margin:16px auto 24px;background:#eef5f3;border:1px solid #bcd6d1;border-left:6px solid var(--teal);border-radius:10px;padding:12px 18px 10px;font-size:17px;line-height:1.55;text-align:left}
+.kbox .kt{color:var(--teal);font-size:14px;letter-spacing:.14em;margin-bottom:2px}
+.kbox .kn{font-size:21px;color:#1f4f4b;margin-bottom:4px}
+.kbox p{margin:0;font-size:17px!important;line-height:1.55!important;text-align:left!important}
+.kbox .kl{margin-top:8px;font-size:17px;line-height:1.7;text-align:right;font-weight:bold;color:var(--wine)}
+.kbox .kl a{color:var(--wine);font-weight:bold}
+.ktwrap{max-width:900px;margin:0 auto;overflow-x:auto}
+.ktable{width:100%;border-collapse:collapse;font-size:17px;background:var(--card)}
+.ktable th{background:var(--wine);color:#fff8ec;text-align:left;padding:12px 14px;font-weight:bold;white-space:nowrap}
+.ktable tr{scroll-margin-top:80px}
+.ktable td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.ktable tbody tr:nth-child(even) td{background:#f8efd2}
+.ktable td.n{text-align:center;width:52px}
+.ktable a{color:var(--wine);font-weight:bold}
+@media (max-width:640px){.ktable tr{scroll-margin-top:140px}.ktable{font-size:15px}.ktable th,.ktable td{padding:9px 8px}.ktable th:nth-child(3),.ktable th:nth-child(4){white-space:normal}}
+.klist{max-width:740px;margin:0 auto;columns:2;column-gap:28px;font-size:16.5px}
+.klist li{margin:.25em 0;break-inside:avoid}
+.klist a{color:var(--wine)}
+
+.kbox{scroll-margin-top:70px}
+@media (max-width:640px){.klist{columns:1}.kbox{margin:14px 0 20px;scroll-margin-top:140px}}
+.guide2{max-width:740px;margin:22px auto 6px;background:#fffdf3;border:2px solid var(--ochre);border-radius:12px;padding:14px 20px 12px;font-size:17px;line-height:1.55;scroll-margin-top:70px}
+.guide2 .gt{color:var(--wine);font-size:22px;font-variant:small-caps;letter-spacing:.06em;margin-bottom:6px}
+.guide2 ol{margin:0;padding-left:1.3em}
+.guide2 li{margin:.45em 0}
+.guide2 .mk{display:inline-block;font-size:13.5px;letter-spacing:.06em;padding:1px 9px;border-radius:12px;color:#fff;white-space:nowrap;vertical-align:1px}
+.mk.kb{background:var(--teal)}.mk.bk{background:#2f6f6a;border-radius:50%;padding:1px 8px}.mk.hm{background:#b5352d}.mk.tc{background:#d62828}.mk.ch{background:#55663a}
+.mk.ln{background:none;color:var(--wine);text-decoration:underline;padding:0;font-size:16px;letter-spacing:0}
+.guide2 .tip{margin-top:8px;font-size:15.5px;color:var(--ink2);font-style:italic}
+@media (max-width:640px){.guide2{scroll-margin-top:140px;padding:12px 14px}}
+
+/* khung khái niệm chữ to, ba phần (cập nhật 7/12/2026) */
+.kbox{font-size:19px;line-height:1.7;padding:16px 22px 14px}
+.kbox .kt{font-size:15px}
+.kbox .kn{font-size:25px;margin-bottom:8px;line-height:1.3}
+.kbox p{font-size:19px!important;line-height:1.7!important;margin:0 0 10px!important}
+.kbox p:last-child{margin-bottom:0!important}
+.kbox .kh{color:#1f4f4b}
+@media (max-width:640px){.kbox{padding:14px 16px 12px}.kbox p{font-size:18px!important}.kbox .kn{font-size:22px}}
+</style><style id="ghi-chu-hinh">
+.story .fig-note{margin:4px 0 26px;padding:14px 20px;border-left:3px solid #c9a24a;background:#fffaf0;border-radius:0 8px 8px 0}
+.story .fig-note p,.story .fig-note li{font-size:18.5px!important;font-style:italic;line-height:1.65;color:#4a4033;margin:0 0 10px}
+.story .fig-note ul{margin:0 0 10px;padding-left:1.2em}
+.story .fig-note li{margin-bottom:8px}
+.story .fig-note b{font-style:italic;color:#6b2a22}
+@media (max-width:640px){.story .fig-note{padding:12px 14px}.story .fig-note p,.story .fig-note li{font-size:18px!important}}
+</style><style id="hinh-css">
+.figs{display:flex;flex-wrap:wrap;gap:12px;margin:.3em 0 1.2em}
+.figs a.fig{display:block;width:200px;text-decoration:none;color:#6a5f4e;background:#fffdf3;border:1px solid #e2d4a8;border-radius:8px;padding:6px;box-shadow:0 2px 6px rgba(60,40,20,.12)}
+.figs a.fig img{display:block;width:100%;height:120px;object-fit:cover;border-radius:5px}
+.figs a.fig span{font-size:18px;line-height:1.35;margin-top:5px;font-style:italic;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.figs a.fig:hover,.figs a.fig:focus{border-color:#7d2f2b}
+.figs a.fig::after{content:"🔍 bấm để xem lớn";display:block;font-size:17px;color:#7d2f2b;margin-top:3px}
+#lb{position:fixed;inset:0;z-index:200;background:rgba(20,14,10,.88);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:94vw;max-height:76vh;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+#lb p{color:#fff8ec;font-size:21px;line-height:1.5;max-width:760px;text-align:center;margin:12px 0 0}
+#lb button{position:absolute;top:12px;right:16px;width:52px;height:52px;border-radius:50%;border:0;background:#7d2f2b;color:#fff;font-size:30px;cursor:pointer}
+@media (max-width:520px){.figs a.fig{width:calc(50% - 6px)}.figs a.fig img{height:100px}}
+</style><style id="chu-to-nguoi-lon">
+/* === Chữ to cho người đọc lớn tuổi: chữ chính 20–21px, chữ phụ ≥18px === */
+nav.tiernav a{font-size:18px!important}
+header.top .t,header.top .t i{font-size:18px!important}
+header.top .s{font-size:20px!important}
+header.top .kbadge{font-size:18px!important}
+footer,footer i,.foot{font-size:18px!important;line-height:1.6}
+/* Tầng 1 */
+.story p,.story li{font-size:20px!important;line-height:1.75}
+.story p.pre{font-size:20px!important}
+.leg .no{font-size:18px!important;letter-spacing:.06em}
+.leg .pl{font-size:18px!important}
+.chars .cr,.chars .cr b{font-size:18px!important;line-height:1.55}
+.chars .ag{font-size:18px!important}
+.guide2 li,.guide2 li b{font-size:19px!important;line-height:1.6}
+.guide2 .tip{font-size:18px!important}
+.mk{font-size:17px!important}
+aside.kbox .kt{font-size:18px!important}
+aside.kbox p{font-size:20px!important;line-height:1.7}
+table td,table th{font-size:19px!important}
+.lv p{font-size:18px!important} .lv .m{font-size:18px!important} .lv .h{font-size:20px!important}
+.other a{font-size:18px!important}
+#drawer li a,#drawer a{font-size:18px!important}
+#drawer h5{font-size:18px!important}
+h2.band span{font-size:18px!important}
+/* Tầng 2 */
+.sec p,.sowhat p{font-size:20px!important;line-height:1.65}
+.sec p.lead{font-size:21px!important}
+.bx{font-size:19px!important;line-height:1.6}
+.bx .t{font-size:18px!important}
+.deep,.deep a{font-size:18px!important}
+aside .q{font-size:19px!important} aside .q small,.quote small{font-size:18px!important;line-height:1.45}
+.toc li a,.toc a{font-size:18px!important}
+.three div{font-size:18px!important} .three small{font-size:17px!important}
+.wheel .side li,.wheel .side p{font-size:19px!important}
+/* Tầng 3 (trang đầy đủ) */
+.fab{font-size:18px!important}
+.step{font-size:19px!important} .step b{font-size:18px!important}
+.pair{font-size:19px!important} .pair small{font-size:18px!important}
+.ch-nav,.ch-nav a{font-size:19px!important} .ch-nav a small{font-size:18px!important}
+.ch-head .lbl,.part-head .lbl,.cover .tag,.pt-head .lbl{font-size:18px!important}
+.ch-head .ent{font-size:20px!important}
+#drawer li.sub a{font-size:18px!important}
+a.btn3d small{font-size:18px!important}
+.tierbox .guide{font-size:19px!important}
+/* Nút tròn */
+a.home3d,a.back3d{font-size:16px!important} a.back3d{font-size:15px!important}
+/* Hình minh họa */
+.figs a.fig{width:200px!important}
+.figs a.fig span{font-size:18px!important}
+.figs a.fig::after{font-size:17px!important}
+#lb p{font-size:21px!important}
+@media (max-width:640px){.wheel svg g text{font-size:17px!important}.wheel svg g text:nth-child(3n+2){font-size:20px!important}.wheel svg>text{font-size:19px!important}.story p,.sec p,.sowhat p{font-size:19px!important}aside.kbox p{font-size:19px!important}.figs a.fig{width:calc(50% - 6px)!important}}
+</style><style id="gon-trang">
+details.sodo-gap{margin:10px auto 26px;max-width:860px}
+details.sodo-gap>summary{list-style:none;cursor:pointer;text-align:center;font-weight:700;font-size:21px;color:var(--wine,#7a2a25);background:#fffaf0;border:2px solid var(--wine,#7a2a25);border-radius:12px;padding:12px 18px}
+details.sodo-gap>summary::-webkit-details-marker{display:none}
+details.sodo-gap[open]>summary{margin-bottom:14px}
+.guide2 p.gon{font-size:22px!important;line-height:1.65;margin:8px 0 0;font-style:normal;color:#1d6b62!important;font-weight:600}
+.guide2 p.gon b{color:#c0392b!important;font-weight:800}
+@media (max-width:640px){.guide2 p.gon{font-size:20px!important}}
+</style><style id="lang-sw">
+.langcover{padding:0 0 14px;text-align:left}
+.langsw{display:flex;gap:10px;justify-content:flex-start;align-items:center;flex-wrap:wrap}
+.langsw a{display:inline-block;min-width:118px;text-align:center;padding:10px 18px;border-radius:10px;background:#111;color:#fff!important;border:2px solid #fff;font:700 19px/1.2 Arial,"Helvetica Neue",Helvetica,sans-serif!important;letter-spacing:0!important;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.langsw a.on{background:#d32f2f}
+.langsw a:hover{filter:brightness(1.15)}
+.langcover img.bia{display:block;margin:16px auto 0;width:min(300px,78vw);height:auto;border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+@media (min-width:900px){header.lc-row{display:flex;align-items:flex-start;gap:40px;text-align:left;max-width:1180px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+header.lc-row>.langcover{flex:0 0 320px;padding:0}
+header.lc-row>.hdmain{flex:1;min-width:0;text-align:center}
+header.lc-row .langcover img.bia{width:320px;margin:18px 0 0}}
+@media (max-width:640px){.langsw a{min-width:104px;padding:9px 12px;font-size:17px!important}}
+</style></head>
+<body><style id="ldback-css">#ldback{position:fixed;top:14px;left:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:19px;letter-spacing:.06em;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 4px 14px rgba(150,20,20,.35)}#ldback:hover{background:#ef3434}#ldback .ic{font-size:1.2em;line-height:1}@media print{#ldback{display:none}}</style><a id="ldback" href="../index.html"><span class="ic">←</span>BACK TO BOOKSHELF</a><script>(function(){function f(){var a=document.getElementById("ldback"),t=document.getElementById("btnToc");if(!a)return;if(t){var s=getComputedStyle(t);if(s.display!=="none"){a.style.top=s.top;a.style.fontSize=s.fontSize;a.style.padding=s.padding;}}var g=document.querySelector(".langsw");if(g){g.style.marginTop="";var ar=a.getBoundingClientRect(),gr=g.getBoundingClientRect(),need=(parseFloat(a.style.top||14)+ar.height+10)-(gr.top+window.scrollY);if(need>0&&gr.left<ar.right){g.style.marginTop=(parseFloat(getComputedStyle(g).marginTop)||0)+need+"px";}}}window.addEventListener("load",function(){f();setTimeout(f,300);});window.addEventListener("resize",f);})();</script>
+<nav class="tiernav"><a class="on" href="en-tang1.html">Level 1 · The Story</a><a href="en-tang2.html">Level 2 · 30 minutes</a><a href="en-index.html">Level 3 · Full text</a></nav>
+<header class="top lc-row" id="top"><div class="langcover"><div class="langsw"><a href="tang1.html">Tiếng Việt</a><a href="en-tang1.html" class="on">English</a></div><img class="bia" src="img/bia.jpg" alt="Book cover: There&#x27;s a Spiritual Solution to Every Problem, Wayne W. Dyer"></div><!--/langcover--><div class="hdmain">
+<div class="k"><span class="kbadge">A 62-MINUTE STORY · LEVEL 1 / 3</span></div>
+<h1>One Spoonful Short</h1>
+<div class="s">The ideas of Wayne Dyer, told through twelve days in a small parish at the foot of the Basilica of Saint Francis, Assisi, in the autumn of 1997</div>
+<div class="t">A work of fiction based on <i>There's a Spiritual Solution to Every Problem</i> · Wayne W. Dyer, 2001</div>
+</div><!--/hdmain--></header>
+<div class="wrap"><div class="story">
+<p class="pre">This is a work of fiction set against a real event: the Assisi earthquake of 26 September 1997. It tells of a parish elder who always has to be right, an oil lamp that suddenly disappears, and a secret the parish has kept for thirty years. Along the way, Dyer's big ideas appear one by one, and you also get a stroll around Assisi: its food, its festivals, its streets of pink stone, and a little about Saint Francis.</p>
+<div class="guide2" id="cach-doc"><div class="gt">How to read this page</div><p class="gon"><b>Tip:</b> the first time, just read the whole story in one go and only glance at the blue boxes. When you have finished, use the table at the end to go to Level 2 or Level 3 and dig into each idea.</p></div>
+<div class="chars"><div class="ct">Characters</div><div class="cr"><b>Gino, the parish elder</b> <span class="ag">62 years old</span><br/>Owner of an old olive press at the foot of Mount Subasio, and elder of the parish of Santa Croce for twenty years. Behind his back the neighbourhood calls him “Gino the Right”, because no one has ever heard him say “I was wrong”.</div><div class="cr"><b>Chiara</b> <span class="ag">16 years old</span><br/>Gino's youngest daughter. She always carries a sketchbook and writes one countdown line in it every evening. After the earthquake she volunteers to sort fragments of the frescoes.</div><div class="cr"><b>Assunta</b> <span class="ag">89 years old</span><br/>Gino's mother. She likes to peel chestnuts by the stove and tell stories about Saint Francis. She keeps a thirty-year-old secret in a small oil jar of her own.</div><div class="cr"><b>Father Tito</b> <span class="ag">74 years old</span><br/>The old parish priest: witty, with knees that crack. He often peels potatoes to make soup for the old men who live alone. He keeps a cat the whole neighbourhood calls Brother Cat.</div><div class="cr"><b>Father Luca</b> <span class="ag">31 years old</span><br/>The young curate, newly arrived in the parish. Everything he does needs a rule, and he always carries his notebook of regulations.</div><div class="cr"><b>Rocco</b> <span class="ag">60 years old</span><br/>Known as “Rocco Relics”. He owns a souvenir shop on Via San Francesco, sells bottled “holy oil”, and drives a three-wheeled Ape with a loudspeaker. He wants to buy the parish chapel. Gino's rival since 1957.</div><div class="cr"><b>Arben</b> <span class="ag">19 years old</span><br/>A young Albanian who came to Italy in the spring of 1997. He works at the olive press, sleeps in the little shed behind the house, says little, and is very good at fixing machines.</div></div>
+<div class="leg" id="mo-dau"><div class="no">OPENING · MONDAY 22/9/1997 · ELEVEN DAYS TO GO</div><h2>Forty-one oil jars and one empty place</h2><div class="pl">The chapel of Santa Croce · below the Basilica · Assisi</div><div class="orn">❦</div></div>
+<p class="first">In Assisi, even the stones know how to blush.</p>
+<p>Every evening, when the sun sinks low behind the Spoleto valley, the walls built of Subasio stone turn from cream to powder pink and then to peach, as if the whole town had just been paid a compliment. Tourists in the square in front of the Basilica of Saint Francis lift their cameras. The people of Assisi don't bother to look, because they have seen it every evening since the day they were born.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="The square in front of the Basilica of Saint Francis" href="img/h02.jpg"><img alt="The square in front of the Basilica of Saint Francis" loading="lazy" src="img/h02_t.jpg"/><span>The square in front of the Basilica of Saint Francis</span></a></div><!--/figs-->
+<p>On the afternoon of Monday 22 September 1997, in the chapel of Santa Croce, a small chapel of pink stone tucked in below the Basilica, the parish feast committee sat in a meeting around a long wooden table. On the table stood a terracotta lamp the size of a soup bowl, its glaze gone the colour of honey, with a small chip shaped like a crescent moon on its rim.</p>
+<p>That was the Santa Croce lamp. By parish custom, on the night of 3 October, when all of Assisi remembers the hour Saint Francis died in 1226, every family in the parish brings a spoonful of olive oil from its own jar and pours it into the lamp. When the lamp is full, it is lit and carried in procession up to the Basilica. The old people of the parish have a saying, half joke and half truth: <span class="say">"The Santa Croce lamp hates an empty place. Leave out just one family and it burns as feebly as a man with a cold."</span></p><div class="figs" data-hinh="1"><a class="fig" data-cap="The votive lamp fed with olive oil in the Basilica of Saint Francis, Assisi. Source: Archdiocese of Ancona-Osimo (Arcidiocesi di Ancona-Osimo)." href="img/h03.jpg"><img alt="The votive lamp fed with olive oil in the Basilica of Saint Francis, Assisi. Source: Archdiocese of Ancona-Osimo (Arcidiocesi di Ancona-Osimo)." loading="lazy" src="img/h03_t.jpg"/><span>The votive lamp fed with olive oil in the Basilica of Saint Francis, Assisi. Source: Archdiocese of Ancona-Osimo (Arcidiocesi di Ancona-Osimo).</span></a></div><!--/figs--><div class="fig-note">
+<p>The olive-oil votive lamp (<b>lampada votiva</b>) hangs at the entrance to the crypt of Saint Francis, inside the Basilica in Assisi. It has burned without a break since 1939, the year Pope Pius XII proclaimed Saint Francis patron saint of Italy. Each year the people of one Italian region, in turn, offer the olive oil that feeds the lamp for a whole year; the oil is handed over and the lamp is lit during the feast of 3 and 4 October.</p>
+<p>Looking closely at the lamp in the picture, you can make out several symbolic details:</p>
+<ul>
+<li><b>The bowl and the half-sphere:</b> the white, bronze-rimmed bowl holds red glass cups of flame fed with olive oil; the bronze half-sphere beneath it stands for the world.</li>
+<li><b>Two doves holding an olive branch:</b> perched on the frame above, they stand for peace for the whole world, which Saint Francis preached all his life.</li>
+<li><b>The words around the rim:</b> a line from Paradise (Paradiso), Canto 26, verse 33, in the Divine Comedy of the great poet Dante Alighieri: "Altro non è che di suo lume un raggio", roughly: "Every other good is but a ray of His light." In the poem, "His" means God's.</li>
+</ul>
+<p>The Santa Croce parish rite in the story, on the night of 3 October, carries the same meaning of communion: spoonfuls of olive oil from every household join into one shared light, which is lit and carried to the Basilica to keep vigil beside the saint of poverty and peace.</p>
+</div>
+<p>At the head of the table sat Gino, the parish elder, sixty-two years old, owner of an old olive press at the foot of Mount Subasio and elder of the parish for twenty years. He had hands as big as two shovels, a voice as loud as a church bell, and a nickname the whole parish used behind his back: <span class="say">"Gino the Right"</span>. They called him that because in twenty years no one had ever heard him say <span class="say">"I was wrong"</span>.</p>
+<p>In front of Gino lay the oil register with its green cloth cover. He read out each family name, and after each one he tapped his pencil once on the table, like a schoolmaster taking the roll.</p>
+<p><span class="say">"Forty-one families, forty-one spoonfuls of oil,"</span> he concluded. <span class="say">"This year, like every year, the lamp will be full."</span></p>
+<p>Beside him, Father Luca, thirty-one years old and only three months in the parish, opened his little notebook to check. Father Luca was a man who needed a rule for everything. In his notebook every task in the church was written down: who stands where in the procession, which colour vestments for which day, how many centimetres tall the candles must be.</p>
+<p><span class="say">"Signor Gino,"</span> Father Luca said quietly, <span class="say">"the parish baptismal register lists forty-two families. There is one more family."</span></p>
+<p>The room went silent. Everyone knew which house the forty-second family was.</p>
+<p><span class="say">"The Roccos don't give oil,"</span> Gino said, his voice hard as stone. <span class="say">"They haven't given any for thirty years. For thirty years the lamp has still been full. That's enough."</span></p>
+<p>Just then a crackling loudspeaker sounded outside the window. A yellow three-wheeled Ape, the little Piaggio delivery truck you see everywhere in Italy, crawled up the slope. On its back stood a hand-painted sign: <span class="say">"ROCCO · RELICS · HOLY OIL · HOLY WELL WATER · LOW PRICES"</span>.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h18.jpg" data-cap="A yellow Piaggio Ape three-wheeled delivery truck on an old brick-paved slope in Italy. Source: iStock."><img src="img/h18_t.jpg" alt="A yellow Piaggio Ape three-wheeled delivery truck on an old brick-paved slope in Italy. Source: iStock." loading="lazy"><span>A yellow Piaggio Ape three-wheeled delivery truck on an old brick-paved slope in Italy. Source: iStock.</span></a></div><!--/figs-->
+<p><span class="say">"Dear pilgrims!"</span> the loudspeaker bellowed in three languages. <span class="say">"Buy a bottle of holy Assisi oil and get a plastic Tau cross free! The oil has been blessed! Guaranteed genuine!"</span></p>
+<p>Gino sprang to his feet and threw the window open.</p>
+<p><span class="say">"Rocco! Your oil is sunflower oil from the supermarket in Perugia!"</span></p>
+<p>The truck braked. A man of sixty with a round belly and a felt hat stuck his head out of the cab. This was Rocco, known as <span class="say">"Rocco Relics"</span>, owner of a souvenir shop on Via San Francesco.</p>
+<p><span class="say">"Gino! My oil is blessed by my very own prayers!"</span> Rocco shouted back. <span class="say">"And another thing: the parish council is short of money to fix the chapel roof. I'll pay a good price, buy the chapel, and open the finest shop on the street. Think it over!"</span></p>
+<p><span class="say">"Over my dead body!"</span></p>
+<p><span class="say">"Fine! I'll sell the body as a relic!"</span></p>
+<p>The Ape sputtered off, leaving a trail of blue smoke and the laughter of a few German tourists who had stopped to watch.</p>
+<p>In the corner, Father Tito, the parish priest, seventy-four years old, small and slight, with hair as white as reed plumes, sat peeling a potato over an old newspaper, because after the meeting he planned to make soup for the old men who lived alone in the neighbourhood. Father Luca turned to him, red in the face.</p>
+<p><span class="say">"Father, under canon law, a man who sells fake relics can be..."</span></p>
+<p><span class="say">"Father Luca,"</span> Father Tito interrupted, eyes still on his potato. <span class="say">"Do you know why Saint Francis never wrote his friars a rulebook as thick as your notebook?"</span> He dropped a curl of peel onto the newspaper. <span class="say">"Because he was afraid the friars would know the book better than they knew people's hearts."</span></p>
+<p>Father Luca opened his mouth to argue, then thought better of it and quietly wrote the line in his notebook, on the page headed <span class="say">"Things to ask the parish priest about"</span>.</p>
+<aside class="kbox" id="k1"><div class="kt">CONCEPT 1</div><div class="kn">Spirituality is not religion</div><p><b class="kh">Dyer's idea:</b> Religion is doctrine, ritual and rules passed to us from outside. <b>Spirituality</b> is something that grows from within: peace, love, the sense of being joined to a life force greater than ourselves. The two can go together, but they are not the same thing.</p><p><b class="kh">In the story:</b> Father Luca knows every rule about candles and vestments, yet the first thing he thinks of on meeting Rocco is which canon would punish him. Father Tito just goes on peeling potatoes for soup for the old men who live alone. Same cassock, same church, but one man is keeping the law while the other is living what the law was meant to teach.</p><p><b class="kh">The takeaway:</b> The question worth asking is not how often we go to church, but whether, after each Mass, we are kinder or crankier with the person beside us.</p></aside>
+<p>That evening, in Gino's kitchen, his mother Assunta, eighty-nine years old, sat peeling chestnuts by the fire. Chiara, Gino's youngest daughter, sixteen, sat beside her with her sketchbook open on her lap.</p>
+<p><span class="say">"Nonna, why is Saint Francis so important to Assisi?"</span> Chiara asked. <span class="say">"At school they only teach us when he was born and when he died."</span></p>
+<p>Assunta set down her chestnuts. Around 1181, she said, in this very town, there was a boy named Giovanni, son of Pietro di Bernardone, a rich cloth merchant. The father loved France so much that he called his son Francesco, <span class="say">"the little Frenchman"</span>. The boy grew up a pleasure-seeker with a fine singing voice, always at the head of the young men of the town. He dreamed of being a knight, went off to fight Perugia, was taken prisoner for nearly a year, and came home sick.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="Saint Francis of Assisi" href="img/h01.jpg"><img alt="Saint Francis of Assisi" loading="lazy" src="img/h01_t.jpg"/><span>Saint Francis of Assisi</span></a></div><!--/figs-->
+<p><span class="say">"Then one day,"</span> she went on, <span class="say">"he passed the ruined church of San Damiano, knelt before a wooden crucifix, and heard the crucifix speak: <i>Francis, go and repair my house, which is falling into ruin.</i> He thought it meant the church building, so he took his father's cloth and sold it to buy stone. Pietro was furious and dragged his son before the bishop's court right in the square. There, in front of the whole town, Francesco took off all his clothes, gave them back to his father, and said that from now on he had only one Father, in heaven."</span></p><div class="figs" data-hinh="1"><a class="fig" data-cap="The small convent of San Damiano" href="img/h06.jpg"><img alt="The small convent of San Damiano" loading="lazy" src="img/h06_t.jpg"/><span>The small convent of San Damiano</span></a><a class="fig" data-cap="The wooden crucifix of San Damiano, which according to tradition spoke to Francis" href="img/h08.jpg"><img alt="The wooden crucifix of San Damiano, which according to tradition spoke to Francis" loading="lazy" src="img/h08_t.jpg"/><span>The wooden crucifix of San Damiano, which according to tradition spoke to Francis</span></a><a class="fig" href="img/h19.jpg" data-cap="Illustration: the young Francis kneeling in prayer before the wooden crucifix in the ruined church of San Damiano."><img src="img/h19_t.jpg" alt="Illustration: the young Francis kneeling in prayer before the wooden crucifix in the ruined church of San Damiano." loading="lazy"><span>Illustration: the young Francis kneeling in prayer before the wooden crucifix in the ruined church of San Damiano.</span></a><a class="fig" href="img/h20.jpg" data-cap="Illustration: in the square before the bishop's court, Francis gives all his clothes back to his father; the bishop covers him with his own cloak."><img src="img/h20_t.jpg" alt="Illustration: in the square before the bishop's court, Francis gives all his clothes back to his father; the bishop covers him with his own cloak." loading="lazy"><span>Illustration: in the square before the bishop's court, Francis gives all his clothes back to his father; the bishop covers him with his own cloak.</span></a></div><!--/figs-->
+<p>Chiara burst out laughing. <span class="say">"All his clothes, Nonna?"</span></p>
+<p><span class="say">"All of them,"</span> Assunta nodded. <span class="say">"The bishop had to cover him with his own cloak. From then on he lived in poverty, embraced lepers, called the sun his brother and the moon his sister, and even called the wolf his brother. He died on the evening of 3 October 1226, lying on the bare ground at the little chapel of the Porziuncola below the hill. Two years later they began building the Basilica to hold his tomb. In 1939 he was made patron saint of all Italy."</span> She looked out of the window, where the Basilica was lit up. <span class="say">"A man who owned nothing at all, and eight hundred years later the whole world still comes looking for him."</span></p>
+<p>She paused, then asked Chiara a strange question: <span class="say">"This year, did your father ask you to pour the oil for me?"</span></p>
+<p><span class="say">"No. Papa says you're too old now; this year he'll pour it for you."</span></p>
+<p>Assunta said nothing. She only turned to look at her own small oil jar on the shelf, the brown-glazed jar she had kept since the day she married into the family. Her eyes were anxious, like someone who has just remembered leaving the door unlocked.</p>
+<p>That night, at the bottom of the page, under her drawing of the chipped lamp, Chiara wrote:</p>
+<p><span class="say">"Eleven days to go. Santa Croce lamp: one spoonful short. Papa: still right."</span></p>
+<div class="leg" id="chang-1"><div class="no">PART 1 · TUESDAY 23/9 · TEN DAYS TO GO</div><h2>The dry wick</h2><div class="pl">Gino's olive press · the foot of Mount Subasio</div><div class="orn">❦</div></div>
+<p class="first">Gino's olive press was a low stone building with a mossy tiled roof, set among rows of old olive trees whose trunks twisted like old men stretching in their morning exercises. Inside, in the middle of the room, stood the mill: a round stone basin two arm-spans wide, with two granite wheels on it as big as giant millstones, each weighing nearly a tonne. In the olive season, at the end of October, the two wheels would turn day and night, crushing the olives into a thick greyish-purple paste, which was then spread on round fibre mats, stacked up and pressed until the oil ran out.</p>
+<p>It was not yet the season, and the building was quiet, smelling of old oil and oak. Along the wall stood a row of chest-high terracotta jars, the kind the Umbrians call orcio, holding last year's oil.</p>
+<p>On Tuesday morning Gino walked in and heard a <span class="say">"crash"</span>. A small jar on a low shelf had broken into three pieces, and the oil had spread across the stone floor in a golden pool. Standing beside the pool was Arben, the nineteen-year-old Albanian, with a rag in his hand.</p>
+<p>Arben had come to Assisi in the spring, after his country fell into chaos and thousands of Albanians crossed the sea to Italy. Father Tito had found him work at Gino's olive press, and Gino let him sleep in the little shed behind the house. Arben said little and his Italian still stumbled, but his hands were so clever with machines that Gino's twenty-year-old hydraulic press, since Arben arrived, purred like a cat.</p>
+<p><span class="say">"You broke my jar!"</span> Gino roared.</p>
+<p><span class="say">"It wasn't me, sir. I'd only just come in and..."</span></p>
+<p><span class="say">"There's nobody here but you! Jars don't jump off shelves by themselves!"</span></p>
+<p>At that very moment, from behind the row of jars, a fat tabby cat strolled out, all four paws shining with oil, leaving a line of little flower-shaped paw prints across the stone floor. It was Father Tito's cat; the neighbourhood called it Brother Cat because it liked to sleep on the church steps during Mass.</p>
+<p>Gino looked at the cat. The cat looked at Gino. Arben looked at the floor.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h21.jpg" data-cap="Illustration: a broken oil jar in the olive press; Gino turns to blame Arben while Brother Cat, all four paws shining with oil, strolls past."><img src="img/h21_t.jpg" alt="Illustration: a broken oil jar in the olive press; Gino turns to blame Arben while Brother Cat, all four paws shining with oil, strolls past." loading="lazy"><span>Illustration: a broken oil jar in the olive press; Gino turns to blame Arben while Brother Cat, all four paws shining with oil, strolls past.</span></a></div><!--/figs-->
+<p><span class="say">"Anyway,"</span> Gino cleared his throat, <span class="say">"you should be more careful about shutting the door."</span> Then he turned away, and that was the end of it, without a word of apology.</p>
+<p>At midday Chiara brought food down to the press. It was torta al testo, an Umbrian dish: a round, flat, unleavened bread baked on a hot stone griddle called a testo, then split and filled with prosciutto and greens stewed with garlic. Arben had never eaten it. He took a bite, his eyes lit up, and then he carefully set the ham aside. Chiara remembered that he was a Muslim, took the ham back, and filled his bread with more greens.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="Torta al testo, the traditional flatbread of Umbria. Source: Lucake." href="img/h04.jpg"><img alt="Torta al testo, the traditional flatbread of Umbria. Source: Lucake." loading="lazy" src="img/h04_t.jpg"/><span>Torta al testo, the traditional flatbread of Umbria. Source: Lucake.</span></a><a class="fig" data-cap="Thinly sliced prosciutto on a wooden board. Source: ParmaShop.com." href="img/h05.jpg"><img alt="Thinly sliced prosciutto on a wooden board. Source: ParmaShop.com." loading="lazy" src="img/h05_t.jpg"/><span>Thinly sliced prosciutto on a wooden board. Source: ParmaShop.com.</span></a></div><!--/figs-->
+<p>That afternoon Gino sat alone in the press and lit the old oil lamp hanging on a post so he could see his accounts. He was annoyed: annoyed with the cat, annoyed with Arben for having seen him in the wrong, annoyed with Rocco, annoyed even with Father Luca over the baptismal register. He turned the wick up high for more light. The lamp was almost out of oil, and he hadn't noticed.</p>
+<p>The flame flared a little, then turned a murky orange, then gave off black smoke. An unpleasant burnt smell spread through the room. The cloth wick, with no oil left to draw up, was burning itself. Within a few minutes its tip had charred black and curled like a hair held to a flame.</p>
+<p>Arben, passing by, saw it, quietly took a small funnel and poured more oil into the lamp. He waited a while for the wick to soak, then trimmed off the blackened end and lit it again. This time the flame stood straight, clear yellow, calm as a leaf. The flame was burning oil, not the wick.</p>
+<p><span class="say">"Dry wick burns itself,"</span> Arben said in his clumsy Italian. <span class="say">"Wick full of oil burns oil. Wick loses nothing."</span></p>
+<p>Gino watched the flame for a long time. He said nothing, but that night he could not sleep, and he did not understand why.</p>
+<aside class="kbox" id="k2"><div class="kt">CONCEPT 2</div><div class="kn">Two sockets: the dry wick and the oil-soaked wick</div><p><b class="kh">Dyer's idea:</b> Dyer asks us to imagine that each of us has a power cord and two sockets. Plug into the <b>material socket</b> (winning and losing, gain and loss, who is right and who is wrong) and what flows back is irritation and anxiety. Plug into the <b>spiritual socket</b> and what we receive is peace. The circumstances don't change; only where we plug in does.</p><p><b class="kh">In the story:</b> Gino is angry with the whole world and turns the wick up high just as the lamp runs dry, so the wick burns itself, stinking and charred. Arben pours in oil, the wick soaks it up, and at once the flame stands straight and clear: it burns oil, not wick. Same wick, same lamp; the only difference is what the wick is dipped in.</p><p><b class="kh">The takeaway:</b> When we live on the ego's own strength, we are like a dry wick: the harder we try to shine, the more we burn ourselves up. When we ask ourselves “is my mind at peace right now?” and the answer is no, that is the moment to dip the wick back into the oil.</p></aside>
+<p>That evening Rocco's loudspeaker sounded again down the hill, but this time with a new announcement: <span class="say">"Special item coming soon! Replicas of the holy lamp of Santa Croce, handmade terracotta, only for pilgrims coming to the Feast of Saint Francis!"</span></p>
+<p>Gino heard it and snapped the pencil in his hand. Rocco had never seen the Santa Croce lamp with his own eyes. So where would he get a model to copy?</p>
+<p>Chiara wrote in her notebook: <span class="say">"Ten days to go. Lamp: one spoonful short. Papa: still right. Brother Cat: guilty, but nobody says so."</span></p>
+<div class="leg" id="chang-2"><div class="no">PART 2 · THURSDAY 25/9 · EIGHT DAYS TO GO</div><h2>Go and repair my house</h2><div class="pl">San Damiano · the Basilica of Santa Chiara · Piazza del Comune</div><div class="orn">❦</div></div>
+<p class="first">Gino decided that the parish of Santa Croce must have the most splendid Transitus night in all Assisi, and he knew exactly what had to be done.</p>
+<p>On Thursday morning he summoned the feast committee and led them all on foot down the stone-paved slope between the olive groves to the small convent of San Damiano. This was the very ruined church where the young Francis had knelt to pray, and which later became the home of Saint Clare, the first woman to follow him, who lived there all her life with her sisters. The air there was cool and still, the stone walls low, the little garden planted with lavender and rosemary.</p>
+<p>From San Damiano the group climbed back up the hill to the Basilica of Santa Chiara, a church whose façade is striped in alternating white and pink like a layer cake, with stone buttresses curving out like giant arms holding up the wall. Inside, in a small chapel, hangs the very wooden crucifix of San Damiano, the one that, according to tradition, spoke to Francis. The Poor Clares brought it with them when they moved here in the thirteenth century.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="The Basilica of Santa Chiara" href="img/h07.jpg"><img alt="The Basilica of Santa Chiara" loading="lazy" src="img/h07_t.jpg"/><span>The Basilica of Santa Chiara</span></a></div><!--/figs-->
+<p>The group stood silent before the crucifix. The paint was old, but the eyes of Christ painted on it were still wide open and calm. Gino made the sign of the cross, then turned and announced, in the voice of a man who had been thinking about it all night:</p>
+<p><span class="say">"Saint Francis was told to repair the house. Our parish will repair its house too! Before the night of the Transitus we will repaint the whole front of the Santa Croce chapel, gild the cross on the roof, put in new wooden doors, and buy a bronze lamp three times the size of the old clay one. So all Assisi can see that the parish of Santa Croce is second to none!"</span></p>
+<p>The women on the committee exchanged glances. One whispered: <span class="say">"With what money?"</span> Another whispered: <span class="say">"His family has an olive press. Mine doesn't."</span></p>
+<p>Father Tito, the slowest walker in the group because of his old knee, arrived only then. He stood catching his breath for a while, then came to stand beside Gino and looked up at the crucifix.</p>
+<p><span class="say">"Gino,"</span> he said, <span class="say">"do you know what's interesting about the story of Saint Francis? The first time he heard the instruction, he got it wrong."</span></p>
+<p><span class="say">"Wrong, Father?"</span></p>
+<p><span class="say">"He thought the house meant a house of stone. So he went begging for stones one by one, plastered the walls with his own hands, repaired San Damiano and two more little churches besides. He did it very well. But it was years before he understood that the house that needed repairing was people: people who were tired, who hated one another, who had forgotten that they were loved."</span> Father Tito smiled, his eyes narrowing to two threads. <span class="say">"His best thinking at the time led him to the plaster. He had to change the way he thought before he could reach the whole world."</span></p>
+<p>Gino stood still. He didn't argue, because one doesn't argue with Father Tito in front of the crucifix of San Damiano. But inside he was still thinking: a freshly painted wall is something everyone can see, while whether people have been repaired or not, who can see that?</p>
+<aside class="kbox" id="k3"><div class="kt">CONCEPT 3</div><div class="kn">The solution is to change the level of thinking</div><p><b class="kh">Dyer's idea:</b> Dyer tells of a sign at a meeting of recovering alcoholics: <b>“Your best thinking got you here.”</b> The solution to a problem is not to think harder in the old way, but to change the level of thinking altogether: from “I have to manage on my own strength” to “I am connected to a life force greater than myself”.</p><p><b class="kh">In the story:</b> Gino hears the words “repair my house” and immediately thinks of paint, gold and wooden doors, just as the young Francis once went begging for stones. Father Tito points out that the saint himself had to change his way of thinking, from repairing walls to repairing people, before he could do the great work of his life.</p><p><b class="kh">The takeaway:</b> When a solution keeps being applied and the problem is still there, ask yourself: am I repairing the wall, or the person behind the wall?</p></aside>
+<p>At midday the group stopped at a small restaurant on the Piazza del Comune, right opposite the Temple of Minerva, an ancient Roman temple whose six stone columns have stood straight for two thousand years, and which has been a church inside for centuries. They ordered strangozzi, a thick square-cut Umbrian pasta, tossed with shaved black truffle and olive oil. Gino also ordered a bottle of red Sagrantino from Montefalco, a wine so tannic that one sip makes your tongue feel as if it were wearing a woollen sweater.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="Strangozzi with shaved black truffle and Umbrian olive oil. Source: Coccia.it." href="img/h09.jpg"><img alt="Strangozzi with shaved black truffle and Umbrian olive oil. Source: Coccia.it." loading="lazy" src="img/h09_t.jpg"/><span>Strangozzi with shaved black truffle and Umbrian olive oil. Source: Coccia.it.</span></a></div><!--/figs-->
+<p>In the middle of the meal Rocco appeared at the door holding a terracotta lamp exactly like the Santa Croce lamp, down to the crescent-moon chip on its rim.</p>
+<p><span class="say">"Here's the sample!"</span> Rocco held it up high. <span class="say">"Good likeness, eh? A hundred thousand lire each. For the Americans, double."</span></p>
+<p>The whole table froze. Gino stood up and his chair fell over behind him. <span class="say">"Where did you get the model? When did you get into our chapel?"</span></p>
+<p><span class="say">"I have a good memory,"</span> Rocco shrugged. <span class="say">"Once upon a time I saw that lamp every year. Before somebody threw my mother out of the chapel door."</span></p>
+<p>He said the last sentence very quietly, just loud enough for those sitting nearby to hear. Then he put on his hat, walked out and started the Ape. Gino sat down, his face pale. He had never heard of anyone <span class="say">"throwing a mother out of the door"</span>. His father, the old parish elder, had never told him.</p>
+<p>Thursday night the sky over Assisi was clear and full of stars. No one knew that in a few hours, at exactly 2:33 on Friday morning, the ground beneath the town would stir.</p>
+<p>Chiara wrote: <span class="say">"Eight days to go. Lamp: one spoonful short. Papa: still right, but he was silent all through dinner."</span></p>
+<div class="leg" id="chang-3"><div class="no">PART 3 · FRIDAY 26/9 · SEVEN DAYS TO GO</div><h2>The earth stirs</h2><div class="pl">Assisi · a tent camp on the meadows below the town walls</div><div class="orn">❦</div></div>
+<p class="first">At 2:33 in the morning, Chiara's bed slid half a metre sideways.</p>
+<p>She woke to a rumbling like a train running underneath the house. Plates crashed out of the cupboard. Dogs barked all over the neighbourhood. Gino rushed into the room, grabbed Chiara with one hand, hoisted Assunta onto his back like a sack of olives with the other, and ran out into the yard. The whole neighbourhood poured into the street in their nightclothes, staring up at the roofs still shaking in the moonlight.</p>
+<p>It was a magnitude 5.7 earthquake, centred in the Apennine mountains between Umbria and Marche. By morning people were counting cracks in walls and fallen chimneys, and everyone thought that was the end of it.</p>
+<p>No one expected that at 11:40 in the morning a second, even stronger quake, magnitude 6.0, would strike.</p>
+<p>At that moment Gino was standing in the square below the Basilica. He felt the ground under his feet heave like the deck of a ship. Then from inside the Upper Basilica came a deep, muffled roar, and a cloud of white dust burst out of the main door like the breath of some huge animal. Part of the vault, where Cimabue and Giotto had painted their frescoes at the end of the thirteenth century, had collapsed onto the church floor. Four people who were inside inspecting the cracks from the night before never came out again: two Franciscan friars and two structural experts. All Assisi fell silent. From that day on, whenever people in Assisi mention them, they lower their voices.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="The Assisi earthquake of 1997: from the Upper Basilica came a deep, muffled roar, and a cloud of white dust burst out of the main door like the breath of some huge animal" href="img/h10.jpg"><img alt="The Assisi earthquake of 1997: from the Upper Basilica came a deep, muffled roar, and a cloud of white dust burst out of the main door like the breath of some huge animal" loading="lazy" src="img/h10_t.jpg"/><span>The Assisi earthquake of 1997: from the Upper Basilica came a deep, muffled roar, and a cloud of white dust burst out of the main door like the breath of some huge animal</span></a></div><!--/figs-->
+<p>The chapel of Santa Croce did not collapse, but a crack ran diagonally from the window down to the floor, wide enough to put two fingers in. That afternoon, when the rescue team allowed them in for a few minutes to check, Gino ran straight to the long wooden table.</p>
+<p>The Santa Croce lamp was no longer there.</p>
+<p>All that was left on the table was a dust-free circle, exactly the shape of the lamp's base, like the mark of someone who has just stood up and walked away.</p>
+<p>Gino turned round, his face flushed. In the middle of the churchyard dozens of parishioners had gathered, and at the edge of the crowd stood Arben, covered in plaster dust, because all afternoon he had been going round the neighbourhood helping people carry their things out of cracked houses.</p>
+<p><span class="say">"Who went into the chapel this morning?"</span> Gino asked loudly. Then, without waiting for an answer, he pointed straight at Arben. <span class="say">"You! I saw you walk past here at midday. You know that lamp is old. You know people pay money for antiques."</span></p>
+<p>A murmur ran through the crowd. Someone took a step back, a little further away from Arben. Someone nodded. Arben stood still, lips pressed tight, his hands full of plaster dust hanging at his sides.</p>
+<p><span class="say">"I didn't take it,"</span> he said. That was all he said, and he turned away.</p>
+<p>That night, because houses were cracked and aftershocks kept shaking the ground, thousands of people in Assisi slept in the blue tents the rescue teams had put up on the meadows below the town walls. Gino's family shared a large tent with three other families from the parish.</p>
+<p>It was a long night. Every time the ground trembled, the whole camp cried out. A radio in the next tent kept repeating the news about the collapsed vault. Then, from somewhere in the camp, rumours started to spread like fire in straw: some said scientists predicted an even bigger quake that very night, some said it was Heaven's punishment because Assisi sold too many relics, some said the thief who took the Santa Croce lamp was a foreign gang.</p>
+<p>Then a familiar loudspeaker sounded at the camp gate. Rocco sat in his Ape handing out free bottles of water, and as he handed them out he talked into the loudspeaker about everything under the sun: which house was about to fall down, how land prices would crash, how <span class="say">"outsiders"</span> were taking advantage of the chaos to steal. Every sentence was like a handful of sand thrown into a boiling pot.</p>
+<p>In the middle of all that noise, Assunta sat on a folding chair in the corner of the tent, telling her rosary, eyes half closed. She did not listen to the radio or join in the guessing. When anyone asked her anything, she just smiled and handed them a roasted chestnut, still warm. Chiara noticed something odd: one after another, the children in the tent crept over to sit close beside her, and every child who sat beside her for a while stopped crying.</p>
+<aside class="kbox" id="k4"><div class="kt">CONCEPT 4</div><div class="kn">Keep the three zones of air around you clean</div><p><b class="kh">Dyer's idea:</b> Each of us lives in three <b>energy fields</b>: the body, our surroundings, and the mind. All three can be polluted like the air of a city. We cannot change what other people say, but we can choose what is allowed into our minds.</p><p><b class="kh">In the story:</b> In the tent the radio repeats the bad news, rumours run through the camp, and Rocco's loudspeaker throws more fear into the crowd. Assunta cannot change any of that noise, but she does not let it into her heart. The clean air around her spreads to the children, and every child who sits beside her stops crying.</p><p><b class="kh">The takeaway:</b> In times of chaos, the most useful thing is sometimes not to add one more word, but to become a quiet corner others can come to.</p></aside>
+<p>Near midnight a strong aftershock set the tent poles shaking. A child screamed, and then the whole tent screamed. Gino leapt up and shouted at everyone to be quiet. His shouting made the children cry louder.</p>
+<p>Just then Father Tito lifted the tent flap and came in. He had been going from tent to tent since evening, his old knee cracking. He didn't tell anyone to be quiet. He sat down in the middle of the tent and began to sing, in a slow, hoarse voice, like a grandfather singing a child to sleep. It was the Canticle of the Creatures, which Saint Francis wrote near the end of his life, when he was almost blind: praise for Brother Sun so radiant, Sister Moon and the stars, Brother Wind, Sister Water, humble and clear, Brother Fire so joyful, and Mother Earth, who feeds all living things.</p>
+<p>The first line, only Father Tito sang. At the second, Assunta joined in. By the fourth, the whole tent was singing. Then the singing spread to the next tent, and the one after that. People were still afraid, and the ground still trembled. But fear no longer stood alone in the middle of the camp. It had to share its place with something else.</p>
+<aside class="kbox" id="k5"><div class="kt">CONCEPT 5</div><div class="kn">Don't fight fear; fill the room it lives in</div><p><b class="kh">Dyer's idea:</b> According to Dyer, to remove a heavy state of mind we don't need to fight it. We fill the house of the soul with higher states such as love, gratitude and peace. When every room is full, the heavy guests have nowhere to stay and leave by themselves, just as we don't sweep darkness out of a room; we only switch on the light.</p><p><b class="kh">In the story:</b> Gino shouts at the whole tent to be quiet, which is fighting fear, and the fear grows. Father Tito doesn't tell anyone to be quiet; he sings the Canticle of the Creatures, and one by one people sing with him. The ground still shakes, but the singing has taken the place of the screaming.</p><p><b class="kh">The takeaway:</b> When your heart, or a room, is full of anxiety, don't ask “how do I drive the worry out?”. Ask “what better thing can I invite in to take its place?”.</p></aside>
+<p>Towards dawn, when the whole camp was asleep, Chiara opened her notebook, switched on her torch and wrote:</p>
+<p><span class="say">"Seven days to go. Santa Croce lamp: missing. Papa: still right, and he has accused Arben in front of the whole parish."</span></p>
+<p>She hesitated, then added a small line: <span class="say">"Arben is not sleeping in the tent. He is sleeping outdoors, under an olive tree, alone."</span></p>
+<div class="leg" id="chang-4"><div class="no">PART 4 · SUNDAY 28/9 · FIVE DAYS TO GO</div><h2>The bunch of keys</h2><div class="pl">The café on Piazza del Comune · the parish council tent</div><div class="orn">❦</div></div>
+<p class="first">On Sunday morning the parish council held an emergency meeting in an army tent, because the presbytery had been sealed off. It was not chaired by Father Tito, who was exhausted after two sleepless nights and had been ordered to rest by the doctor at the field clinic. It was chaired by the curate, Father Luca, with his rulebook open on the table.</p>
+<p>Three families had come to see Father Luca the night before. They did not defend Arben, nor did they accuse him. They simply told him what they had seen: the parish elder pointing at a young man in front of everyone and calling him a thief, without any evidence. One woman added, her voice trembling: <span class="say">"In 1967, in this same churchyard, someone else was pointed at like that."</span> She did not say who.</p>
+<p>Father Luca checked his book. Under the parish council's statutes, a member of the committee who causes division in the community may be suspended until the matter is cleared up. He read the statute aloud, in a flat voice, like someone reading a train timetable. Then the council voted. Seven in favour, two against, one abstention.</p>
+<p><span class="say">"Signor Gino,"</span> Father Luca said, <span class="say">"by decision of the council, you are temporarily no longer parish elder. Please hand back the keys to the chapel."</span></p>
+<p>Gino had worn that bunch of keys on his belt for twenty years. It had eleven keys of every size, the biggest of wrought iron, almost a hand-span long, which opened the main door of the chapel. Whenever Gino walked down the street the keys jingled, and people in the neighbourhood knew from the sound that the parish elder was coming, the way you know the lead cow by its bell.</p>
+<p>He unhooked the keys and laid them on the table. They made a dry <span class="say">"clack"</span>.</p>
+<p>Gino walked out of the tent and straight up to the Piazza del Comune, to the café where he had drunk his espresso every morning for forty years. The café was still open, though its walls were cracked, because Italians can bear an earthquake but not a morning without coffee. He ordered an espresso and a slice of rocciata, Assisi's rolled pastry filled with apples, raisins, walnuts and cinnamon, its crust tinted pink with Alchermes liqueur, usually made only from autumn on.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="A café on the Piazza del Comune" href="img/h11.jpg"><img alt="A café on the Piazza del Comune" loading="lazy" src="img/h11_t.jpg"/><span>A café on the Piazza del Comune</span></a><a class="fig" data-cap="Rocciata, Assisi's rolled pastry filled with apples, raisins, walnuts and cinnamon, its crust tinted pink with Alchermes liqueur, usually made only from autumn on" href="img/h12.jpg"><img alt="Rocciata, Assisi's rolled pastry filled with apples, raisins, walnuts and cinnamon, its crust tinted pink with Alchermes liqueur, usually made only from autumn on" loading="lazy" src="img/h12_t.jpg"/><span>Rocciata, Assisi's rolled pastry filled with apples, raisins, walnuts and cinnamon, its crust tinted pink with Alchermes liqueur, usually made only from autumn on</span></a></div><!--/figs-->
+<p>The owner set down the coffee and said, out of habit: <span class="say">"Here you are, Signor Elder."</span></p>
+<p>Then he remembered, and corrected himself awkwardly: <span class="say">"Here you are... Signor Gino."</span></p>
+<p>Gino looked at the coffee for a long time. For the first time in twenty years he did not know who he was as he crossed the square. Without the jingle of keys he felt weightless and empty, like an oil jar turned upside down.</p>
+<p><span class="say">"If I'm not the elder, what am I?"</span> he muttered.</p>
+<aside class="kbox" id="k6"><div class="kt">CONCEPT 6</div><div class="kn">Mistaking who we are</div><p><b class="kh">Dyer's idea:</b> Drawing on the ancient Indian teacher Patanjali, Dyer says that true ignorance is not a lack of knowledge but <b>identifying ourselves with our name, title, possessions and achievements, taking those things to be who we are</b>. When they are lost, the person who has made this mistake believes that he himself has been lost.</p><p><b class="kh">In the story:</b> For twenty years Gino let the bunch of keys and the title “elder” say who he was. When the keys lie on the council table and the café owner has to correct his greeting, he feels as empty as an upturned jar, and asks a question he has never had to ask: if I'm not the elder, what am I?</p><p><b class="kh">The takeaway:</b> Try setting aside every title you usually use to introduce yourself. What is left when they are all gone is the part most worth looking after.</p></aside>
+<p>Chiara was sitting at the next table and had not dared come near. She opened her sketchbook, and since she didn't know what to say to her father, she did what she always did when she was at a loss: she drew, then wrote a caption under the drawing, the way a picture in a museum has a label. This time she wrote a little loudly, so that her father could hear:</p>
+<p><span class="say">"Figure 1: A man of sixty-two sitting in front of a cold cup of coffee. He believes his life is over, just because he has lost a bunch of keys. He hasn't yet noticed that the keys are gone, but the arms that carried Nonna out of the house on his back at two in the morning are still all there."</span></p>
+<p>Gino turned to look at his daughter. For the first time in days he saw himself from the outside, like a character in a picture. The man in the drawing looked thoroughly miserable, and also thoroughly funny, with his red nose, his knitted eyebrows and his half-eaten pink pastry.</p>
+<p>He burst out laughing. A short, hoarse laugh, but a real one.</p>
+<p><span class="say">"You've made my nose too big."</span></p>
+<p><span class="say">"Your nose is big, Papa."</span></p>
+<aside class="kbox" id="k7"><div class="kt">CONCEPT 7</div><div class="kn">Becoming the observer of yourself</div><p><b class="kh">Dyer's idea:</b> Dyer says that whenever he falls into a dark mood, he steps back and talks about himself in the third person: “Look at Wayne, he believes this despair is real.” For him, <b>despair is a way of seeing</b>, not the situation itself. When we stand in the place of the <b>observer</b>, we gain a small distance, and hope can slip in through that gap.</p><p><b class="kh">In the story:</b> Chiara doesn't give her father advice. She just draws him as a character and writes a caption in the third person: “a man who believes his life is over”. Seeing himself from the outside, Gino laughs for the first time in days. Nothing has changed, the keys are still on the council's table, but the way he sees his situation has changed.</p><p><b class="kh">The takeaway:</b> When your spirits sink, try describing yourself in the third person for a few sentences. The person suffering in that story is usually more pitiable, and also more lovable, than we thought.</p></aside>
+<p>That afternoon Gino walked past Rocco's shop. In the window Rocco had set out ten terracotta replica lamps and stuck up a handwritten notice: <span class="say">"The Santa Croce lamp was lost in the earthquake. Take home the only replica!"</span></p>
+<p>Gino stood in front of the window for a long time. The replica had a crescent-moon chip on its rim, chipped on exactly the left-hand side, identical to the real lamp down to the millimetre. How could a man who had only seen the lamp as a boy, thirty years ago, remember it so precisely?</p>
+<p>Chiara wrote: <span class="say">"Five days to go. Lamp: missing. Papa: no longer elder. Papa laughed once."</span></p>
+<div class="leg" id="chang-5"><div class="no">PART 5 · MONDAY 29/9 · FOUR DAYS TO GO</div><h2>The eye of Saint Rufinus</h2><div class="pl">The fresco-sorting tent · the Basilica courtyard</div><div class="orn">❦</div></div>
+<p class="first">After 26 September, something appeared in the Basilica courtyard that the people of Assisi had never seen before: long rows of tables covered in white cloth under a tent roof, and on them thousands, then tens of thousands, of tiny fragments, some the size of a fingernail, some the size of a stamp, some as big as a hand. They were what was left of the frescoes on the collapsed vault. Restorers and hundreds of volunteers, most of them students, spent every day picking fragments out of the rubble, brushing off the dust, numbering them and laying them out on the tables by colour.</p>
+<p>Chiara signed up as a volunteer on the Saturday. They gave her a wooden tray, a soft brush and a magnifying glass, and told her: <span class="say">"No piece is useless. Every piece must be kept."</span></p>
+<p>The first fragment Chiara picked up was a piece of plaster the size of a coin, with a streak of dark blue and a small brown dot on top. She turned it under the magnifying glass. Just a blue streak and a brown dot; it looked like nothing at all. The second piece was a streak of pale yellow. The third was a brick-red curve. Held one by one, the pieces were only meaningless smudges, like a joke played by a child with a paintbrush.</p>
+<p>On Monday afternoon Gino came to collect his daughter. He stood at the edge of the tent, looked at the white tables covered in crumbs of plaster, and shook his head.</p>
+<p><span class="say">"It's all gone,"</span> he said. <span class="say">"Seven hundred years, turned to sand."</span></p>
+<p>A grey-haired restorer in a paint-spattered apron heard him and beckoned him over. At the end of the row, on a cloth-covered board, they were trying to fit together the first few dozen pieces. At first Gino saw only a jumble of crumbs side by side. Then he made out a forehead. The bridge of a nose. A line of beard. And in the middle, a dark brown eye looking straight up, calm, as if looking out over the whole pile of rubble.</p>
+<p><span class="say">"Saint Rufinus,"</span> the restorer said. <span class="say">"Patron saint of this city. If we can put it back together completely, this will be the first face we save. There are tens of thousands of pieces still waiting."</span></p><div class="figs" data-hinh="1"><a class="fig" data-cap="Saint Rufinus (Rufino in Italian), patron saint of the city of Assisi, who lived nearly a thousand years before Saint Francis. Many people think Saint Francis is Assisi's main patron, but the principal patron of the diocese of Assisi is Saint Rufinus, venerated as the city's first bishop" href="img/h13.jpg"><img alt="Saint Rufinus (Rufino in Italian), patron saint of the city of Assisi, who lived nearly a thousand years before Saint Francis. Many people think Saint Francis is Assisi's main patron, but the principal patron of the diocese of Assisi is Saint Rufinus, venerated as the city's first bishop" loading="lazy" src="img/h13_t.jpg"/><span>Saint Rufinus (Rufino in Italian), patron saint of the city of Assisi, who lived nearly a thousand years before Saint Francis. Many people think Saint Francis is Assisi's main patron, but the principal patron of the diocese of Assisi is Saint Rufinus, venerated as the city's first bishop</span></a></div><!--/figs-->
+<p>Chiara ran over with her tray. She compared the plaster fragment with the blue streak and brown dot to the board. Right beside Saint Rufinus's eye was an empty space, exactly the shape of the piece in her hand. The restorer nodded. Chiara set the piece in place. The blue streak turned out to be the shadow of an eyelid, the brown dot the second pupil. Saint Rufinus was now looking out with both eyes.</p>
+<p>Chiara stood still, the brush still in her hand. The fragment of plaster she had thought meaningless ten minutes earlier was now part of a face, and it had never been meaningless at all. It had only been alone for too long.</p>
+<aside class="kbox" id="k8"><div class="kt">CONCEPT 8</div><div class="kn">The problem is the illusion of separation</div><p><b class="kh">Dyer's idea:</b> Dyer holds that there is really only one problem: <b>we believe we are separate from the whole</b>. Illness, loss and conflict become “problems” in the mind at the moment we forget we are part of a larger picture. In his view, every crisis contains the seed of something good.</p><p><b class="kh">In the story:</b> Held on its own, Chiara's fragment is just a meaningless blue streak and brown dot, just as Gino looks at the rubble and concludes “it's all gone”. Placed in the right spot beside the other pieces, the fragment becomes the eye of Saint Rufinus. The fragment hasn't changed; only where it stands has.</p><p><b class="kh">The takeaway:</b> When something in life looks meaningless and broken, ask yourself: am I looking at a fragment, or at the whole picture?</p></aside>
+<p>On the way home, father and daughter passed through the tent camp. There, the curate Father Luca stood in the middle of a group of people who had lost their homes. They were farmers from villages up in the mountains whose houses had collapsed completely; for three days they had eaten and slept in tents, and they were angry. An old man grabbed the hem of Father Luca's black cassock and shook it.</p>
+<p><span class="say">"For the church, there are hundreds of people looking after every scrap of painting! And my house that fell down, who looks after that? Do you know the rain came into our tent last night? Where is your God?"</span></p>
+<p>Father Luca went pale. His trembling hands leafed through his notebook, as if there were a clause in it that could answer the question. Gino could see it clearly: the young priest was about to argue back, or run away.</p>
+<p>Then Father Luca did something strange. He closed his notebook and put it in his pocket. He looked down at the hem of his cassock in the old man's fist, looked at it for a long time, as if it were something that didn't belong to him. Later he told Chiara that at that moment he remembered what Father Tito had told him on his very first morning in the parish: <span class="say">"The cassock is there so people have something to hold on to when they have nothing else to hold. They can grab your cassock, but they can't grab you."</span></p>
+<p>Father Luca laid his hand on the old man's wrinkled one. <span class="say">"Which tent did the rain come into last night? Show me. I'll go and get a tarpaulin with you."</span></p>
+<p>The old man stopped short. Then he let go of the cassock, and the two of them walked together towards the far end of the camp, the old one limping, the young one carrying a roll of blue tarpaulin.</p>
+<aside class="kbox" id="k9"><div class="kt">CONCEPT 9</div><div class="kn">An instrument of peace, and the uniform</div><p><b class="kh">Dyer's idea:</b> Dyer tells of a flight attendant about to face the anger of 250 passengers over a troubled flight. He advised her to let other people's anger touch only her <b>uniform</b>, while the person inside let in nothing but peace. To be an <b>instrument of peace</b> means not seeking peace from others, but bringing peace to others.</p><p><b class="kh">In the story:</b> The old man who has lost his home grabs Father Luca's cassock and pours out all his bitterness. Father Luca understands that the man is holding the cassock, not the priest inside it, so he doesn't argue or run; he lays his hand on the man's hand and goes with him to fetch a tarpaulin for the tent. The anger touches the cassock and stops there.</p><p><b class="kh">The takeaway:</b> Everyone wears a uniform: the role of parent, of shopkeeper, of manager. Harsh words may touch that role, but we have the right to keep the person inside at peace.</p></aside>
+<p>That evening Gino didn't talk about the lamp. He talked about the eye of Saint Rufinus, three times, adding a detail each time. Assunta listened, smiled, and then asked a question that had nothing to do with it:</p>
+<p><span class="say">"My little jar on the kitchen shelf, have you seen it? Did it break on the day of the earthquake?"</span></p>
+<p>Gino was surprised. <span class="say">"It broke, Mamma. I swept it up. It was only a little oil jar, don't worry about it."</span></p>
+<p>Assunta said nothing more. But that night Chiara heard her sigh in the dark, a very long sigh, like someone who has dropped something that can never be found again.</p>
+<p>Chiara wrote: <span class="say">"Four days to go. Lamp: missing. Nonna's jar: broken. Papa: told the Saint Rufinus story three times. Father Luca: closed his notebook for the first time."</span></p>
+<div class="leg" id="chang-6"><div class="no">PART 6 · TUESDAY 30/9 · THREE DAYS TO GO</div><h2>Forty minutes of grievances</h2><div class="pl">The “Rocco Relics” shop · Via San Francesco</div><div class="orn">❦</div></div>
+<p class="first">Rocco's shop was a narrow, deep room on Via San Francesco, the stone-paved street that leads straight down to the Basilica. Inside it was as crammed as an overstuffed wardrobe: plaster statues of Saint Francis in every size, from finger-high to the height of a five-year-old, every one with a dove perched on its shoulder; T-shaped crosses, the Tau that Saint Francis used as his signature; wooden wolves wearing collars; bottles of <span class="say">"holy well water"</span> with printed colour labels; and on the top shelf ten terracotta replica lamps lined up like an army.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="Via San Francesco, the stone-paved street that leads straight down to the Basilica" href="img/h14.jpg"><img alt="Via San Francesco, the stone-paved street that leads straight down to the Basilica" loading="lazy" src="img/h14_t.jpg"/><span>Via San Francesco, the stone-paved street that leads straight down to the Basilica</span></a></div><!--/figs-->
+<p>On Tuesday morning Gino pushed open the door and walked in. The bell over the door jingled.</p>
+<p><span class="say">"I've come to ask one question,"</span> Gino said. <span class="say">"Where did you get the mould to make these lamps?"</span></p>
+<p>Rocco was dusting a statue and didn't look up. <span class="say">"I told you. A good memory."</span></p>
+<p>The conversation should have stopped there, or gone on to a second question. But Gino had seen the sign <span class="say">"The Santa Croce lamp is lost, buy the only replica"</span>, and the anger he had bottled up for four days blew its lid.</p>
+<p>He began listing grievances. He told of the sunflower oil passed off as holy oil. He told of the loudspeaker that made tourists jump. He told of Rocco haggling over the chapel as if he were buying a donkey. Then he went further back: how in 1985 Rocco had parked his Ape across the door of the olive press, how in 1972 Rocco had not greeted his father at a wedding, and finally what happened at the Calendimaggio festival in May 1957.</p>
+<p>In Assisi everyone knows Calendimaggio. It is the festival that welcomes spring at the beginning of May, when the whole town splits into two sides: the Upper Town and the Lower Town. The two sides compete in processions, re-enact scenes from the Middle Ages and sing love songs beneath windows, and a jury awards the prize to the side that sings and performs best. In 1957 Gino, twenty-two, played the drum for the Upper Town. Rocco, twenty, carried the flag for the Lower Town. The war between them began with a leg stuck out on the steps of San Rufino cathedral, and to this day the two of them still can't agree whose leg it was.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="The Calendimaggio festival" href="img/h15.jpg"><img alt="The Calendimaggio festival" loading="lazy" src="img/h15_t.jpg"/><span>The Calendimaggio festival</span></a></div><!--/figs-->
+<p>Rocco would not be outdone. He pulled from a drawer a yellowed black-and-white photograph in a plastic sleeve: a young flag-bearer sprawled on the stone steps, and a young drummer standing right beside him, grinning from ear to ear.</p>
+<p><span class="say">"There! Proof! I've kept this photo for forty years!"</span></p>
+<p>Two old men, a hundred and twenty-two years between them, stood in a shop full of saints arguing about a trip in 1957. Chiara, waiting for her father outside the door, looked at her watch. Her father had talked without stopping for forty minutes. In those forty minutes there had not been a single sentence about what her father wanted, not even the question about the lamp. Everything was about what he hated.</p>
+<p>Out in the street, a group of Polish pilgrims stopped in front of the window, heard the shouting inside, and quietly moved on to the shop next door.</p>
+<aside class="kbox" id="k10"><div class="kt">CONCEPT 10</div><div class="kn">Four energy leaks, and the wake behind the boat</div><p><b class="kh">Dyer's idea:</b> Dyer compares thoughts to <b>money</b>: spend it on what you hate and your life fills up with what you hate. He points to four places where that money is often misspent: on what we don't want, on what already is, on “the way it's always been”, and on what others want for us. He also says the past is like the <b>wake behind a boat</b>: the wake doesn't steer the boat, unless we believe it does.</p><p><b class="kh">In the story:</b> Gino comes to ask one question about the lamp, but spends forty minutes listing Rocco's sins, without a single word about what he really needs to know. Rocco, meanwhile, has kept a yellowed photo of a 1957 trip for forty years. The two old men are letting a wake from the Calendimaggio festival steer their whole lives, and right outside the door the pilgrims walk away.</p><p><b class="kh">The takeaway:</b> When you catch yourself going on and on about what you hate, stop and say the same thing in terms of what you want. The useful question is: am I steering the boat, or letting the wake steer?</p></aside>
+<p>In the end both of them were tired. Rocco slumped onto the stool behind the counter, panting. Gino leaned against a shelf of statues. In a moment of silence, Gino noticed something he had never seen before: behind the counter, on a small shelf tucked away in the corner, a white cloth covered something round, the size of a soup bowl.</p>
+<p>Rocco followed Gino's gaze, then jumped up and drew the curtain across the shelf.</p>
+<p><span class="say">"Time's up!"</span> Rocco said loudly. <span class="say">"I'm closing for lunch!"</span></p>
+<p>It was ten in the morning.</p>
+<p>On the way home Chiara showed her father a page of her notebook. She had drawn a small boat with a long wake behind it, and on the wake she had written <span class="say">"1957"</span>. In the boat sat two old men with their backs to the bow, facing the wake, busy arguing, and nobody at the helm.</p>
+<p>Gino looked at the drawing, started to argue, then stopped. He asked a different question: <span class="say">"Did you see what was under the white cloth?"</span></p>
+<p><span class="say">"I saw,"</span> Chiara said. <span class="say">"So did you, Papa."</span></p>
+<p>Chiara wrote: <span class="say">"Three days to go. Lamp: maybe not lost. Papa: talked for forty minutes about what he hates, and three seconds about what he wants."</span></p>
+<div class="leg" id="chang-7"><div class="no">PART 7 · WEDNESDAY 1/10 · TWO DAYS TO GO</div><h2>A taste that can't be described</h2><div class="pl">The olive press · the field clinic</div><div class="orn">❦</div></div>
+<p class="first">Gino didn't go to the police. He didn't know why. Perhaps because he was afraid of admitting in front of the whole parish that he had pointed at the wrong man. Perhaps because of something else he couldn't yet put a name to.</p>
+<p>On Wednesday morning he went down to the press. Arben had been there since early morning. The hydraulic press, which the earthquake had shifted off its base, was now sitting straight on the floor again, bolts tightened, oil pipes replaced. Arben had done it alone, over two nights, by torchlight.</p>
+<p><span class="say">"Who told you to fix it?"</span> Gino asked, more gruffly than he meant to.</p>
+<p><span class="say">"End of month, olives come,"</span> Arben said. <span class="say">"Machine not working, olives spoil."</span></p>
+<p>Gino dug into his pocket to pay him for the work. Then he realised he was doing what his own father always did: paying money to avoid saying a word. He put his wallet away and went to fetch bread, a bowl of salt and a glass bottle of last year's oil.</p>
+<p>He toasted a few slices of bread over the wood stove until they were crisp, rubbed them with a clove of garlic, then drizzled them with oil. The Umbrians call this bruschetta, and in these parts they say that if you want to know whose oil is good, just eat the bread in their house.</p><div class="figs" data-hinh="1"><a class="fig" data-cap="Bruschetta: the Umbrians say that if you want to know whose oil is good, just eat the bread in their house" href="img/h16.jpg"><img alt="Bruschetta: the Umbrians say that if you want to know whose oil is good, just eat the bread in their house" loading="lazy" src="img/h16_t.jpg"/><span>Bruschetta: the Umbrians say that if you want to know whose oil is good, just eat the bread in their house</span></a></div><!--/figs-->
+<p><span class="say">"You've never tasted Umbrian oil,"</span> Gino said. <span class="say">"Let me describe it to you first. New oil from round here is green as a young leaf. First your tongue picks up the smell of fresh-cut grass, of artichoke leaves. Then it turns bitter, just slightly bitter, like a young olive leaf. Then at the end it's peppery, peppery in the throat, not on the tongue, as if someone were tickling your throat with a feather. Last year's oil is milder, but it still has a bit of that pepper."</span></p><div class="figs" data-hinh="1"><a class="fig" data-cap="Umbrian olive oil" href="img/h17.jpg"><img alt="Umbrian olive oil" loading="lazy" src="img/h17_t.jpg"/><span>Umbrian olive oil</span></a></div><!--/figs-->
+<p>Arben listened closely and nodded. <span class="say">"Peppery in throat, not on tongue. Bitter like leaf. Smell of grass."</span> He repeated each word as if learning a lesson. Then he shook his head. <span class="say">"I don't understand. In my village, oil is fat, not peppery."</span></p>
+<p>Gino described it again, more slowly, with gestures. The third time, he drew on the table with his finger. Arben still shook his head, polite but bewildered.</p>
+<p>In the end Gino gave up and pushed a slice of bread across to him. <span class="say">"Oh, never mind. Eat."</span></p>
+<p>Arben took a bite. He chewed, his eyes wide. Then he coughed, twice, right in his throat. Gino burst out laughing and slapped the table.</p>
+<p><span class="say">"There! There! The Umbrians say good oil is oil that makes you cough!"</span></p>
+<p>Arben coughed and laughed at the same time, tears running down his face. <span class="say">"Now I know,"</span> he said. <span class="say">"You tell three times, I don't know. I eat one time, I know."</span></p>
+<aside class="kbox" id="k11"><div class="kt">CONCEPT 11</div><div class="kn">Believing and knowing: no one can describe the taste of oil</div><p><b class="kh">Dyer's idea:</b> Dyer often invited someone who had never eaten a mango up on stage, then asked the whole audience to describe the taste of mango to them. No one could. For him, <b>believing</b> is what we receive from other people's accounts, while <b>knowing</b> is what we gain from our own experience. A firm faith in the Spirit also needs us to “taste” for ourselves, not just to hear about it.</p><p><b class="kh">In the story:</b> Gino describes the taste of Umbrian oil three times, with gestures, even drawing on the table, and Arben still can't imagine it. One bite of bruschetta, one cough in the throat, and Arben knows what three explanations could not teach him.</p><p><b class="kh">The takeaway:</b> Some things cannot be passed on in words: the taste of a dish, the feeling of being forgiven, the peace of sitting still. To know them, you have to taste them yourself.</p></aside>
+<p>The two of them sat and ate half a loaf. While they ate, Arben told him, in lumpy Italian, that in his village in Albania his grandmother also had a few dozen olive trees. That spring, when the country fell into chaos, the olive trees were cut down for firewood. He had left without having time to say goodbye to her.</p>
+<p><span class="say">"The morning of the earthquake,"</span> Arben added, as if it had just come back to him, <span class="say">"from nine until the afternoon, I was in the churchyard of San Rufino, handing out bread and water to the people who had to leave their houses after the quake in the night, with Chiara and the ladies from the charity group. I never walked past the chapel."</span></p>
+<p>Gino stopped chewing. He thought back to Friday afternoon. He had said <span class="say">"I saw you walk past here at midday"</span>. But in fact he hadn't seen it. He had only thought he had seen it, because in his head a poor young stranger <span class="say">"had to"</span> be the one who took it.</p>
+<p>Just then Chiara came running down the hill, out of breath. <span class="say">"Papa! Nonna has a high fever. They've taken her to the field clinic."</span></p>
+<p>At the field clinic, a row of white tents marked with red crosses set up on the town's football ground, Assunta lay on a camp bed, cheeks flushed, on a drip. The doctor said she had a mild pneumonia after several nights sleeping out in the cold, and would recover if she was well looked after. Gino sat down beside the bed and took his mother's thin hand.</p>
+<p>Assunta opened her eyes, looked at her son, and whispered a broken sentence:</p>
+<p><span class="say">"This year... one spoonful short. My jar is broken. You must pour... two spoonfuls. One for our family... one for Lucia."</span></p>
+<p><span class="say">"Which Lucia, Mamma?"</span> Gino leaned close.</p>
+<p>But Assunta had already drifted off.</p>
+<p>Gino stood up, his mind tangled like a ball of wool a cat has been playing with. Lucia. He knew only one Lucia in the parish, and she had died twenty years ago. She was Rocco's mother.</p>
+<p>Chiara wrote: <span class="say">"Two days to go. Lamp: possibly lying under a white cloth. Nonna: fever. Papa: knows Arben is innocent, but hasn't said so yet."</span></p>
+<div class="leg" id="chang-8"><div class="no">PART 8 · THURSDAY NIGHT 2/10 · ONE DAY TO GO</div><h2>Fire in the oil store</h2><div class="pl">The olive press · the field clinic</div><div class="orn">❦</div></div>
+<p class="first">The aftershock came at ten at night, not as strong as Friday's, but enough to rattle the loosened roof tiles and slop the milk out of the cups.</p>
+<p>In the tent camp people cried out once and then stopped, because they were used to it by now. Gino was sitting at the door of the tent with a coffee when he saw a flickering orange glow at the foot of Mount Subasio, exactly where his olive press stood.</p>
+<p>He ran. A man of sixty-two running down a dark slope, slipping twice, the knees of his trousers torn. The closer he got, the thicker the smoke: the acrid smell of oil, of burning wood, and a smell that made his heart lurch, the smell of the fibre mats used for pressing oil, soaked in oil for decades, now burning like torches.</p>
+<p>The little shed behind the press, where Arben slept, was on fire. The storm lantern hanging on its hook had fallen when the ground shook, its glass had broken, and the oil had spread over the pile of fibre mats stacked in the corner. The shed door was blocked from inside by a fallen wooden shelf. Through the gap in the door Gino heard coughing, then a weak voice calling in a language he did not understand.</p>
+<p>Gino's first reflex was to grab the bucket of water by the well. Then he stopped short. His father had taught him when he was ten: never throw water on burning oil, the water will make the oil boil and spatter everywhere, and the fire will flare up ten times bigger.</p>
+<p>He threw down the bucket, snatched the wet tarpaulin covering the woodpile, pulled it over his head, and rammed the shed door with his shoulder. Once. Twice. The third time, the door burst open, shelf and all. The fire breathed on his face like a bread oven.</p>
+<p>Arben was lying in the far corner, against the wall, next to his wooden bed, his leg pinned under a broken oil jar. Gino bent down and lifted the jar with his bare hands. Scalding plaster and terracotta stuck to his palms. He did not let go.</p>
+<p>At that moment, behind him, came the sound of a familiar engine and screeching brakes. Rocco's yellow Ape came hurtling right down into the yard of the press, its headlights shining straight into the shed. Rocco jumped out carrying a red fire extinguisher, a powder extinguisher he was required to keep in his shop because he sold candles to pilgrims.</p>
+<p><span class="say">"Get down!"</span> Rocco shouted.</p>
+<p>A cloud of white powder shot into the shed. The flames on the pile of mats dropped like a dog that has been scolded. Gino pulled Arben, Rocco pulled Gino, and all three rolled out into the yard, coughing and choking, their faces white with extinguisher powder like three bakers who had just tumbled through a flour bin.</p>
+<p>Ten minutes later the fire brigade arrived to put out the rest. Half the shed had burned. The stone mill and the press, in the main room, were unharmed.</p>
+<p>At the field clinic, the doctor dressed Gino's burned hands, put ointment on them, and told him to keep them clean, change the dressings every day and come back for a check. Arben had a sprained ankle and mild smoke inhalation and had to breathe from an oxygen bottle for a while. Rocco was unhurt, except for one singed eyebrow, which made him look permanently surprised.</p>
+<p>The three men sat on a long bench in the tent, right beside Assunta's bed. Her fever had come down; she was sitting up against her pillow, looking at the three of them with the eyes of someone who has been waiting for this scene for a very long time.</p>
+<p>Gino turned to Arben. He opened his mouth, closed it, then opened it again. In twenty years no one had heard him say this.</p>
+<p><span class="say">"I was wrong,"</span> he said. <span class="say">"I accused you in front of the whole parish without any evidence. I'm sorry."</span></p>
+<p>Arben looked at Gino's two hands wrapped in white bandages, the hands that had just lifted the scalding jar off his leg. He nodded slowly. <span class="say">"You came into the shed,"</span> he said. <span class="say">"That is enough."</span></p>
+<p>Rocco sat in silence, turning his scorched felt hat round and round in his hands. Then he said, without looking at anyone:</p>
+<p><span class="say">"The lamp is at my place."</span></p>
+<p>The whole tent went dead quiet.</p>
+<p><span class="say">"Early Friday morning, after the quake at half past two, I sneaked into the chapel,"</span> Rocco said. <span class="say">"I hadn't been allowed to see that lamp for thirty years. I only wanted to have one good look at it, to make copies and earn some money. I measured it, I drew it, I sat there till morning. At midday I went back to measure the chip. Right then the second quake hit. The roof creaked, plaster was falling everywhere. All I could do was grab the lamp and run. I got as far as the door and heard that you..."</span> he jerked his chin towards Gino, <span class="say">"...were pointing at the Albanian boy as the thief. I meant to give it back. But then I thought: let the parish elder be wrong for once and see how it feels. And the longer I left it, the more ashamed I was, and I didn't know how to give it back."</span></p>
+<p>Gino looked at Rocco. He ought to have been furious. He waited for the anger to come, as it always did. But the anger didn't come. Instead he remembered what Rocco had said in the restaurant on Thursday: <span class="say">"before somebody threw my mother out of the chapel door"</span>. And he remembered his mother's whisper: <span class="say">"one for Lucia"</span>.</p>
+<p><span class="say">"Mamma,"</span> Gino turned to Assunta. <span class="say">"Who was Lucia? What happened in 1967?"</span></p>
+<p>Assunta looked at Rocco first, as if asking permission. Rocco lowered his eyes. Then she told them.</p>
+<p>She told them that Lucia, Rocco's mother, had had Rocco without a husband, and the neighbourhood had whispered about it for thirty years. On the night of 3 October 1967, Lucia brought her spoonful of oil to the chapel like every other family. The parish elder of the day, Gino's father, blocked the door and said loudly, in front of the whole parish, that oil from that house would soil the lamp. Lucia stood frozen, then turned and went home, the little bottle of oil still in her hand. Rocco, then thirty, watched it all from the back of the churchyard. From that night on, the Rocco family never set foot in the chapel of Santa Croce again.</p>
+<p><span class="say">"I didn't dare stand up to your father,"</span> Assunta said, her voice trembling. <span class="say">"But from the next year on, every year I poured two spoonfuls. One for our family, one for Lucia, poured very quickly when no one was looking. In thirty years the lamp was never short of a spoonful. This year my jar broke, and then I fell ill."</span></p>
+<p>Gino sat in silence. For thirty years he had been proud that his parish left no one out and the lamp was always full. For thirty years he had thought the Roccos were mean. It turned out the lamp had been full thanks to an old woman secretly pouring an extra spoonful, to mend a wound that his own family had caused.</p>
+<aside class="kbox" id="k12"><div class="kt">CONCEPT 12</div><div class="kn">Forgiveness as a pardon</div><p><b class="kh">Dyer's idea:</b> Dyer notices how Saint Francis pairs “injury” with “pardon”. For him, forgiveness here is like a <b>pardon</b>: the wound is released from the place where it was being held. Forgiving doesn't mean saying “it doesn't matter”; it means deciding not to let it keep us imprisoned. An injured body, of course, still needs a doctor's care.</p><p><b class="kh">In the story:</b> Gino's burned hands are bandaged by the doctor at the clinic. Other wounds are set free right there on the bench in the tent: Gino says “I was wrong” for the first time in twenty years, Arben answers “you came into the shed, that is enough”, Rocco gives up his secret about the lamp, and Assunta opens the thirty-year cage of that night in 1967.</p><p><b class="kh">The takeaway:</b> Some wounds have been inside us so long that we think they are part of us. Ask yourself: what am I holding prisoner, and do I want to set it free?</p></aside>
+<p>Towards dawn, when Assunta and Arben were asleep, Father Tito came in on his walking stick. He sat down beside the two old men still awake on the bench, one with bandaged hands, the other missing half an eyebrow.</p>
+<p><span class="say">"Do you know the story of the wolf of Gubbio?"</span> he asked.</p>
+<p>Everyone in Umbria knows it, but nobody interrupts Father Tito. He told them that long ago, in the town of Gubbio, a day's walk from Assisi, there was a fierce wolf that ate the livestock and then began eating people. The people of Gubbio went hunting it with sticks and clubs, and the more they hunted it, the fiercer it became. Saint Francis went out alone to meet the wolf and called it <span class="say">"brother wolf"</span>. He understood something the whole town could not see: the wolf was eating people not because it was evil, but because it was hungry. He led the wolf into the town, and both sides made a pact: the people of Gubbio would feed the wolf every day, and the wolf would never harm anyone again. The legend says the wolf lived two more years, going from house to house for food like a pet dog, and when it died the whole town mourned it.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h22.jpg" data-cap="Illustration: Saint Francis leads “brother wolf” into the town of Gubbio; the people lower their clubs and bring out bread to feed the wolf."><img src="img/h22_t.jpg" alt="Illustration: Saint Francis leads “brother wolf” into the town of Gubbio; the people lower their clubs and bring out bread to feed the wolf." loading="lazy"><span>Illustration: Saint Francis leads “brother wolf” into the town of Gubbio; the people lower their clubs and bring out bread to feed the wolf.</span></a></div><!--/figs-->
+<p>Father Tito looked at Rocco. <span class="say">"For thirty years your loudspeaker has insulted the whole parish. I always thought you were just hungry for one spoonful of oil."</span></p>
+<p>Rocco hung his head. His round shoulders shook. Gino, without a word, laid his bandaged hand on Rocco's shoulder. The two old men sat like that until daybreak.</p>
+<aside class="kbox" id="k13"><div class="kt">CONCEPT 13</div><div class="kn">Hatred is a cry to be loved</div><p><b class="kh">Dyer's idea:</b> Dyer holds that <b>hatred is love going the wrong way</b>. People who sow hatred are usually people who feel unloved, and their hatred, looked at closely, is pain spilling out. He recalls the words of Saint Paul: love never fails.</p><p><b class="kh">In the story:</b> The wolf of Gubbio eats people because it is hungry, and stops being fierce only when it is fed, not when it is hunted. For thirty years Rocco has sold fake oil, mocked people over his loudspeaker and tried to buy the chapel, but all he lacked was to be allowed to stand once more at the chapel door, where his mother had been turned away. Gino's bandaged hand on his shoulder is the wolf's first meal.</p><p><b class="kh">The takeaway:</b> When someone keeps trying to annoy you, try asking: what is this person hungry for? The answer usually makes your own anger smaller.</p></aside>
+<p>Chiara wrote in her notebook, her handwriting shaky with sleepiness: <span class="say">"One day to go. Lamp: found, under the white cloth in Rocco's shop. Oil store: half burned. Papa: has said “I was wrong"</span>. Santa Croce lamp: still one spoonful short.”</p>
+<div class="leg" id="chang-9"><div class="no">PART 9 · FRIDAY 3/10 · THE NIGHT OF THE TRANSITUS</div><h2>Joy standing in the rain</h2><div class="pl">The courtyard of the Santa Croce chapel · outside Rocco's shop</div><div class="orn">❦</div></div>
+<p class="first">On Friday morning Gino asked the parish council to let him say a few words before the morning Mass, held outdoors under a tarpaulin stretched across the chapel courtyard because the chapel was still sealed off. Father Luca searched his book and found no clause allowing a suspended parish elder to speak. He searched again, then closed the book.</p>
+<p><span class="say">"There's nothing that forbids it,"</span> he said. <span class="say">"Please, go ahead."</span></p>
+<p>Gino stood in front of dozens of families, his two hands bandaged in white hanging at his sides like two small pillows. He told them everything. He told them he had pointed at Arben without any evidence, only because he was a stranger, poor and spoke with a foreign accent. He told them about the lamp, and that Rocco had carried it out of the chapel in the middle of the earthquake. Then he told them about 1967. He said his father's name. He said Lucia's name. He told them what his father had done at this very chapel door, and what his mother had quietly done for thirty years to mend it.</p>
+<p>The old people of the parish bowed their heads. A few had known the story, had stood in the courtyard that night in 1967, and for thirty years no one had mentioned it. The young people looked at each other, bewildered. The churchyard was so quiet you could clearly hear Brother Cat licking his paws on the steps.</p>
+<p>Then an old woman in the front row, the same woman who had mentioned 1967 at the council meeting, stood up, walked over to where Arben sat with his crutches, and took his hand. Someone else followed. Then another.</p>
+<aside class="kbox" id="k14"><div class="kt">CONCEPT 14</div><div class="kn">The light of truth</div><p><b class="kh">Dyer's idea:</b> For Dyer, darkness is only a place light has not yet reached, and light has four components: purity, kindness, <b>truth</b> and clarity. Darkness hides; light reveals. Many wounds survive a long time only because they lie in the darkness of silence.</p><p><b class="kh">In the story:</b> For thirty years the story of that night in 1967 lay in darkness: those who knew kept quiet, and those who didn't blamed the Roccos for being mean. When Gino stands before the parish and says his father's name, Lucia's name, and admits the false accusation against Arben, the story has nowhere left to hide. The truth doesn't make anyone happy straight away, but the churchyard grows lighter, and one by one people come forward to take Arben's hand.</p><p><b class="kh">The takeaway:</b> When a family or a group feels heavy and nobody says why, ask yourself: is something here lying in the dark, waiting for someone brave enough to speak?</p></aside>
+<p>As evening fell, it began to rain. A cold autumn rain, heavy drops slanting across the stone steps of Via San Francesco.</p>
+<p>Gino walked alone to Rocco's shop. That morning Rocco had returned the Santa Croce lamp to Father Tito, then gone home, shut the shop and not come out. Gino wanted to invite him to pour the Rocco family's first spoonful of oil in thirty years.</p>
+<p>He knocked. Rocco opened the door a crack and looked at him, his face still looking surprised because of his half-singed eyebrow.</p>
+<p><span class="say">"Thirty years,"</span> Rocco said curtly. <span class="say">"And only now you invite me? So the whole parish can look at me like the wolf being led into town? I'm not coming."</span></p>
+<p>The door closed. The bell above it gave a sad little jingle.</p>
+<p>Gino stood outside the door in the rain. Water ran off the eaves onto his shoulders, soaked through his jacket and into the bandages on his hands. He ought to have been angry. The Gino of a week ago would have kicked the door, shouted, stormed off and listed Rocco's sins for another forty minutes.</p>
+<p>But he remembered a story Father Tito always told the children at catechism, a story from <i>The Little Flowers of Saint Francis</i>. One winter's day, Saint Francis and Brother Leo were walking from Perugia to Santa Maria degli Angeli, shivering with cold. On the way Brother Leo asked: what is perfect joy? Is it working miracles, preaching so well that the whole world believes? Saint Francis shook his head. He said: if we reach the friary soaked and starving and knock at the door, and the porter doesn't recognise us, calls us frauds and shuts the door, leaving us standing out in the rain and snow until nightfall; if we can bear that with peace in our hearts, without complaint, and still think kindly of the porter, then that, Brother Leo, that is perfect joy.</p>
+<p>Gino stood in the rain and laughed to himself. He was standing right inside that story, soaked to the skin, hands bandaged, a door shut in his face. And strangely, his heart felt light, lighter than in all the years he had worn his jingling keys across the square. He didn't need Rocco to open the door in order to be happy. He was happy because he himself had come to knock.</p>
+<p>Twenty minutes later the door opened. Rocco held a large umbrella, and in his other hand a small green glass bottle, its cork crumbling, its yellowed paper label bearing one slanting handwritten word: <i>Lucia</i>.</p>
+<p><span class="say">"My mother's bottle of oil,"</span> Rocco said. <span class="say">"I've kept it thirty years without opening it. The oil in it went bad long ago; open it and it'd stink."</span> He hesitated. <span class="say">"But the bottle's still good."</span></p>
+<p>Gino raised his bandaged hand and took the bottle. <span class="say">"Oil, my press has plenty of. The bottle is your mother's. Let's go."</span></p>
+<aside class="kbox" id="k15"><div class="kt">CONCEPT 15</div><div class="kn">Perfect joy</div><p><b class="kh">Dyer's idea:</b> Dyer holds that joy is the measure of the spirit, and that complete joy is found when we stop struggling to seize it. The clearest sign of someone living in the Spirit is that they keep their joy even when things go against them, and that we <b>find joy by bringing joy to others</b>.</p><p><b class="kh">In the story:</b> Gino has a door shut in his face and stands in the rain for twenty minutes with soaking bandaged hands, exactly the scene Saint Francis described to Brother Leo. Yet he laughs and feels light-hearted, because his joy no longer depends on whether Rocco opens the door, but lies in the fact that he came to knock.</p><p><b class="kh">The takeaway:</b> Joy that depends on others treating us well is fragile. Joy that comes from having done something good is a door no one can shut.</p></aside>
+<p>That night, all over Assisi, oil lamps were lit on windowsills, on stone steps, on the town walls, as on the night of the Transitus every year. This year, among the cracked houses and rows of blue tents, the lights looked smaller and more tremulous, but there were more of them than ever.</p>
+<p>Under the tarpaulin in the courtyard of the Santa Croce chapel, the terracotta lamp with its crescent-moon chip stood on the long wooden table, carried out of the chapel. Family after family came up to pour their oil. At the end, Father Tito proposed something new: those who had lived through the past ten days would each pour one more spoonful and say one sentence about what they had learned. Chiara wrote down each sentence in her notebook.</p>
+<p>Father Tito poured the first spoonful: <span class="say">"Rules are the bowl. Love is the oil. Don't be so busy guarding the bowl that you forget to pour the oil."</span></p>
+<p>Arben poured the second, standing on one leg because the other was still bandaged: <span class="say">"Dry wick burns itself. Wick full of oil gives light and loses nothing."</span></p>
+<p>Chiara poured the third: <span class="say">"A fragment is only meaningless when it's alone. Put it in the right place and it becomes the eye of a saint."</span></p>
+<p>Father Luca poured the fourth: <span class="say">"People grab my cassock, but they can't grab me. The cassock is there so those who are suffering have something to hold on to."</span></p>
+<p>Assunta, in a wheelchair lent by the clinic, poured the 5th: <span class="say">"In times of chaos, don't add to the noise. Be a quiet corner."</span></p>
+<p>Rocco poured the 6th from Lucia's green bottle, filled with new oil from Gino's press: <span class="say">"For thirty years I kept a photograph and a bottle of bad oil. The wake doesn't steer the boat. I do."</span></p>
+<p>Gino poured the 7th, his two white-bandaged hands trembling as they held the spoon: <span class="say">"Without being the elder, I am still me. And I have been wrong, many times."</span></p>
+<p>The old man who had lost his home in the mountain village, the one who had grabbed Father Luca's cassock, poured the 8th: <span class="say">"Hatred is an empty stomach. Feed it, and it stops biting."</span></p>
+<p>Then Father Tito handed the 9th spoon to Gino once more. <span class="say">"A spoonful for Assunta,"</span> he said. <span class="say">"For thirty years she poured two. This year you pour for her."</span> Gino poured, and said the last sentence: <span class="say">"Light doesn't need to fight the darkness. It only needs to be there."</span></p>
+<p>The lamp was full to the brim. Father Tito lit it. The oil-soaked wick slowly caught, and the flame burned clear yellow, straight, unwavering, without smoke, like a leaf. For the first time in thirty years the Santa Croce lamp was not one spoonful short, and no one had needed to pour in secret.</p>
+<p>The procession carried the lamp through the rain down to the foot of the hill, towards Santa Maria degli Angeli, home of the little chapel of the Porziuncola, where Saint Francis lay on the bare ground and breathed his last on the evening of 3 October 1226. Gino walked in the middle of the procession, not carrying the lamp, not walking at the front. He walked beside Rocco, the two of them sharing one umbrella, quietly arguing all the way about the trip of 1957.</p>
+<p>Chiara wrote, her handwriting smudged by the rain: <span class="say">"Night of the Transitus. Santa Croce lamp: full. Papa: still wants to be right, but only about 1957."</span></p>
+<div class="leg" id="ket"><div class="no">EPILOGUE · SUNDAY 28/11/1999</div><h2>Pink stone at sunset</h2><div class="pl">The Upper Basilica · the olive press · Piazza del Comune</div><div class="orn">❦</div></div>
+<p class="first">Two years later, on 28 November 1999, the Upper Basilica reopened after months of reinforcement and restoration.</p>
+<p>Chiara, now eighteen, stood in the crowd, craning her neck to look up at the reinforced vaults. She was about to start university, to study fresco restoration. For two years she had volunteered every weekend at the workshop where the fragments were pieced together, alongside hundreds of others, sorting fragment after fragment out of tens of thousands. The work still had a long way to go, perhaps many more years. Some pieces would never be found. But she had learned that a picture with missing pieces is still a picture, and that a good restorer is one who helps the viewer's eye see the whole, not just the gaps.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h23.jpg" data-cap="Illustration: on 28 November 1999 the Upper Basilica reopens; eighteen-year-old Chiara looks up at the restored frescoes and the blue, star-filled vault."><img src="img/h23_t.jpg" alt="Illustration: on 28 November 1999 the Upper Basilica reopens; eighteen-year-old Chiara looks up at the restored frescoes and the blue, star-filled vault." loading="lazy"><span>Illustration: on 28 November 1999 the Upper Basilica reopens; eighteen-year-old Chiara looks up at the restored frescoes and the blue, star-filled vault.</span></a></div><!--/figs-->
+<p>At the olive press, the 1999 olive season was at its height. The two stone wheels turned day and night. The burned shed had been rebuilt in pink Subasio stone, and over its door hung a small wooden sign carved with two names, <i>Arben · Gino</i>, because from this season on Arben was co-owner of the press. Arben still coughed every time he tasted new oil, and Gino still slapped the table and laughed every time he coughed.</p>
+<p>Gino was no longer parish elder. A year after the earthquake the parish council invited him back, but he declined. Now, every Saturday morning, he takes a broom and sweeps the courtyard of the Santa Croce chapel, repaired at last, with no gilding or fresh paint at all, just the crack plastered over. On his two palms are two shiny scars like two coins. He still likes to be right, but only about two things: whose oil is better, and the trip of 1957.</p>
+<p>Father Luca still carries his rulebook in his pocket, but now it has a final chapter, handwritten, titled <span class="say">"Things Father Tito taught me that aren't in the rules"</span>. Father Tito, seventy-six, still peels potatoes for soup for the old men who live alone, and still lets Brother Cat sleep on the steps during Mass.</p>
+<p>Rocco's shop is still open on Via San Francesco. He still sells plaster statues and Tau crosses, still has the loudspeaker on his Ape, but now it announces just one thing: <span class="say">"Real Umbrian olive oil, pressed at the Arben and Gino mill, not blessed, only makes you cough!"</span> The finest bottle in the shop is a small green glass bottle with a yellowed paper label reading <i>Lucia</i>, kept on a high shelf, not for sale.</p>
+<p>That Sunday afternoon, at the café on the Piazza del Comune, in front of the six stone columns of the Temple of Minerva, two old men sat playing scopa, their twelfth game of the day. They argued so loudly that the owner had to bring them two free espressos to keep them quiet. Assunta, ninety-one, sat at the next table peeling chestnuts, now and then whispering a tip to both of them, one each, to be fair.</p>
+<p>The sun sank low behind the Spoleto valley. The walls of Subasio stone turned from cream to powder pink, then to peach, as they have every evening for eight hundred years. Gino looked up. Two years earlier he wouldn't have bothered to look, because he had seen it every evening since the day he was born. Now he looks every evening, as if being paid a compliment.</p>
+<p>Chiara opened her old sketchbook, the one with a countdown line on every page, turned to the last blank page, and wrote:</p>
+<p><span class="say">"Santa Croce lamp: full. Papa: doesn't need to be right any more."</span></p>
+<p>She thought for a moment, then added a small line underneath, because a good restorer must be faithful to every detail:</p>
+<p><span class="say">"Except about 1957."</span></p>
+</div>
+<h2 class="band" id="s-doc">READ ON · FIND OUT MORE<span>Three levels of reading, as your time allows</span></h2><div class="rule"></div>
+<p class="keyintro">You have just met 15 concepts in the story. Tap a concept's name to go back to its box in the story, or tap the links in the Level 2 and Level 3 columns to read more closely:</p><div class="ktwrap"><table class="ktable"><thead><tr><th>STT</th><th>Concept</th><th>Level 2 · Summary</th><th>Level 3 · Full text</th></tr></thead><tbody><tr id="kr1"><td class="n">1</td><td><a href="#k1">Spirituality is not religion</a></td><td><a href="en-tang2.html#s2-1">Summary, idea 1</a></td><td><a href="en-index.html#ch1">Chapter 1</a></td></tr><tr id="kr2"><td class="n">2</td><td><a href="#k2">Two sockets: the dry wick and the oil-soaked wick</a></td><td><a href="en-tang2.html#s2-1">Summary, idea 1</a></td><td><a href="en-index.html#ch1">Chapter 1</a></td></tr><tr id="kr3"><td class="n">3</td><td><a href="#k3">The solution is to change the level of thinking</a></td><td><a href="en-tang2.html#s2-1">Summary, idea 1</a></td><td><a href="en-index.html#ch1">Chapter 1</a></td></tr><tr id="kr4"><td class="n">4</td><td><a href="#k4">Keep the three zones of air around you clean</a></td><td><a href="en-tang2.html#s2-5">Summary, idea 5</a></td><td><a href="en-index.html#ch5">Chapter 5</a></td></tr><tr id="kr5"><td class="n">5</td><td><a href="#k5">Don't fight fear; fill the room it lives in</a></td><td><a href="en-tang2.html#s2-3">Summary, idea 3</a></td><td><a href="en-index.html#ch3">Chapter 3</a>, <a href="en-index.html#ch6">Chapter 6</a></td></tr><tr id="kr6"><td class="n">6</td><td><a href="#k6">Mistaking who we are</a></td><td><a href="en-tang2.html#s2-2">Summary, idea 2</a></td><td><a href="en-index.html#ch2">Chapter 2</a></td></tr><tr id="kr7"><td class="n">7</td><td><a href="#k7">Becoming the observer of yourself</a></td><td><a href="en-tang2.html#s2-2">Summary, idea 2</a></td><td><a href="en-index.html#ch2">Chapter 2</a>, <a href="en-index.html#ch11">Chapter 11</a></td></tr><tr id="kr8"><td class="n">8</td><td><a href="#k8">The problem is the illusion of separation</a></td><td><a href="en-tang2.html#s2-1">Summary, idea 1</a></td><td><a href="en-index.html#ch1">Chapter 1</a></td></tr><tr id="kr9"><td class="n">9</td><td><a href="#k9">An instrument of peace, and the uniform</a></td><td><a href="en-tang2.html#s2-6">Summary, idea 6</a></td><td><a href="en-index.html#ch7">Chapter 7</a></td></tr><tr id="kr10"><td class="n">10</td><td><a href="#k10">Four energy leaks, and the wake behind the boat</a></td><td><a href="en-tang2.html#s2-4">Summary, idea 4</a></td><td><a href="en-index.html#ch4">Chapter 4</a></td></tr><tr id="kr11"><td class="n">11</td><td><a href="#k11">Believing and knowing: no one can describe the taste of oil</a></td><td><a href="en-tang2.html#s2-8">Summary, idea 8</a></td><td><a href="en-index.html#ch10">Chapter 10</a></td></tr><tr id="kr12"><td class="n">12</td><td><a href="#k12">Forgiveness as a pardon</a></td><td><a href="en-tang2.html#s2-7">Summary, idea 7</a></td><td><a href="en-index.html#ch9">Chapter 9</a></td></tr><tr id="kr13"><td class="n">13</td><td><a href="#k13">Hatred is a cry to be loved</a></td><td><a href="en-tang2.html#s2-7">Summary, idea 7</a></td><td><a href="en-index.html#ch8">Chapter 8</a></td></tr><tr id="kr14"><td class="n">14</td><td><a href="#k14">The light of truth</a></td><td><a href="en-tang2.html#s2-9">Summary, idea 9</a></td><td><a href="en-index.html#ch12">Chapter 12</a></td></tr><tr id="kr15"><td class="n">15</td><td><a href="#k15">Perfect joy</a></td><td><a href="en-tang2.html#s2-9">Summary, idea 9</a></td><td><a href="en-index.html#ch13">Chapter 13</a></td></tr></tbody></table></div><div style="height:22px"></div>
+<div class="levels">
+<a class="lvlink" href="en-tang1.html"><div class="lv" style="border-top:4px solid var(--wine);background:#f2dfdb"><div class="h">Level 1 · The Story</div><div class="m">62 MINUTES · THIS PAGE</div><p>One Spoonful Short: twelve days in an Assisi parish around the 1997 earthquake, covering the nine key ideas of the whole book.</p></div></a>
+<a class="lvlink" href="en-tang2.html"><div class="lv" style="border-top:4px solid var(--ochre)"><div class="h">Level 2 · The Summary</div><div class="m">30 MINUTES</div><p>One page for each key idea: explanation, examples, a line to remember, how to apply it.</p></div></a>
+<a class="lvlink" href="en-index.html"><div class="lv" style="border-top:4px solid var(--moss)"><div class="h">Level 3 · Full text</div><div class="m">ABOUT 2 HOURS</div><p>Fifteen essays to read straight through: an introduction, 13 chapters in Dyer's own order, and a conclusion. Each essay opens with two real scenes from around the world, has a diagram to remember, and links to the others as one system.</p></div></a>
+</div>
+<footer>A work of fiction written by the editor to illustrate Wayne Dyer's ideas in <i>There's a Spiritual Solution to Every Problem</i>; it does not appear in the original book. All the characters, the parish and chapel of Santa Croce, the terracotta lamp and the parish's oil-pouring custom are fictional. Real details used: the Umbria–Marche earthquake of 26/9/1997 (at 2:33 a.m., magnitude 5.7, and at 11:40 a.m., magnitude 6.0); part of the vault of the Upper Basilica collapsed, killing four people (two Franciscan friars and two structural experts); tens of thousands of fragments of frescoes by Cimabue and Giotto were sorted and gradually pieced together by restorers and volunteers; the face of Saint Rufinus was one of the first parts to be reassembled; the Upper Basilica reopened on 28/11/1999; on the night of 3/10 (the Transitus) Assisi lights oil lamps to remember the death of Saint Francis in 1226 at the Porziuncola. About Saint Francis: son of Pietro di Bernardone; gave his clothes back to his father before the bishop's court; the San Damiano crucifix (now in the Basilica of Santa Chiara); the Canticle of the Creatures; the legend of the wolf of Gubbio and the story of perfect joy in <i>The Little Flowers</i>; patron saint of Italy since 1939. Assisi culture: the pink stone of Mount Subasio, the Calendimaggio festival with its Upper Town and Lower Town, the Temple of Minerva on the Piazza del Comune, torta al testo, strangozzi with black truffle, Sagrantino wine from Montefalco, rocciata, Umbrian olive oil that is bitter and peppery in the throat, the three-wheeled Ape. In 1997 many Albanians came to Italy after the upheaval in their country.</footer>
+</div>
+<button class="toc-btn" id="btnToc" title="Open contents" type="button"><span class="ic">☰</span>CONTENTS</button>
+<div id="scrim"></div>
+<aside aria-label="Contents" id="drawer"><div class="dh"><b>Contents</b><button aria-label="Close" class="x" id="btnClose" type="button">×</button></div>
+<ol><li><a href="#cach-doc">How to read this page</a></li><li><a href="#mo-dau">Opening: Forty-one oil jars and one empty place</a></li><li><a href="#chang-1">Part 1: The dry wick</a></li><li><a href="#chang-2">Part 2: Go and repair my house</a></li><li><a href="#chang-3">Part 3: The earth stirs</a></li><li><a href="#chang-4">Part 4: The bunch of keys</a></li><li><a href="#chang-5">Part 5: The eye of Saint Rufinus</a></li><li><a href="#chang-6">Part 6: Forty minutes of grievances</a></li><li><a href="#chang-7">Part 7: A taste that can't be described</a></li><li><a href="#chang-8">Part 8: Fire in the oil store</a></li><li><a href="#chang-9">Part 9: Joy standing in the rain</a></li><li><a href="#ket">Epilogue: Pink stone at sunset</a></li><li><a href="#s-doc">List of concepts · Read on</a></li></ol><div class="other"><a href="en-tang2.html">→ Level 2 · The Summary (30-minute read)</a><a href="en-index.html">→ Level 3 · Full text</a><a href="en-index.html#chon-tang">→ Back to choosing a level</a></div></aside>
+<script>(function(){var d=document.getElementById('drawer'),s=document.getElementById('scrim');
+function o(){d.classList.add('open');s.classList.add('open');}function c(){d.classList.remove('open');s.classList.remove('open');}
+document.getElementById('btnToc').addEventListener('click',o);document.getElementById('btnClose').addEventListener('click',c);s.addEventListener('click',c);
+d.addEventListener('click',function(e){if(e.target.closest('a'))c();});document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script>
+<a class="home3d" href="en-index.html#chon-tang" title="Back to choosing a reading level"><span class="ic">⌂</span>HOME</a><script>
+(function(){
+  try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch(e){}
+  var fromHome=false;
+  try{ fromHome=sessionStorage.getItem('kwHome')==='1'; sessionStorage.removeItem('kwHome'); }catch(e){}
+  function top(){ window.scrollTo(0,0); }
+  if(location.hash==='#chon-tang' && !fromHome){
+    try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){}
+    top(); window.addEventListener('load',top);
+  } else if(!location.hash){
+    top(); window.addEventListener('load',top);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a.home3d, a[href$="#chon-tang"]');
+    if(a){ try{ sessionStorage.setItem('kwHome','1'); }catch(err){} }
+  },true);
+})();
+</script><script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.kbox .kl a, .ktable a[href^="en-tang2"], .ktable a[href^="en-index"]');if(!a)return;var b=a.closest('.kbox, tr');try{sessionStorage.setItem('kwBack','en-tang1.html#'+b.id);}catch(err){}},true);</script>
+<!--SUA-BEGIN-->
+<style id="sua-style">
+#suabar{position:fixed;left:14px;bottom:18px;z-index:9999;display:flex;flex-direction:column;gap:8px;font-family:"Times New Roman",serif}
+#suabar button{font:bold 16px "Times New Roman",serif;letter-spacing:.04em;padding:11px 16px;border-radius:24px;border:1px solid #2b4f4c;cursor:pointer;color:#fff;background:#2f6f6a;box-shadow:0 4px 0 #1e4744,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.img{background:#55663a;border-color:#3a4727;box-shadow:0 4px 0 #3a4727,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.del{background:#6a5f4e;border-color:#4a4134;box-shadow:0 4px 0 #4a4134,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.save{background:#a3702a;border-color:#6e4a18;box-shadow:0 4px 0 #6e4a18,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.off{background:#7d2f2b;border-color:#5e1c18;box-shadow:0 4px 0 #5e1c18,0 6px 12px rgba(0,0,0,.25)}
+#suabar .note{background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:8px 12px;font-size:15px;max-width:260px;line-height:1.4;color:#2f2a22;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+body.sua-on [data-sid]:hover{outline:2px dashed #a3702a;outline-offset:2px}
+body.sua-on [data-sid]:focus-within{outline:2px solid #2f6f6a}
+body.sua-on .sua-changed{background:#fff3c4}
+#suafmt{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:9999;display:none;flex-wrap:wrap;align-items:center;gap:6px;max-width:min(760px,calc(100vw - 340px));background:#fffdf3;border:1px solid #e2d4a8;border-radius:14px;padding:8px 10px;box-shadow:0 4px 16px rgba(0,0,0,.2);font:15px "Times New Roman",serif;color:#2f2a22}
+#suafmt .lb{font-weight:bold;margin-right:2px}
+#suafmt button{font:bold 16px "Times New Roman",serif;min-width:34px;height:34px;padding:0 8px;border:1px solid #cdbf94;border-radius:8px;background:#fff;color:#2f2a22;cursor:pointer}
+#suafmt button:hover{background:#f6ecd0}
+#suafmt select{font:15px "Times New Roman",serif;height:34px;border:1px solid #cdbf94;border-radius:8px;background:#fff;padding:0 4px}
+#suafmt .sw{width:26px;min-width:26px;height:26px;padding:0;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #bbb}
+#suafmt .sep{width:1px;height:26px;background:#e2d4a8;margin:0 2px}
+@media (max-width:900px){#suafmt{top:56px;bottom:auto;max-width:calc(100vw - 20px)}}
+@media print{#suabar,#suafmt{display:none}}
+</style>
+<script id="sua-script">
+(function(){
+  var local = location.protocol === 'file:' || /[?&]sua=1/.test(location.search);
+  if (!local) return;
+  var BL = 'h1,h2,h3,h4,h5,h6,p,li,td,th,figcaption,blockquote,dt,dd,div';
+  function leaves(){
+    return [].filter.call(document.body.querySelectorAll(BL), function(e){
+      return !e.closest('#suabar,#suafmt,script,style,svg,noscript') && !e.querySelector(BL) && (e.textContent.trim() || e.querySelector('img'));
+    });
+  }
+  var P = {};
+  var seq = 0, orig = {}, editing = false, dirty = false;
+  function clean(h){ return h.replace(/\s(data-sid|contenteditable|spellcheck)="[^"]*"/g, '').replace(/\s?class="sua-changed"/g, ''); }
+  function init(){
+    var dataEl = document.getElementById('sua-data');
+    try { if (dataEl) P = JSON.parse(dataEl.textContent); } catch(err) {}
+    var L = leaves();
+    L.forEach(function(e){ var s = +e.getAttribute('data-sid'); if (s > seq) seq = s; });
+    Object.keys(P).forEach(function(s){ if (+s > seq) seq = +s; });
+    L.forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (!s || orig[s]) { seq++; s = String(seq); e.setAttribute('data-sid', s); }
+      orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+    });
+  }
+  function collect(){
+    var seen = {}, prev = null, n = 0;
+    leaves().forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (s && !seen[s] && orig[s]) {
+        seen[s] = 1;
+        if (e.innerHTML !== orig[s].html) {
+          var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+          p.after = clean(e.innerHTML);
+        }
+        prev = s;
+      } else {
+        seq++; s = String(seq); e.setAttribute('data-sid', s);
+        var cl = (e.className || '').replace('sua-changed', '').trim();
+        P[s] = { before: null, tag: e.tagName.toLowerCase(), anchor: prev, after: clean(e.innerHTML) };
+        if (cl) P[s].cls = cl;
+        if (prev) P[s].anchorText = (P[prev] && P[prev].before != null) ? P[prev].before : (orig[prev] ? orig[prev].text : null);
+        if (e.getAttribute('style')) P[s].style = e.getAttribute('style');
+        orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+        seen[s] = 1; prev = s;
+      }
+    });
+    Object.keys(orig).forEach(function(s){
+      if (seen[s]) return;
+      if (P[s] && P[s].before === null) { delete P[s]; return; }
+      var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+      p.deleted = true;
+    });
+    Object.keys(P).forEach(function(s){ n++; });
+    return n;
+  }
+  function save(){
+    var n = collect();
+    var root = document.documentElement.cloneNode(true);
+    var bar = root.querySelector('#suabar'); if (bar) bar.remove(); var fm = root.querySelector('#suafmt'); if (fm) fm.remove();
+    var b = root.querySelector('body'); b.removeAttribute('contenteditable'); b.classList.remove('sua-on');
+    [].forEach.call(root.querySelectorAll('.sua-changed'), function(e){ e.classList.remove('sua-changed'); if (!e.className) e.removeAttribute('class'); });
+    var old = root.querySelector('#sua-data'); if (old) old.remove();
+    var d = document.createElement('script'); d.type = 'application/json'; d.id = 'sua-data';
+    d.textContent = JSON.stringify(P).replace(/</g, '\\u003c');
+    root.querySelector('body').appendChild(d);
+    var html = '<!DOCTYPE html>\n' + root.outerHTML;
+    var name = (location.pathname.split('/').pop() || 'trang.html').replace(/(-DA-SUA)?\.html?$/i, '') + '-DA-SUA.html';
+    var blob = new Blob([html], { type: 'text/html' });
+    function fallback(){
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      dirty = false;
+      note('Đã lưu tệp <b>' + name + '</b> (' + n + ' chỗ sửa) vào thư mục <b>Downloads (Tải về)</b>. Bấm Ctrl+J để xem. Gửi tệp này vào chat cho Claude.');
+    }
+    if (window.showSaveFilePicker) {
+      window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Trang HTML', accept: { 'text/html': ['.html'] } }] })
+        .then(function(h){ return h.createWritable().then(function(w){ return w.write(blob).then(function(){ return w.close(); }); }).then(function(){
+          dirty = false;
+          note('Đã lưu tệp <b>' + h.name + '</b> (' + n + ' chỗ sửa) vào đúng thư mục bạn vừa chọn. Gửi tệp này vào chat cho Claude.');
+        }); })
+        .catch(function(err){ if (err && err.name === 'AbortError') { note('Bạn đã bấm Hủy, chưa lưu. Bấm <b>💾 LƯU</b> lại khi sẵn sàng.'); } else { fallback(); } });
+    } else { fallback(); }
+  }
+  var bar, btnEdit, btnSave, btnImg, btnDel, fileIn, noteEl, lastRange = null;
+  document.addEventListener('selectionchange', function(){
+    if (!editing) return;
+    var sel = window.getSelection();
+    if (sel && sel.rangeCount && !(sel.anchorNode && sel.anchorNode.parentElement && sel.anchorNode.parentElement.closest('#suabar,#suafmt'))) lastRange = sel.getRangeAt(0).cloneRange();
+  });
+  function curLeaf(){
+    var n = lastRange && lastRange.startContainer; if (!n) return null;
+    var el = n.nodeType === 1 ? n : n.parentElement;
+    return el && el.closest('[data-sid]');
+  }
+  function removeBox(){
+    var n = lastRange && lastRange.startContainer;
+    var el = n && (n.nodeType === 1 ? n : n.parentElement);
+    if (!el || el.closest('#suabar,#suafmt')) { note('Hãy bấm vào khung hoặc đoạn muốn xóa trước, rồi bấm <b>🗑 XÓA KHUNG</b>.'); return; }
+    function desc(x){ var t = (x.innerText || x.textContent || '').replace(/\s+/g, ' ').trim(); return x.querySelector('img') && !t ? 'hình này' : (t ? '«' + t.slice(0, 60) + (t.length > 60 ? '…' : '') + '»' : 'khung trống này'); }
+    var outer = el.closest('aside, figure, blockquote, .sua-img, .kbox, .callout, .tip, .chars, .guide2');
+    var inner = el.closest('li, p, h1, h2, h3, h4, h5, h6, td, [data-sid]');
+    var box = null;
+    if (outer && outer !== document.body) {
+      if (window.confirm('Xóa CẢ KHUNG ' + desc(outer) + '?')) box = outer;
+      else if (inner && inner !== outer && outer.contains(inner) && window.confirm('Chỉ xóa ĐOẠN ' + desc(inner) + '?')) box = inner;
+      else return;
+    } else if (inner && inner !== document.body) {
+      if (!window.confirm('Xóa ' + desc(inner) + '?')) return;
+      box = inner;
+    } else { note('Không tìm thấy khung để xóa ở chỗ này.'); return; }
+    box.parentNode.removeChild(box);
+    dirty = true; lastRange = null;
+    note('Đã xóa. Muốn lấy lại: bấm Ctrl+Z ngay, hoặc mở lại tệp trước khi lưu. Xong bấm <b>💾 LƯU</b>.');
+  }
+  function insertImage(file){
+    var leaf = curLeaf();
+    if (!leaf) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi chèn hình lại.'); return; }
+    var rd = new FileReader();
+    rd.onload = function(){
+      var im = new Image();
+      im.onload = function(){
+        var W = Math.min(1100, im.naturalWidth), H = Math.round(im.naturalHeight * W / im.naturalWidth);
+        var c = document.createElement('canvas'); c.width = W; c.height = H;
+        var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(im, 0, 0, W, H);
+        var url = c.toDataURL('image/jpeg', 0.82);
+        var cap = window.prompt('Chú thích dưới hình (có thể để trống):', '') || '';
+        var p = document.createElement('p'); p.className = 'sua-img';
+        p.setAttribute('style', 'text-align:center;margin:1.2em 0');
+        p.innerHTML = '<img src="' + url + '" alt="' + cap.replace(/"/g, '&quot;') + '" style="max-width:100%;height:auto;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.18)">' + (cap ? '<br><i style="font-size:.9em;color:#6a5f4e">' + cap.replace(/</g, '&lt;') + '</i>' : '');
+        leaf.parentNode.insertBefore(p, leaf.nextSibling);
+        p.classList.add('sua-changed'); dirty = true;
+        note('Đã chèn hình bên dưới đoạn bạn chọn. Muốn bỏ hình: bấm vào hình rồi nhấn Delete. Xong bấm <b>💾 LƯU</b>.');
+      };
+      im.src = rd.result;
+    };
+    rd.readAsDataURL(file);
+  }
+
+  var fmt;
+  function restore(){
+    if (!lastRange) return false;
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(lastRange); return true;
+  }
+  function cmd(name, val, css){
+    if (!restore()) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi trước, rồi mới chọn màu, cỡ chữ hay kiểu chữ.'); return; }
+    if (lastRange.collapsed && name !== 'removeFormat') { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi (kéo chuột qua chữ), rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, css !== false);
+    document.execCommand(name, false, val);
+    dirty = true;
+    var sel = window.getSelection(); if (sel.rangeCount) lastRange = sel.getRangeAt(0).cloneRange();
+  }
+  function setSize(px){
+    if (!restore() || lastRange.collapsed) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi cỡ, rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, false);
+    document.execCommand('fontSize', false, '7');
+    [].forEach.call(document.querySelectorAll('font[size="7"]'), function(f){
+      var sp = document.createElement('span'); sp.style.fontSize = px + 'px'; sp.style.lineHeight = '1.5';
+      while (f.firstChild) sp.appendChild(f.firstChild);
+      f.parentNode.replaceChild(sp, f);
+    });
+    dirty = true;
+  }
+  function buildFmt(){
+    fmt = document.createElement('div'); fmt.id = 'suafmt'; fmt.setAttribute('contenteditable', 'false');
+    function btn(label, title, fn, cls, bg){
+      var b = document.createElement('button'); b.type = 'button'; b.innerHTML = label; b.title = title; if (cls) b.className = cls; if (bg) b.style.background = bg;
+      b.onmousedown = function(e){ e.preventDefault(); }; b.onclick = fn; fmt.appendChild(b); return b;
+    }
+    function sel(title, opts, fn){
+      var x = document.createElement('select'); x.title = title;
+      opts.forEach(function(o){ var op = document.createElement('option'); op.value = o[0]; op.textContent = o[1]; x.appendChild(op); });
+      x.onchange = function(){ if (x.value) fn(x.value); x.selectedIndex = 0; }; fmt.appendChild(x); return x;
+    }
+    function sep(){ var d = document.createElement('span'); d.className = 'sep'; fmt.appendChild(d); }
+    var lb = document.createElement('span'); lb.className = 'lb'; lb.textContent = 'Chữ:'; fmt.appendChild(lb);
+    btn('<b>B</b>', 'In đậm (Ctrl+B)', function(){ cmd('bold', null, false); });
+    btn('<i>I</i>', 'In nghiêng (Ctrl+I)', function(){ cmd('italic', null, false); });
+    btn('<u>U</u>', 'Gạch dưới (Ctrl+U)', function(){ cmd('underline', null, false); });
+    sep();
+    sel('Cỡ chữ', [['', 'Cỡ chữ'], ['15', 'Nhỏ (15)'], ['17', 'Hơi nhỏ (17)'], ['19', 'Vừa (19)'], ['22', 'To (22)'], ['26', 'Rất to (26)'], ['32', 'Tiêu đề (32)']], function(v){ setSize(v); });
+    sel('Kiểu chữ', [['', 'Kiểu chữ'], ['Times New Roman', 'Times New Roman'], ['Arial', 'Arial'], ['Tahoma', 'Tahoma'], ['Verdana', 'Verdana'], ['Georgia', 'Georgia'], ['Segoe UI', 'Segoe UI']], function(v){ cmd('fontName', v); });
+    sep();
+    var lb2 = document.createElement('span'); lb2.className = 'lb'; lb2.textContent = 'Màu:'; fmt.appendChild(lb2);
+    [['#2f2a22', 'Đen'], ['#7d2f2b', 'Đỏ rượu'], ['#c0392b', 'Đỏ tươi'], ['#a3702a', 'Vàng đất'], ['#55663a', 'Xanh rêu'], ['#2f6f6a', 'Xanh ngọc'], ['#2c5d8a', 'Xanh dương'], ['#5b3f63', 'Tím mận']].forEach(function(c){
+      btn('', 'Chữ màu ' + c[1], function(){ cmd('foreColor', c[0]); }, 'sw', c[0]);
+    });
+    sep();
+    btn('<span style="background:#fff1a8;padding:0 4px">Tô vàng</span>', 'Tô nền vàng cho chữ', function(){ cmd('hiliteColor', '#fff1a8'); });
+    btn('Xóa định dạng', 'Bỏ màu, cỡ, kiểu chữ của đoạn đang bôi đen', function(){ cmd('removeFormat', null, false); });
+    document.body.appendChild(fmt);
+  }
+  function note(h){ noteEl.innerHTML = h; noteEl.style.display = h ? 'block' : 'none'; }
+  function toggle(){
+    editing = !editing;
+    document.body.contentEditable = editing ? 'true' : 'false';
+    document.body.spellcheck = false;
+    document.body.classList.toggle('sua-on', editing);
+    bar.setAttribute('contenteditable', 'false');
+    btnEdit.textContent = editing ? '✓ XONG SỬA' : '✎ SỬA';
+    btnEdit.className = editing ? 'off' : '';
+    btnSave.style.display = editing || dirty ? 'block' : 'none';
+    btnImg.style.display = editing ? 'block' : 'none';
+    btnDel.style.display = editing ? 'block' : 'none';
+    if (fmt) fmt.style.display = editing ? 'flex' : 'none';
+    note(editing ? 'Bấm vào chữ bất kỳ để sửa, như sửa Word. Ctrl+Z để hoàn tác. Đổi màu, cỡ, kiểu chữ: <b>bôi đen</b> chữ rồi chọn trên thanh <b>Chữ / Màu</b>. Thêm hình: bấm vào đoạn văn rồi bấm <b>🖼 CHÈN HÌNH</b>. Xóa một khung hay đoạn (kể cả khung trống): bấm vào nó rồi bấm <b>🗑 XÓA KHUNG</b> (hoặc dán hình bằng Ctrl+V). Xong bấm <b>💾 LƯU</b>.' : '');
+  }
+  function build(){
+    bar = document.createElement('div'); bar.id = 'suabar'; bar.setAttribute('contenteditable', 'false');
+    noteEl = document.createElement('div'); noteEl.className = 'note'; noteEl.style.display = 'none';
+    btnEdit = document.createElement('button'); btnEdit.textContent = '✎ SỬA'; btnEdit.onclick = toggle;
+    btnSave = document.createElement('button'); btnSave.className = 'save'; btnSave.textContent = '💾 LƯU'; btnSave.style.display = 'none'; btnSave.onclick = save;
+    fileIn = document.createElement('input'); fileIn.type = 'file'; fileIn.accept = 'image/*'; fileIn.style.display = 'none';
+    fileIn.onchange = function(){ if (fileIn.files[0]) insertImage(fileIn.files[0]); fileIn.value = ''; };
+    btnImg = document.createElement('button'); btnImg.className = 'img'; btnImg.textContent = '🖼 CHÈN HÌNH'; btnImg.style.display = 'none';
+    btnImg.onmousedown = function(e){ e.preventDefault(); };
+    btnImg.onclick = function(){ if (!curLeaf()) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi bấm 🖼 CHÈN HÌNH.'); return; } fileIn.click(); };
+    btnDel = document.createElement('button'); btnDel.className = 'del'; btnDel.textContent = '🗑 XÓA KHUNG'; btnDel.style.display = 'none';
+    btnDel.onmousedown = function(e){ e.preventDefault(); }; btnDel.onclick = removeBox;
+    bar.appendChild(noteEl); bar.appendChild(btnDel); bar.appendChild(btnImg); bar.appendChild(btnSave); bar.appendChild(btnEdit); bar.appendChild(fileIn);
+    document.body.appendChild(bar);
+  }
+  document.addEventListener('click', function(e){
+    if (!editing) return;
+    var a = e.target.closest && e.target.closest('a');
+    if (a && !a.closest('#suabar,#suafmt')) { e.preventDefault(); }
+  }, true);
+  document.addEventListener('input', function(e){
+    if (!editing) return;
+    dirty = true;
+    var el = e.target.nodeType === 1 ? e.target : e.target.parentElement;
+    var sel = window.getSelection(); var n = sel && sel.anchorNode;
+    var leaf = n && (n.nodeType === 1 ? n : n.parentElement); leaf = leaf && leaf.closest('[data-sid]');
+    if (leaf) leaf.classList.add('sua-changed');
+  }, true);
+  document.addEventListener('paste', function(e){
+    if (!editing) return;
+    e.preventDefault();
+    var cd = e.clipboardData || window.clipboardData;
+    var items = cd && cd.items ? [].slice.call(cd.items) : [];
+    var imgItem = items.filter(function(it){ return it.kind === 'file' && /^image\//.test(it.type); })[0];
+    if (imgItem) { insertImage(imgItem.getAsFile()); return; }
+    var t = cd.getData('text/plain');
+    document.execCommand('insertText', false, t);
+  }, true);
+  document.addEventListener('drop', function(e){
+    if (!editing) return;
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    e.preventDefault();
+    if (f && /^image\//.test(f.type)) {
+      var r = document.caretRangeFromPoint && document.caretRangeFromPoint(e.clientX, e.clientY);
+      if (r) lastRange = r;
+      insertImage(f);
+    }
+  }, true);
+  document.addEventListener('dragover', function(e){ if (editing) e.preventDefault(); }, true);
+  window.addEventListener('beforeunload', function(e){ if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+  function start(){ init(); build(); buildFmt(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!--SUA-END-->
+<div aria-label="Large image" id="lb" role="dialog"><button aria-label="Close" type="button">×</button><img alt=""/><p></p></div>
+<script>(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img'),cp=lb.querySelector('p');
+function close(){lb.classList.remove('on');im.src='';}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.fig');if(a){e.preventDefault();im.src=a.getAttribute('href');im.alt=a.dataset.cap;cp.textContent=a.dataset.cap;lb.classList.add('on');return;}
+if(lb.classList.contains('on')&&!e.target.closest('#lb img'))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();</script><div aria-label="Large image" id="lb" role="dialog"><button aria-label="Close" type="button">×</button><img alt=""/><div><p></p></div></div>
+<script id="hinh-js">(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img'),cp=lb.querySelector('p');
+function close(){lb.classList.remove('on');im.src='';}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.fig');if(a){e.preventDefault();im.src=a.getAttribute('href');im.alt=a.dataset.cap;cp.textContent=a.dataset.cap;lb.classList.add('on');return;}
+if(lb.classList.contains('on')&&!e.target.closest('#lb img'))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();</script><script id="lang-sw-js">(function(){function f(){var n=document.querySelector('nav.tiernav'),b=document.getElementById('btnToc');if(!n||!b)return;b.style.top=(n.getBoundingClientRect().height+8)+'px';}window.addEventListener('load',f);window.addEventListener('resize',f);f();})();</script></body></html>
