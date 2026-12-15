@@ -20,6 +20,7 @@
 <style>
 :root{--accent:var(--slate)}
 .hero h1{max-width:none}
+.hero p{max-width:700px}
 .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:26px;margin-top:8px}
 .bk{background:#f6eedc;border:1px solid #ead9b8;border-radius:22px;padding:26px 26px 30px;display:flex;flex-direction:column;gap:26px}
 .bk .cov{display:block;width:min(250px,70%);text-decoration:none}
@@ -35,8 +36,8 @@
   <nav class="nav">
     <a class="brand" href="../index.html"><b>L</b>Luong Dang</a>
     <ul>
-      <li><a href="../nhac/index.html">Nhạc</a></li>
       <li><a href="index.html" aria-current="page">Sách</a></li>
+      <li><a href="../nhac/index.html">Nhạc</a></li>
     </ul>
   </nav>
 
@@ -46,7 +47,8 @@
       <rect x="140" y="30" width="26" height="180" rx="4"/><rect x="172" y="70" width="36" height="140" rx="4" transform="rotate(12 190 140)"/>
     </svg>
     <h1>Kệ sách</h1>
-    <p>Mỗi cuốn được đọc trọn và kể lại bằng tiếng Việt. Bấm vào tên sách để đọc.</p>
+    <p>Tủ sách chọn lọc những tác phẩm có ý tưởng và khái niệm đáng suy ngẫm. Mỗi cuốn được giới thiệu qua hai lối tiếp cận bổ sung cho nhau: phần tóm tắt và phân tích làm rõ các luận điểm cốt lõi của tác giả; một câu chuyện hư cấu đặt những khái niệm ấy vào đời sống cụ thể. Nhờ vậy, người đọc vừa nắm vững tư tưởng, vừa cảm nhận được giá trị của nó trong đời thường.</p>
+    <p style="margin-top:12px;font-size:15px;opacity:.85">Bấm vào tên sách để bắt đầu đọc.</p>
   </header>
 
   <div id="shelf" class="shelf"></div>

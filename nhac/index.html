@@ -78,11 +78,9 @@
   .nav{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:18px 0 0}
   .brand{font:700 21px/1.1 "Playfair Display",Georgia,serif;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px}
   .brand b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--wine);color:#f3cf7a;font-size:16px}
-  .nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-  .nav li a{display:block;padding:9px 14px;border-radius:999px;text-decoration:none;font-size:15.5px;font-weight:500;color:var(--muted)}
-  .nav li a:hover{background:var(--paper2);color:var(--ink)}
-  .nav li a[aria-current]{background:var(--ink);color:var(--paper)}
-  @media (max-width:600px){.nav ul{width:100%}.nav li{flex:1}.nav li a{text-align:center;padding:9px 8px}}
+  .nav ul{display:flex;gap:12px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  .nav li a{display:block;padding:10px 24px;border-radius:999px;text-decoration:none;font-size:16px;font-weight:700;letter-spacing:.04em;color:#fff;background:linear-gradient(180deg,#ea5148 0%,#c9302c 55%,#b52323 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 5px 0 #8a1c1c,0 9px 16px -4px rgba(120,20,20,.45);text-shadow:0 1px 1px rgba(0,0,0,.3);transform:translateY(0);transition:transform .08s,box-shadow .08s,filter .15s}.nav li a:hover{filter:brightness(1.07);color:#fff;background:linear-gradient(180deg,#ef5d53 0%,#d0362f 55%,#bb2626 100%)}.nav li a:active{transform:translateY(4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 1px 0 #8a1c1c,0 3px 6px -2px rgba(120,20,20,.4)}.nav li a[aria-current]{color:#fff;background:linear-gradient(180deg,#9b2020 0%,#7a1414 55%,#650e0e 100%);box-shadow:inset 0 2px 4px rgba(0,0,0,.35),0 5px 0 #420808,0 9px 16px -4px rgba(70,10,10,.5)}
+  @media (max-width:600px){.nav ul{width:100%}.nav li{flex:1}.nav li a{text-align:center;padding:10px 8px}}
 </style>
 </head>
 <body>
@@ -90,8 +88,8 @@
   <nav class="nav">
     <a class="brand" href="../index.html"><b>L</b>Luong Dang</a>
     <ul>
-      <li><a href="index.html" aria-current="page">Nhạc</a></li>
       <li><a href="../sach/index.html">Sách</a></li>
+      <li><a href="index.html" aria-current="page">Nhạc</a></li>
     </ul>
   </nav>
   <header>
