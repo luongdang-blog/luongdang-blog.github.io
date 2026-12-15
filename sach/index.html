@@ -100,7 +100,7 @@ document.getElementById('shelf').innerHTML = BOOKS.length ? BOOKS.map(b=>{
     <a class="cov" href="${url}" tabindex="-1" aria-hidden="true"><img src="${esc(b.dir)}/img/bia.jpg" alt="" loading="lazy"></a>
     <a class="go" href="${url}">${name}</a>
   </article>`;
-}).join('') : '<p class="empty">Kệ sách đang được sắp xếp lại. Sách mới sẽ sớm có mặt.</p>';
+}).join('') : '';
 }
 </script>
 </body>
