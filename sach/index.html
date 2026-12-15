@@ -19,41 +19,15 @@
 <link rel="stylesheet" href="../assets/site.css">
 <style>
 :root{--accent:var(--slate)}
-.hero .lead2{margin-top:14px;font-size:16px;opacity:.9;max-width:620px}
-
-/* Ba tầng đọc */
-.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 8px}
-.tiers div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px 16px;position:relative}
-.tiers .n{font:700 40px/1 "Playfair Display",serif;color:var(--gold);float:right;margin:-4px 0 0 10px;opacity:.85}
-.tiers b{display:block;font:700 19px/1.25 "Playfair Display",serif;margin-bottom:4px}
-.tiers span{font-size:15px;color:var(--muted)}
-
-/* Kệ sách */
-.shelf{display:flex;flex-direction:column;gap:30px;margin-top:22px}
-.book{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(20px,3.5vw,40px);padding:clamp(18px,3vw,32px);background:var(--card);border:1px solid var(--line);border-radius:26px;position:relative;overflow:hidden}
-.book::before{content:"";position:absolute;inset:0 auto 0 0;width:7px;background:var(--c)}
-.cover{display:block;position:relative;align-self:start}
-.cover img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:4px 12px 12px 4px;box-shadow:inset 6px 0 0 rgba(0,0,0,.2),10px 14px 0 -4px rgba(0,0,0,.07),0 18px 30px -18px rgba(40,30,20,.6);background:var(--paper2)}
-.cover::after{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;border-radius:4px 0 0 4px;background:linear-gradient(90deg,rgba(0,0,0,.25),rgba(255,255,255,.08) 70%,transparent)}
-.info .tag{background:color-mix(in srgb,var(--c) 14%,var(--paper));color:var(--c);font-weight:600}
-.info h3{font:700 clamp(26px,3.4vw,36px)/1.12 "Playfair Display",Georgia,serif;margin:10px 0 4px;text-wrap:balance}
-.info .orig{font:italic 500 18px/1.35 "Playfair Display",Georgia,serif;color:var(--muted);margin:0 0 6px}
-.info .by{font-size:15px;color:var(--muted);margin:0 0 14px}
-.info .by b{color:var(--ink);font-weight:600}
-.info .desc{margin:0 0 20px;font-size:16.5px;max-width:62ch}
-.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.path{display:flex;flex-direction:column;gap:3px;padding:14px 16px 13px;border-radius:16px;border:1px solid var(--line);background:var(--paper);text-decoration:none;color:inherit;transition:transform .15s,border-color .15s,box-shadow .15s}
-.path:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 12px 22px -16px rgba(40,30,20,.55)}
-.path small{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--c);font-weight:600}
-.path strong{font:700 16.5px/1.3 "Playfair Display",Georgia,serif}
-.path span{font-size:14px;color:var(--muted)}
-.path.main{background:var(--c);border-color:var(--c);color:#fbf3e8}
-.path.main small,.path.main span{color:#fbf3e8;opacity:.9}
-.more{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:15px}
-.more a{color:var(--c);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
+.hero h1{max-width:none}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:26px;margin-top:8px}
+.bk{background:#f6eedc;border:1px solid #ead9b8;border-radius:22px;padding:26px 26px 30px;display:flex;flex-direction:column;gap:26px}
+.bk .cov{display:block;width:min(250px,70%);text-decoration:none}
+.bk .cov img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:12px;border:3px solid #fff;box-shadow:0 10px 22px -14px rgba(60,40,20,.55);transition:transform .2s}
+.bk .cov:hover img{transform:translateY(-3px)}
+.bk .go{display:block;text-align:center;text-decoration:none;color:#3b2a26;background:#f9e6e2;border:1.5px solid #e9cbc4;border-radius:12px;padding:14px 18px;font:500 clamp(17px,2vw,21px)/1.35 "Be Vietnam Pro",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.02em;transition:background .15s,border-color .15s}
+.bk .go:hover{background:#f4d6cf;border-color:#d9a99e}
 .empty{color:var(--muted);text-align:center;padding:30px 0}
-@media(max-width:860px){.book{grid-template-columns:160px minmax(0,1fr)}.paths{grid-template-columns:minmax(0,1fr)}.tiers{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.book{grid-template-columns:minmax(0,1fr)}.cover{width:min(200px,60%);margin:0 auto}}
 </style>
 </head>
 <body>
@@ -71,28 +45,11 @@
       <rect x="20" y="40" width="34" height="170" rx="4"/><rect x="60" y="20" width="28" height="190" rx="4"/><rect x="94" y="56" width="40" height="154" rx="4"/>
       <rect x="140" y="30" width="26" height="180" rx="4"/><rect x="172" y="70" width="36" height="140" rx="4" transform="rotate(12 190 140)"/>
     </svg>
-    <h1>Kệ sách: đọc chậm, kể lại bằng tiếng Việt</h1>
-    <p>Mỗi cuốn được đọc trọn rồi viết lại theo ba tầng, để ai có mười phút hay hai giờ cũng tìm được cách đọc vừa sức mình.</p>
-    <p class="lead2">Có bản tiếng Việt và bản tiếng Anh. Mỗi bài là phần diễn giải riêng, không thay thế sách gốc.</p>
-    <div class="facts">
-      <div><b id="nBook">0</b><span>cuốn trên kệ</span></div>
-      <div><b>3</b><span>tầng đọc mỗi cuốn</span></div>
-      <div><b>2</b><span>ngôn ngữ: Việt · Anh</span></div>
-    </div>
+    <h1>Kệ sách</h1>
+    <p>Mỗi cuốn được đọc trọn và kể lại bằng tiếng Việt. Bấm vào tên sách để đọc.</p>
   </header>
 
-  <section aria-label="Ba tầng đọc">
-    <div class="tiers">
-      <div><span class="n">1</span><b>Câu chuyện</b><span>Một truyện ngắn kiểu tiểu thuyết, có tranh minh họa. Gặp các ý chính của sách qua nhân vật và cảnh đời thường. Khoảng 44 phút.</span></div>
-      <div><span class="n">2</span><b>Bản tóm tắt</b><span>Mỗi ý trụ cột một trang, có ví dụ và cách áp dụng. Đọc xong trong khoảng 30 phút.</span></div>
-      <div><span class="n">3</span><b>Bản đầy đủ</b><span>Các bài tiểu luận đi lần lượt qua toàn bộ cuốn sách, kèm sơ đồ để nhớ. Khoảng 2 giờ.</span></div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <h2>Sách trên kệ</h2>
-    <div id="shelf" class="shelf"></div>
-  </section>
+  <div id="shelf" class="shelf"></div>
 
   <footer class="foot">
     <span>© 2026 Luong Dang · Bài viết là phần tóm tắt và diễn giải riêng, không thay thế sách gốc.</span>
@@ -101,39 +58,18 @@
 </div>
 <script>
 {
-/* THÊM SÁCH MỚI: đặt thư mục sách vào sach/<thu-muc>/ (có index.html, tang1.html, tang2.html, en-index.html, img/bia.jpg),
-   rồi chép một khối {…} bên dưới và sửa nội dung. Sách mới nhất để trên cùng. */
+/* THÊM SÁCH MỚI: thư mục sách đặt ở sach/<dir>/ (index.html, tang1.html, tang2.html, en-*.html, img/bia.jpg).
+   Chép một dòng bên dưới, đặt LÊN ĐẦU danh sách (sách mới nhất ở trên cùng). */
 const BOOKS = [
-  {dir:'nguoi-thanh-cong-nghi-the-nao', color:'#3f5674', topic:'Tư duy & phát triển bản thân',
-   title:'Người thành công nghĩ như thế nào', orig:'How Successful People Think: Change Your Thinking, Change Your Life',
-   author:'John C. Maxwell', year:'2009', pub:'Center Street, New York',
-   desc:'Maxwell quan sát những người thành công rất khác nhau và thấy họ chỉ giống nhau ở một điểm: cách nghĩ. Mà cách nghĩ thì học được. Mười một kiểu tư duy, từ nhìn toàn cảnh, tập trung, sáng tạo đến nghĩ cùng người và nghĩ vì người, được kể lại thành từng bài tiểu luận, kèm câu hỏi bỏ túi để tự soi mình.',
-   t1:'Hộp cơm không ai mang một mình', t1place:'Mumbai', t2:'Tám ý trụ cột, mỗi ý một trang', t3:'Mười hai chương tiểu luận'},
-  {dir:'tro-choi-huu-han-va-vo-han', color:'#7a3b47', topic:'Triết học & đời sống',
-   title:'Trò chơi Hữu hạn và Vô hạn', orig:'Finite and Infinite Games: A Vision of Life as Play and Possibility',
-   author:'James P. Carse', year:'1986', pub:'The Free Press, New York',
-   desc:'Trên đời có ít nhất hai loại trò chơi: chơi để thắng, và chơi để cuộc chơi còn được tiếp tục. Carse lấy hình ảnh giản dị ấy soi vào học hành, danh vọng, quyền lực, xã hội, chiến tranh, lời nói và thần thoại. Bản suy niệm sắp lại 101 đoạn của sách thành năm chặng, mười bốn bài tiểu luận và bảy nguyên lý để sống minh triết.',
-   t1:'Nồi sốt không ai được vét đáy', t1place:'Tokyo', t2:'Mỗi ý trụ cột một trang', t3:'Mười bốn bài tiểu luận và lời kết'}
+  {dir:'tro-choi-huu-han-va-vo-han',    title:'Trò chơi Hữu hạn và Vô hạn',        author:'James P. Carse'},
+  {dir:'nguoi-thanh-cong-nghi-the-nao', title:'Người thành công nghĩ như thế nào', author:'John C. Maxwell'}
 ];
 const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('nBook').textContent = BOOKS.length;
 document.getElementById('shelf').innerHTML = BOOKS.length ? BOOKS.map(b=>{
-  const d = esc(b.dir)+'/';
-  return `<article class="book" style="--c:${esc(b.color)}">
-    <a class="cover" href="${d}tang1.html" aria-label="Đọc ${esc(b.title)}"><img src="${d}img/bia.jpg" alt="Bìa sách ${esc(b.orig)}" loading="lazy"></a>
-    <div class="info">
-      <span class="tag">${esc(b.topic)}</span>
-      <h3>${esc(b.title)}</h3>
-      <p class="orig">${esc(b.orig)}</p>
-      <p class="by"><b>${esc(b.author)}</b> · ${esc(b.year)} · ${esc(b.pub)}</p>
-      <p class="desc">${esc(b.desc)}</p>
-      <div class="paths">
-        <a class="path main" href="${d}tang1.html"><small>Tầng 1 · 44 phút</small><strong>${esc(b.t1)}</strong><span>Câu chuyện ở ${esc(b.t1place)}</span></a>
-        <a class="path" href="${d}tang2.html"><small>Tầng 2 · 30 phút</small><strong>Bản tóm tắt</strong><span>${esc(b.t2)}</span></a>
-        <a class="path" href="${d}index.html"><small>Tầng 3 · khoảng 2 giờ</small><strong>Bản đầy đủ</strong><span>${esc(b.t3)}</span></a>
-      </div>
-      <div class="more"><a href="${d}en-tang1.html" lang="en">Read in English →</a></div>
-    </div>
+  const url = esc(b.dir)+'/index.html', name = esc(b.title)+' của '+esc(b.author);
+  return `<article class="bk">
+    <a class="cov" href="${url}" tabindex="-1" aria-hidden="true"><img src="${esc(b.dir)}/img/bia.jpg" alt="" loading="lazy"></a>
+    <a class="go" href="${url}">${name}</a>
   </article>`;
 }).join('') : '<p class="empty">Kệ sách đang được sắp xếp lại. Sách mới sẽ sớm có mặt.</p>';
 }
