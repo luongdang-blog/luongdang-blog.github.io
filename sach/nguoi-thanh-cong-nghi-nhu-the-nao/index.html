@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta name="form-github" content="1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Người thành công nghĩ như thế nào – How Successful People Think · Bản đọc hiểu tiếng Việt</title>
+<meta name="claude:search" content="Bản đọc hiểu tiếng Việt cuốn How Successful People Think của John C. Maxwell. Mười một kiểu tư duy trong năm Phần, mỗi chương một bài tiểu luận kèm góc đọc tỉnh táo. Trang dài dạng sách đọc trên nền giấy kem, có mục lục trượt, kèm một câu chuyện ở Mumbai và bản tóm tắt 30 phút.">
+<meta name="description" content="Bản đọc hiểu và chiêm nghiệm tiếng Việt cuốn How Successful People Think của John C. Maxwell: mười một kiểu tư duy trong năm Phần, mỗi chương một bài tiểu luận, kèm phần chắt lọc.">
+<style>
+:root{
+  --paper:#fdf8e1; --paper2:#f7efcd; --card:#fffdf3;
+  --ink:#352a20; --ink2:#5c4d3e; --muted:#8a7a66;
+  --moss:#55663a; --moss-l:#e5ead8;
+  --ochre:#a3702a; --ochre-l:#f3e5c9;
+  --wine:#7d2f2b; --wine-l:#f2dfdb;
+  --slate:#3f5a6b; --slate-l:#dfe8ee;
+  --line:#e2d4a8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Times New Roman",Times,"Liberation Serif",serif;
+  font-size:20.9px;line-height:1.75;-webkit-text-size-adjust:100%}
+a{color:var(--wine);text-decoration:none;border-bottom:1px solid rgba(125,47,43,.25)}
+a:hover{border-bottom-color:var(--wine)}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px}
+p{margin:0 0 1.05em;text-align:justify;hyphens:auto}
+em{color:var(--ink2)}
+.en{font-style:italic;color:var(--muted);font-size:.93em}
+h1,h2,h3,h4{font-weight:normal;line-height:1.3;color:var(--wine)}
+h2{font-size:1.7em;margin:0 0 .2em}
+h3{font-size:1.28em;margin:2.1em 0 .6em;color:var(--ink);
+  padding-bottom:.25em;border-bottom:1px solid var(--line)}
+h3 .num{color:var(--ochre);margin-right:.35em}
+h4{font-size:1.08em;margin:1.5em 0 .4em;color:var(--moss);font-style:italic}
+hr.orn{border:0;text-align:center;margin:2.5em 0;color:var(--ochre)}
+hr.orn:before{content:"❦";font-size:1.4em}
+
+/* progress */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ochre),var(--wine));z-index:60}
+
+/* cover */
+.cover{background:linear-gradient(180deg,#f8eec4 0%,var(--paper) 100%);
+  border-bottom:1px solid var(--line);padding:64px 0 40px;text-align:center}
+.cover .kicker{letter-spacing:.32em;font-size:.72em;color:var(--muted);text-transform:uppercase}
+.cover h1{font-size:2.55em;margin:.35em 0 .15em;color:var(--wine)}
+.cover .sub{font-size:1.25em;font-style:italic;color:var(--ink2)}
+.cover .vn{margin-top:1.1em;font-size:1.05em;color:var(--moss)}
+.cover .meta{margin-top:1.6em;font-size:.85em;color:var(--muted)}
+.cover .rule{width:120px;height:1px;background:var(--ochre);margin:22px auto}
+
+/* toc */
+.toc{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:26px 30px;margin:36px 0}
+.toc h2{text-align:center;font-size:1.45em}
+.toc .lead{text-align:center;color:var(--muted);font-size:.9em;margin-bottom:1.4em}
+.toc .part{margin:1.6em 0 .5em;font-variant:small-caps;letter-spacing:.06em;color:var(--ochre);
+  font-size:1.05em;border-bottom:1px dashed var(--line)}
+.toc ol,.toc ul{list-style:none;margin:0;padding:0}
+.toc details{margin:.25em 0}
+.toc summary{cursor:pointer;list-style:none;padding:.15em 0}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary:before{content:"▸";color:var(--ochre);display:inline-block;width:1.1em;transition:transform .2s}
+.toc details[open] > summary:before{transform:rotate(90deg)}
+.toc .ch{font-size:1.02em}
+.toc .ch b{font-weight:normal;color:var(--ochre);margin-right:.3em}
+.toc .secs{margin:.2em 0 .6em 1.6em;font-size:.88em;line-height:1.6}
+.toc .secs li{padding:.05em 0}
+.toc .secs li:before{content:"· ";color:var(--muted)}
+.toc .soon{color:var(--muted)}
+.tag{display:inline-block;font-size:.68em;padding:0 .55em;border-radius:9px;margin-left:.45em;vertical-align:.15em;
+  letter-spacing:.04em}
+.tag.done{background:var(--moss-l);color:var(--moss)}
+.tag.next{background:#efe8cf;color:var(--muted)}
+
+/* chapter */
+.chapter{padding-top:30px;margin-top:20px}
+.ch-head{text-align:center;margin:30px 0 26px;padding:34px 10px 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:radial-gradient(ellipse at center,#fffbec 0%,var(--paper) 70%)}
+.ch-head .lbl{letter-spacing:.3em;font-size:.72em;color:var(--ochre);text-transform:uppercase}
+.ch-head h2{font-size:2em;margin:.25em 0 .1em}
+.ch-head .ent{font-style:italic;color:var(--muted)}
+.ch-head .pg{font-size:.78em;color:var(--muted);margin-top:.6em}
+.part-head{text-align:center;margin:70px 0 10px;padding:46px 10px;background:var(--wine);color:#f8efe3;border-radius:4px}
+.part-head .lbl{letter-spacing:.4em;font-size:.75em;opacity:.8}
+.part-head h2{color:#fff8ec;font-size:2.1em;margin:.2em 0}
+.part-head p{text-align:center;max-width:600px;margin:.6em auto 0;font-style:italic;opacity:.9}
+
+.mini-toc{background:var(--paper2);border-left:3px solid var(--ochre);padding:12px 18px;margin:0 0 28px;font-size:.9em}
+.mini-toc b{font-weight:normal;color:var(--ochre);letter-spacing:.08em;font-size:.85em;text-transform:uppercase}
+.mini-toc ol{margin:.3em 0 0 1.2em;padding:0}
+.mini-toc a{border:0}
+
+/* boxes */
+.box{border-radius:5px;padding:16px 20px;margin:1.4em 0;font-size:.96em}
+.box p:last-child{margin-bottom:0}
+.box .bt{font-variant:small-caps;letter-spacing:.06em;font-size:1em;margin-bottom:.3em;display:block}
+.box.ex{background:var(--moss-l);border-left:4px solid var(--moss)}
+.box.ex .bt{color:var(--moss)}
+.box.key{background:var(--ochre-l);border-left:4px solid var(--ochre)}
+.box.key .bt{color:var(--ochre)}
+.box.crit{background:var(--wine-l);border-left:4px solid var(--wine)}
+.box.crit .bt{color:var(--wine)}
+.box.note{background:var(--slate-l);border-left:4px solid var(--slate)}
+.box.note .bt{color:var(--slate)}
+.box ul{margin:.3em 0 .2em 1.1em;padding:0}
+.box li{margin:.2em 0}
+blockquote{margin:1.3em 1.5em;padding:.2em 0 .2em 1em;border-left:2px solid var(--ochre);font-style:italic;color:var(--ink2)}
+
+/* figures */
+figure{margin:1.8em 0;text-align:center}
+figure svg{width:100%;height:auto;max-width:700px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:.84em;color:var(--muted);margin-top:.5em;font-style:italic;padding:0 10px}
+figcaption b{font-style:normal;color:var(--ochre);font-weight:normal}
+svg text{font-family:"Times New Roman",Times,serif}
+
+/* tables */
+table.t{width:100%;border-collapse:collapse;margin:1.2em 0;font-size:.9em;background:var(--card)}
+table.t th{background:var(--paper2);color:var(--wine);font-weight:normal;text-align:left;padding:8px 10px;border-bottom:2px solid var(--line)}
+table.t td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+
+/* summary block */
+.recap{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 26px 18px;margin:2.6em 0 1.4em;
+  box-shadow:0 1px 0 #fff inset}
+.recap > h3{border:0;text-align:center;color:var(--wine);margin-top:1em}
+.recap h4{margin-top:1.2em}
+.recap ol.lens{padding-left:1.3em}
+.recap ol.lens li{margin:.35em 0}
+.recap ol.lens li b{font-weight:normal;color:var(--ochre)}
+
+/* chapter nav */
+.ch-nav{display:flex;justify-content:space-between;gap:12px;margin:2.2em 0 1em;font-size:.9em}
+.ch-nav a{flex:1;border:1px solid var(--line);border-radius:5px;padding:10px 14px;background:var(--card)}
+.ch-nav a.nx{text-align:right}
+.ch-nav a small{display:block;color:var(--muted);font-size:.8em;letter-spacing:.05em}
+.ch-nav span{flex:1}
+
+/* floating */
+.fab{position:fixed;right:18px;bottom:20px;display:flex;flex-direction:column;gap:9px;z-index:50}
+.fab a,.fab button{width:58px;height:58px;border-radius:50%;padding:0;border:1px solid rgba(0,0,0,.08);
+  background:var(--wine);color:#fff8ee;font-family:inherit;font-size:.58em;line-height:1.1;text-align:center;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(60,30,10,.25)}
+.fab a:hover,.fab button:hover{background:#94403a}
+.fab .ic{font-size:1.9em;line-height:1;margin-bottom:2px}
+.fab .alt{background:var(--moss)}
+.fab .alt:hover{background:#68794a}
+
+#drawer{position:fixed;top:0;right:0;height:100%;width:min(380px,88vw);background:var(--card);
+  border-left:1px solid var(--line);box-shadow:-6px 0 18px rgba(60,30,10,.15);transform:translateX(105%);
+  transition:transform .28s ease;z-index:70;overflow-y:auto;padding:20px 22px 80px;font-size:.92em}
+#drawer.open{transform:none}
+#drawer .dh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);margin-bottom:8px}
+#drawer .dh b{font-weight:normal;color:var(--wine);font-size:1.2em}
+#drawer .x{border:0;background:none;font-size:1.6em;cursor:pointer;color:var(--muted)}
+#drawer .toc{border:0;padding:0;margin:0;background:none}
+#drawer .toc h2,#drawer .toc .lead{display:none}
+#scrim{position:fixed;inset:0;background:rgba(40,25,10,.25);z-index:65;display:none}
+#scrim.open{display:block}
+
+/* hide on-page TOC: shown only via the Mục lục button */
+main > nav#muc-luc{display:none}
+.toc-btn{position:fixed;top:14px;right:16px;z-index:55;display:flex;align-items:center;gap:9px;
+  background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;
+  font-family:inherit;font-size:1.05em;letter-spacing:.06em;cursor:pointer;
+  box-shadow:0 4px 14px rgba(150,20,20,.35)}
+.toc-btn:hover{background:#ef3434}
+.toc-btn .ic{font-size:1.35em;line-height:1}
+.cover .hint{margin-top:1.4em;font-size:.9em;color:#b02222}
+/* glossary */
+dl.gl{columns:2;column-gap:34px;font-size:.92em}
+dl.gl div{break-inside:avoid;margin-bottom:.7em}
+dl.gl dt{color:var(--wine)}
+dl.gl dt i{color:var(--muted)}
+dl.gl dd{margin:0}
+footer{margin-top:60px;padding:30px 0 90px;border-top:1px solid var(--line);font-size:.85em;color:var(--muted);text-align:center}
+footer p{text-align:center}
+
+
+/* essays */
+.ch-head .essay{margin-top:1em;color:var(--moss);font-size:1.12em}
+.ch-head .essay b{font-weight:normal;color:var(--moss)}
+.ch-head .esub{font-style:italic;color:var(--ink2);font-size:.95em;margin-top:.2em}
+.pt-head{text-align:center;margin:3.2em 0 1.6em;padding-top:1.4em;border-top:1px dashed var(--line)}
+.pt-head .lbl{letter-spacing:.28em;font-size:.72em;color:var(--ochre)}
+.pt-head h3{border:0;text-align:center;color:var(--wine);font-size:1.5em;margin:.35em 0 0;padding:0}
+.pt-head .orn{color:var(--ochre);font-size:1.2em}
+h4.sec{font-size:1.22em;color:var(--ink);font-style:normal;margin:2em 0 .6em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+h4.sec .num{color:var(--ochre);margin-right:.45em}
+h4.sec.end{text-align:center;border:0;color:var(--wine)}
+h5{font-size:1.06em;color:var(--moss);font-style:italic;font-weight:normal;margin:1.7em 0 .35em}
+p.sub{color:var(--ochre);font-style:italic;margin:-.2em 0 .5em}
+figure img{width:100%;height:auto;max-width:700px;border:1px solid var(--line);border-radius:6px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ol.nl{margin:.4em 0 1.1em 1.4em;padding:0}
+ol.nl li{margin:.3em 0}
+.box ul{list-style:disc}
+
+@media (max-width:640px){
+  body{font-size:19.2px}
+  .cover h1{font-size:1.9em}
+  .toc{padding:18px 16px}
+  p{text-align:left}
+  dl.gl{columns:1}
+  .fab{right:12px;bottom:14px}
+  .toc-btn{top:10px;right:10px;padding:10px 16px 10px 13px;font-size:.95em}
+  .fab a,.fab button{width:48px;height:48px;opacity:.93}
+  .fab{gap:7px}
+  figure{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  figure svg{min-width:560px}
+  .ch-nav{flex-direction:column}
+  table.t{font-size:.82em}
+}
+@media print{
+  .fab,.toc-btn,#drawer,#scrim,#progress{display:none!important}
+  main > nav#muc-luc{display:block}
+  body{background:#fff;font-size:12pt}
+  .chapter,.part-head{break-before:page}
+  a{border:0;color:inherit}
+}
+.legend-sw{display:inline-block;width:.9em;height:.9em;border-radius:2px;vertical-align:-.1em;margin-right:.3em}
+.mob{display:none}
+figure.mm,.pt-head{scroll-margin-top:72px}
+figure.mm{width:min(1160px,96vw);position:relative;left:50%;transform:translateX(-50%);margin:1.6em 0 2em}
+figure.mm svg{max-width:none;width:100%;background:radial-gradient(ellipse at center,#fffef6 0%,#fffdf3 70%);border:1px solid #e2d4a8;border-radius:6px}
+figure.mm a{border:0}figure.mm a rect{transition:filter .2s}figure.mm a:hover rect{filter:drop-shadow(0 2px 4px rgba(80,50,20,.3))}
+.fab a.alt{background:#55663a}.fab a.alt:hover{background:#68794a}
+@media (max-width:640px){figure.mm{width:100%;left:0;transform:none;overflow-x:auto}figure.mm svg{min-width:900px}.mob{display:inline}}
+
+.tierbox .guide{font-size:18.7px;line-height:1.5;margin:0 0 14px;background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:12px 16px;text-align:left;color:#2f2a22}
+.tierbox .guide .gt{display:block;font-weight:bold;color:#7d2f2b;margin-bottom:4px}
+.tierbox .guide b{color:#7d2f2b}
+a.btn3d{display:block;text-decoration:none;color:#fff8ec!important;text-align:center;margin:0 0 18px;padding:15px 16px 13px;border-radius:12px;background:linear-gradient(180deg,#d04a40 0%,#ad3229 55%,#8e2620 100%);border:1px solid #6e1d18;box-shadow:0 7px 0 #5e1c18,0 11px 18px rgba(60,20,15,.38),inset 0 2px 0 rgba(255,255,255,.35);text-shadow:0 1px 1px rgba(0,0,0,.4);transition:transform .08s,box-shadow .08s}
+a.btn3d b{display:block;font-size:23.1px;letter-spacing:.03em;line-height:1.3}
+a.btn3d small{display:block;font-size:17.1px;margin-top:2px}
+a.btn3d:active{transform:translateY(6px);box-shadow:0 1px 0 #5e1c18,0 3px 6px rgba(60,20,15,.3)}
+a.btn3d.here{outline:4px solid #e0b43c;outline-offset:3px}
+.fab a.home3d{width:70px;height:70px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff8ec;font-size:14.3px;font-weight:bold;letter-spacing:.05em;background:radial-gradient(circle at 35% 30%,#e0605a 0%,#b5352d 45%,#8a241f 100%);border:1px solid #5e1c18;box-shadow:0 6px 0 #5e1c18,0 10px 18px rgba(60,20,15,.45),inset 0 2px 0 rgba(255,255,255,.4);text-shadow:0 1px 1px rgba(0,0,0,.4)}
+.fab a.home3d .ic{font-size:28.6px;line-height:1}
+.fab a.home3d:active{transform:translateY(5px);box-shadow:0 1px 0 #5e1c18}
+@media (max-width:640px){.fab a.home3d{width:60px;height:60px}a.btn3d b{font-size:19.8px}}
+</style><style>
+a.back3d{position:fixed;right:18px;bottom:104px;z-index:61;width:70px;height:70px;border-radius:50%;display:none;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;font-family:"Times New Roman",serif;font-size:13.8px;font-weight:bold;letter-spacing:.04em;line-height:1.1;text-align:center;background:radial-gradient(circle at 35% 30%,#4fa39b 0%,#2f6f6a 50%,#1f4f4b 100%);border:1px solid #173b38;box-shadow:0 6px 0 #173b38,0 10px 18px rgba(20,50,45,.45),inset 0 2px 0 rgba(255,255,255,.4);text-shadow:0 1px 1px rgba(0,0,0,.4)}
+a.back3d.show{display:flex}
+a.back3d .ic{font-size:26.4px;line-height:1;margin-bottom:2px}
+a.back3d:active{transform:translateY(5px);box-shadow:0 1px 0 #173b38}
+.fab a.back3d{position:static;width:58px;height:58px}
+@media (max-width:640px){a.back3d{width:60px;height:60px;right:12px;bottom:88px;font-size:12.1px}.fab a.back3d{width:48px;height:48px;font-size:10.5px}}
+</style>
+<style>
+.xref{border:1px dashed #3f5a6b;background:#f3f6f6;border-radius:5px;padding:12px 18px;margin:1.6em 0;font-size:.92em}
+.xref .bt{color:#3f5a6b;font-variant:small-caps;letter-spacing:.06em;display:block;margin-bottom:.2em}
+.xref ul{margin:0;padding:0 0 0 1.1em}.xref li{margin:.15em 0}
+.qcard{background:#fffdf3;border:1px solid #e2d4a8;border-left:5px solid #a3702a;border-radius:6px;padding:10px 16px;margin:.7em 0}
+.qcard b{color:#7d2f2b}
+</style>
+<style id="gon-le">header .langcover{padding-left:12px!important}@media (min-width:900px){header.lc-row>.langcover{margin-left:6px}}</style><style id="essay-css">.essay p{margin:0 0 1.05em;text-align:justify}.essay p.ess-first::first-letter{float:left;font-size:3.2em;line-height:.9;padding:.06em .1em 0 0;color:#7d2f2b;font-weight:bold}.essay .ess-orn{text-align:center;color:#a3702a;margin:1.1em 0;font-size:24.2px}.essay .box.crit{margin-top:1.6em}</style><style id="gon-trang">
+details.sodo-gap{margin:10px auto 26px;max-width:860px}
+details.sodo-gap>summary{list-style:none;cursor:pointer;text-align:center;font-weight:700;font-size:23.1px;color:var(--wine,#7a2a25);background:#fffaf0;border:2px solid var(--wine,#7a2a25);border-radius:12px;padding:12px 18px}
+details.sodo-gap>summary::-webkit-details-marker{display:none}
+details.sodo-gap[open]>summary{margin-bottom:14px}
+.guide2 p.gon{font-size:24.2px!important;line-height:1.65;margin:8px 0 0;font-style:normal;color:#1d6b62!important;font-weight:600}
+.guide2 p.gon b{color:#c0392b!important;font-weight:800}
+@media (max-width:640px){.guide2 p.gon{font-size:22px!important}}
+</style><style id="chu-to-nguoi-lon">
+/* === Chữ to cho người đọc lớn tuổi: chữ chính 20–21px, chữ phụ ≥18px === */
+nav.tiernav a{font-size:19.8px!important}
+header.top .t,header.top .t i{font-size:19.8px!important}
+header.top .s{font-size:22px!important}
+header.top .kbadge{font-size:19.8px!important}
+footer,footer i,.foot{font-size:19.8px!important;line-height:1.6}
+/* Tầng 1 */
+.story p,.story li{font-size:22px!important;line-height:1.75}
+.story p.pre{font-size:22px!important}
+.leg .no{font-size:19.8px!important;letter-spacing:.06em}
+.leg .pl{font-size:19.8px!important}
+.chars .cr,.chars .cr b{font-size:19.8px!important;line-height:1.55}
+.chars .ag{font-size:19.8px!important}
+.guide2 li,.guide2 li b{font-size:20.9px!important;line-height:1.6}
+.guide2 .tip{font-size:19.8px!important}
+.mk{font-size:18.7px!important}
+aside.kbox .kt{font-size:19.8px!important}
+aside.kbox p{font-size:22px!important;line-height:1.7}
+table td,table th{font-size:20.9px!important}
+.lv p{font-size:19.8px!important} .lv .m{font-size:19.8px!important} .lv .h{font-size:22px!important}
+.other a{font-size:19.8px!important}
+#drawer li a,#drawer a{font-size:19.8px!important}
+#drawer h5{font-size:19.8px!important}
+h2.band span{font-size:19.8px!important}
+/* Tầng 2 */
+.sec p,.sowhat p{font-size:22px!important;line-height:1.65}
+.sec p.lead{font-size:23.1px!important}
+.bx{font-size:20.9px!important;line-height:1.6}
+.bx .t{font-size:19.8px!important}
+.deep,.deep a{font-size:19.8px!important}
+aside .q{font-size:20.9px!important} aside .q small,.quote small{font-size:19.8px!important;line-height:1.45}
+.toc li a,.toc a{font-size:19.8px!important}
+.three div{font-size:19.8px!important} .three small{font-size:18.7px!important}
+.wheel .side li,.wheel .side p{font-size:20.9px!important}
+/* Tầng 3 (trang đầy đủ) */
+.fab{font-size:19.8px!important}
+.step{font-size:20.9px!important} .step b{font-size:19.8px!important}
+.pair{font-size:20.9px!important} .pair small{font-size:19.8px!important}
+.ch-nav,.ch-nav a{font-size:20.9px!important} .ch-nav a small{font-size:19.8px!important}
+.ch-head .lbl,.part-head .lbl,.cover .tag,.pt-head .lbl{font-size:19.8px!important}
+.ch-head .ent{font-size:22px!important}
+#drawer li.sub a{font-size:19.8px!important}
+a.btn3d small{font-size:19.8px!important}
+.tierbox .guide{font-size:20.9px!important}
+/* Nút tròn */
+a.home3d,a.back3d{font-size:17.6px!important} a.back3d{font-size:16.5px!important}
+/* Hình minh họa */
+.figs a.fig{width:200px!important}
+.figs a.fig span{font-size:19.8px!important}
+.figs a.fig::after{font-size:18.7px!important}
+#lb p{font-size:23.1px!important}
+@media (max-width:640px){.wheel svg g text{font-size:18.7px!important}.wheel svg g text:nth-child(3n+2){font-size:22px!important}.wheel svg>text{font-size:20.9px!important}.story p,.sec p,.sowhat p{font-size:20.9px!important}aside.kbox p{font-size:20.9px!important}.figs a.fig{width:calc(50% - 6px)!important}}
+</style><style id="lang-sw">
+.langcover{padding:0 0 14px;text-align:left}
+.langsw{display:flex;gap:10px;justify-content:flex-start;align-items:center;flex-wrap:wrap}
+.langsw a{display:inline-block;min-width:118px;text-align:center;padding:10px 18px;border-radius:10px;background:#111;color:#fff!important;border:2px solid #fff;font:700 20.9px/1.2 Arial,"Helvetica Neue",Helvetica,sans-serif!important;letter-spacing:0!important;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.langsw a.on{background:#d32f2f}
+.langsw a:hover{filter:brightness(1.15)}
+.langcover img.bia{display:block;margin:16px auto 0;width:min(300px,78vw);height:auto;border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+@media (min-width:900px){header.lc-row{display:flex;align-items:flex-start;gap:40px;text-align:left;max-width:1180px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+header.lc-row>.langcover{flex:0 0 320px;padding:0}
+header.lc-row>.hdmain{flex:1;min-width:0;text-align:center}
+header.lc-row .langcover img.bia{width:320px;margin:18px 0 0}}
+@media (max-width:640px){.langsw a{min-width:104px;padding:9px 12px;font-size:18.7px!important}}
+</style><style id="fg-essay">
+.essay p{font-size:23px!important;line-height:1.7!important}
+.essay .box.crit p{font-size:22px!important}
+.kicker{font-size:18px!important}
+.mini-toc,.mini-toc b,.mini-toc a{font-size:19px!important}
+figcaption,figcaption *{font-size:18px!important}
+.meta{font-size:18px!important}
+@media (max-width:640px){.essay p{font-size:21px!important}.essay .box.crit p{font-size:20px!important}.kicker,.meta,figcaption,figcaption *{font-size:17px!important}.mini-toc,.mini-toc b,.mini-toc a{font-size:18px!important}}
+</style></head>
+<body><style id="ldback-css">#ldback{position:fixed;top:14px;left:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:19px;letter-spacing:.06em;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 4px 14px rgba(150,20,20,.35)}#ldback:hover{background:#ef3434}#ldback .ic{font-size:1.2em;line-height:1}@media print{#ldback{display:none}}@media (max-width:430px){#ldback{padding:10px 13px 10px 11px!important;font-size:16px!important;letter-spacing:.02em!important;gap:6px!important}#ldback .lbl{display:none}}</style><a id="ldback" href="../index.html"><span class="ic">←</span><span class="lbl">TRỞ VỀ </span>TỦ SÁCH</a><script>(function(){function f(){var a=document.getElementById("ldback"),t=document.getElementById("btnToc");if(!a)return;if(t){var s=getComputedStyle(t);if(s.display!=="none"){a.style.top=s.top;a.style.fontSize=s.fontSize;a.style.padding=s.padding;}}var g=document.querySelector(".langsw");if(g){g.style.marginTop="";var ar=a.getBoundingClientRect(),gr=g.getBoundingClientRect(),need=(parseFloat(a.style.top||14)+ar.height+10)-(gr.top+window.scrollY);if(need>0&&gr.left<ar.right){g.style.marginTop=(parseFloat(getComputedStyle(g).marginTop)||0)+need+"px";}}}window.addEventListener("load",function(){f();setTimeout(f,300);});window.addEventListener("resize",f);})();</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5c4d3e"/></marker>
+<marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d2f2b"/></marker>
+<marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#55663a"/></marker>
+<marker id="ahs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3f5a6b"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3702a"/></marker>
+</defs></svg>
+<div id="progress"></div>
+
+<header class="cover lc-row" id="home"><div class="langcover"><div class="langsw"><a href="index.html" class="on">Tiếng Việt</a><a href="en-index.html">English</a></div><img class="bia" src="img/bia.jpg" alt="Bìa sách How Successful People Think, John C. Maxwell"></div><!--/langcover--><div class="hdmain">
+  <div class="wrap">
+    <div class="kicker">Đọc hiểu · Diễn giải · Chiêm nghiệm</div>
+    <h1>Người thành công nghĩ như thế nào</h1>
+    <div class="sub">Đổi cách nghĩ, đổi cuộc đời</div>
+    <div class="rule"></div>
+    <div class="vn">Bản đọc hiểu tiếng Việt cuốn <i>How Successful People Think: Change Your Thinking, Change Your Life</i></div>
+    <div class="meta">Nguyên tác: John C. Maxwell · Center Street (Hachette Book Group), New York, 2009<br>Mười một kiểu tư duy trong năm Phần, mỗi chương một bài tiểu luận</div>
+    <div id="chon-tang" style="max-width:560px;margin:1.4em auto .8em;text-align:left;scroll-margin-top:20px" class="tierbox">
+  <a class="btn3d" href="tang1.html"><b>TẦNG 1 · CÂU CHUYỆN <span style="white-space:nowrap">(44 PHÚT ĐỌC)</span></b><small>Hộp cơm không ai mang một mình · Mumbai</small></a>
+  <a class="btn3d" href="tang2.html"><b>TẦNG 2 · BẢN TÓM TẮT <span style="white-space:nowrap">(30 PHÚT ĐỌC)</span></b><small>Tám ý trụ cột, mỗi ý một trang</small></a>
+  <a class="btn3d here" href="#ch0"><b>TẦNG 3 · BẢN ĐẦY ĐỦ</b><small>12 chương · bạn đang ở đây</small></a>
+</div>
+    <div class="hint">Bấm nút <b>☰ MỤC LỤC</b> màu đỏ ở góc phải phía trên để xem nội dung sách</div>
+  </div>
+</div><!--/hdmain--></header>
+
+<main class="wrap">
+
+<nav class="toc" id="muc-luc">
+<h2>Mục lục</h2>
+<div class="lead">Bấm tên chương để đọc</div>
+<details><summary class="ch"><a href="#ch0"><b>Chương mở đầu ·</b> Nghĩ cũng là một nghề: Người ngồi nghĩ suốt một trăm bốn mươi năm</a></summary></details>
+<div class="part"><a href="#phan-1">Phần I · Nhìn xa và nhìn trúng</a></div>
+<details><summary class="ch"><a href="#ch1"><b>Chương 1 ·</b> Tư duy toàn cảnh: Bầu trời trong miệng giếng</a></summary></details>
+<details><summary class="ch"><a href="#ch2"><b>Chương 2 ·</b> Tư duy tập trung: Chiếc kính lúp dưới nắng trưa</a></summary></details>
+<div class="part"><a href="#phan-2">Phần II · Mở ra khả năng</a></div>
+<details><summary class="ch"><a href="#ch3"><b>Chương 3 ·</b> Tư duy sáng tạo: Những mảnh kính trong ống vạn hoa</a></summary></details>
+<details><summary class="ch"><a href="#ch4"><b>Chương 4 ·</b> Tư duy khả thể: Con ong nghệ không đọc sách khí động học</a></summary></details>
+<div class="part"><a href="#phan-3">Phần III · Bám đất và tính đường</a></div>
+<details><summary class="ch"><a href="#ch5"><b>Chương 5 ·</b> Tư duy thực tế: Hải đồ không vẽ theo ước mơ</a></summary></details>
+<details><summary class="ch"><a href="#ch6"><b>Chương 6 ·</b> Tư duy chiến lược: Mảnh giấy trong túi áo vị tướng</a></summary></details>
+<details><summary class="ch"><a href="#ch7"><b>Chương 7 ·</b> Tư duy kết quả cốt lõi: Con mắt con chim gỗ</a></summary></details>
+<div class="part"><a href="#phan-4">Phần IV · Soi lại mình và đám đông</a></div>
+<details><summary class="ch"><a href="#ch8"><b>Chương 8 ·</b> Tư duy suy ngẫm: Con mèo và chiếc nắp bếp</a></summary></details>
+<details><summary class="ch"><a href="#ch9"><b>Chương 9 ·</b> Chất vấn lối nghĩ số đông: Chiếc nắp ống kính</a></summary></details>
+<div class="part"><a href="#phan-5">Phần V · Nghĩ cùng người, nghĩ vì người</a></div>
+<details><summary class="ch"><a href="#ch10"><b>Chương 10 ·</b> Tư duy cùng nhau: Ô chữ của Bletchley Park</a></summary></details>
+<details><summary class="ch"><a href="#ch11"><b>Chương 11 ·</b> Tư duy vì người khác: Bản cáo phó viết nhầm</a></summary></details>
+<div class="part">Chắt lọc · Những gì đáng mang theo</div>
+<details><summary class="ch"><a href="#chat-1">Mười một câu hỏi bỏ túi</a></summary></details>
+<details><summary class="ch"><a href="#chat-2">Sáu cặp cân bằng</a></summary></details>
+<details><summary class="ch"><a href="#chat-3">Đọc Maxwell cho tỉnh táo</a></summary></details>
+<details><summary class="ch"><a href="#chat-4">Lời cuối: mọi thứ bắt đầu từ một ý nghĩ</a></summary></details>
+<div class="part">Phụ lục</div>
+<details><summary class="ch"><a href="#doi-chieu">Bảng đối chiếu với nguyên tác</a></summary></details>
+<details><summary class="ch"><a href="#thuat-ngu">Thuật ngữ Anh–Việt</a></summary></details>
+<details><summary class="ch"><a href="#nguon">Nguồn và ghi chú bản quyền</a></summary></details>
+</nav>
+
+<section class="chapter" id="ch0" data-toc="Nghĩ cũng là một nghề: Người ngồi nghĩ suốt một trăm bốn mươi năm" data-en="Introduction" data-num="0">
+  <div class="ch-head">
+    <div class="lbl">Mở sách · Chương mở đầu</div>
+    <h2>Nghĩ cũng là một nghề</h2>
+    <div class="ent">Introduction · sách gốc: Lời giới thiệu</div>
+    <div class="esub"><i>Người ngồi nghĩ suốt một trăm bốn mươi năm</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Có lẽ không người nào trên đời được nhìn thấy trong tư thế suy nghĩ nhiều như anh chàng bằng đồng của Auguste Rodin. Ông ngồi đó từ những năm 1880, khuỷu tay phải tì lên đầu gối trái, cằm tựa mu bàn tay, cơ bắp căng như sắp đứng dậy làm một việc lớn. Bản đúc của ông có mặt ở Paris, ở Philadelphia, ở Tokyo, ở hàng chục khu vườn và sân trường khác. Hàng triệu người đã đứng trước ông, chụp ảnh, bắt chước tư thế ông, rồi đi về. Còn ông thì vẫn ngồi đó, chưa đi đến một kết luận nào, chưa đứng dậy làm một việc gì.</p>
+<p>Người ta gọi ông là <i>Người suy tư</i>. Một cái tên đẹp, và có lẽ hơi quá khen. Suy nghĩ mà không bao giờ xong, không bao giờ rời khỏi tảng đá, thì đẹp như tượng và hữu ích cũng như tượng. Cuốn sách mỏng của John C. Maxwell, xét cho cùng, là một lời mời người đọc đứng dậy khỏi tảng đá ấy.</p>
+<p>Maxwell đã quan sát những người thành công suốt bốn mươi năm, và ông nhận thấy họ khác nhau đến mức chẳng thể gom vào một bức chân dung. Người xuất thân nghèo, người sinh ra trong nhung lụa. Người ồn ào, người lặng lẽ. Người bán hàng, người giảng đạo, người dựng nhà máy. Thứ duy nhất họ có chung là cách họ nghĩ. Từ quan sát ấy, ông rút ra một hy vọng mà cả cuốn sách xoay quanh: cách nghĩ ấy học được. Người biết <i>làm thế nào</i> sẽ luôn có việc làm, ông viết, nhưng người biết <i>vì sao</i> sẽ luôn là ông chủ của người kia. Câu nói nghe như một lời đe dọa với kẻ làm thuê, thật ra là một lời hứa với bất kỳ ai chịu học.</p>
+<div class="orn ess-orn">❦</div>
+<p>Học nghĩ không dễ hơn học một nghề, và Maxwell chẳng giấu điều đó. Ông xóa trước ba ảo tưởng mà người mới vào nghề hay mang theo. Ảo tưởng đầu tiên là ý hay sẽ tự tìm đến, như mưa rơi xuống mái nhà. Thực tế ngược lại: ý hay hiếm khi đi tìm người, người phải đi tìm ý hay. Nhưng sự thật này kèm theo một phần thưởng dịu dàng: càng nghĩ tốt thì ý tốt càng đến đều. Cái đầu giống một mảnh vườn, mùa này tốt tươi vì mùa trước có người chăm. Ảo tưởng thứ hai là nghĩ thì nhẹ nhàng. Maxwell châm một câu đùa: hễ nghe ai mở lời "chuyện này tôi nghĩ ra ngay trong đầu", hãy chuẩn bị nhận một mớ gàu. Rồi ông dẫn câu được gán cho Einstein, rằng nghĩ là việc nặng nhọc, và vì thế mới ít người chịu làm. Ảo tưởng thứ ba là có những thứ đáng đầu tư hơn cái đầu. Mỏ vàng rồi cạn, thị trường rồi sụp, đất rồi mất giá. Một cái đầu biết nghĩ giống mỏ kim cương không bao giờ khai thác hết, và điều kỳ lạ là càng đào nó càng sâu.</p>
+<p>Nếu nghĩ là một nghề, thì người làm nghề phải có những thói quen của nhà nghề. Maxwell kể ra sáu thói quen. Đọc kỹ, ta sẽ thấy chúng không đứng thành hàng như sáu điều luật, mà nối vào nhau thành một vòng quay, giống bánh xe của người thợ gốm: đất vào, tay nặn, bánh quay, rồi lại đất vào.</p>
+<p>Vòng quay bắt đầu từ chỗ người ta đổ gì vào đầu mình. Người nghĩ giỏi, theo Maxwell, luôn mồi nước cho máy bơm ý tưởng: họ đọc, họ nghe, và khi gặp một điều khiến mình tò mò, dù là ý của người khác hay một mầm ý chợt nảy, họ chép lại và đặt nó ngay chỗ mình hay ngồi nghĩ, như người thợ để sẵn dụng cụ trên bàn. Cái đầu không có phép biến không thành có. Nó chỉ chế biến những gì được đưa vào, giống một căn bếp không thể nấu ra món ăn từ một chiếc tủ lạnh trống.</p>
+<p>Nhưng nguyên liệu tốt cần thêm người cùng bếp. Trong lúc viết sách, Maxwell bất chợt nhận ra một điều về chính mình mà trước đó ông chưa từng để ý: những người ông thân thiết nhất, từ người vợ đến những người điều hành công ty, đều là những người nghĩ giỏi. Ông vẫn tử tế với tất cả mọi người, nhưng thời gian của ông, thứ quý nhất, thì ông dành cho những người khiến ông phải nghĩ. Ông nhắc câu trong sách Châm Ngôn: sắt mài sắt, người mài người. Lưỡi dao không tự sắc lên khi nằm trong hộp nhung.</p>
+<p>Rồi đến điều mà người bận rộn hay quên nhất: nghĩ cần có giờ, như ăn cần có bữa. Maxwell kể bữa sáng với Dan Cathy, người điều hành chuỗi gà rán Chick-fil-A. Ông này có hẳn một lịch nghĩ: nửa ngày mỗi hai tuần, một ngày mỗi tháng, vài ngày mỗi năm, chỉ để nghĩ, không làm gì khác. Ông giải thích rằng mình rất dễ xao lãng, nên phải giữ cho việc chính luôn là việc chính. Thật lạ là người phải giữ lịch nghĩ chặt nhất lại là người bận nhất. Nhưng nghĩ lại thì không lạ: chỉ người đang chìm mới cần nhất một sợi dây.</p>
+<p>Ý đã có thì phải được dùng trước khi hết hạn, vì ý tưởng hỏng nhanh hơn sữa tươi. Phi công Eddie Rickenbacker tóm cả nghệ thuật thành công vào sáu chữ: <i>nghĩ cho thấu, rồi làm cho tới.</i> Một ý hay nằm yên trong sổ cũng như hạt giống nằm yên trong túi áo: vẫn còn sống, nhưng chẳng bao giờ thành cây. Và khi đã làm, đã có chút thành quả, Maxwell khuyên đừng vội gạt cảm xúc sang bên. Đừng đợi có hứng rồi mới nghĩ, vì đợi hứng thì có khi đợi cả đời. Nhưng khi cái hứng đến sau một việc làm được, hãy cưỡi lên nó mà nghĩ tiếp. Cảm xúc không phải que diêm để châm lửa. Nó là cơn gió thổi cho ngọn lửa đang cháy bùng lên.</p>
+<p>Cuối cùng, bánh xe phải quay tiếp. Một ý hay không làm nên một đời hay. Maxwell nhìn những người sống cả đời nhờ một ý tưởng duy nhất, ca sĩ một bài, tác giả một cuốn, nhà phát minh một sáng chế, và thấy nhiều người trong số họ kết thúc trong cay đắng, cả đời lo giữ hay lo bán cái ý duy nhất ấy. Thành công, ông viết, đến với người có cả một ngọn núi vàng để đào dần, không phải người nhặt được một cục vàng rồi ôm nó năm mươi năm.</p>
+<div class="orn ess-orn">❦</div>
+<p>Phần riêng tư nhất của chương là khi Maxwell kể ông nuôi một ý tưởng ra sao. Ông nói về nó như người làm vườn nói về cây: mỗi giai đoạn cần một chỗ đứng khác nhau. Ý tưởng cần một chỗ để được nghĩ ra, và mỗi người có chỗ của mình. Với ông là trong xe, trên máy bay, trong bồn nước nóng, và cả bên giường ngủ, nơi ông để sẵn một tập giấy có đèn để ghi lúc nửa đêm. Ông chơi chữ rằng khi ta tìm được chỗ để nghĩ, ý nghĩ cũng tìm được chỗ trong ta. Rồi ý tưởng cần một chỗ để được nắn lại, và không có gì nắn ý tốt hơn trang giấy: một ý nghe lộng lẫy lúc nửa đêm thường lộ vẻ ngớ ngẩn dưới ánh sáng ban ngày. Rồi nó cần được nới rộng bằng tiếng nói của người khác. Maxwell thú nhận thời trẻ ông giữ ý tưởng cho riêng mình đến khi hoàn chỉnh mới đưa ra, và gọi đó là một sai lầm. Rồi nó cần một chỗ để hạ cánh: trước hết với chính mình, xem mình có thật tin không; rồi với những người có ảnh hưởng; rồi với những người sẽ chịu tác động, vì họ thấy mặt đất rõ nhất. Chỉ sau đó nó mới cất cánh vào đời.</p>
+<p>Từ hành trình ấy, có thể rút ra một nhận xét khiêm nhường mà sắc: một ý tưởng chưa rời khỏi đầu mới đi được một phần năm quãng đường. Phần lớn những ý hay trên đời không chết vì dở. Chúng chết vì bị nhốt, như bức tượng đồng kia bị nhốt trong tư thế suy nghĩ của chính nó.</p>
+<p>Maxwell khép chương bằng một hình ảnh mượn của Jim Collins và Jerry Porras: một công ty vĩ đại giống một tác phẩm nghệ thuật, đẹp không vì một chi tiết nào mà vì mọi chi tiết cùng làm việc với nhau. Người nghĩ giỏi cũng vậy. Mười một chương tiếp theo là mười một mảnh ghép, và ông nói thẳng rằng không ai mạnh đều ở tất cả. Có mảnh ta sẽ thấy quen như hơi thở, có mảnh ta sẽ thấy lạ như tiếng nước ngoài. Điều đáng mừng là một trong mười một mảnh ấy, nghĩ cùng người khác, sinh ra chính là để bù cho những mảnh ta còn thiếu.</p>
+<p>Trước khi lật trang, có lẽ nên tự hỏi một câu giản dị đến mức ngượng ngùng: lần cuối ta dành trọn một giờ chỉ để nghĩ, không điện thoại, không việc vặt, không ai bên cạnh, là khi nào? Và trong những ý hay ta từng có, bao nhiêu ý vẫn đang ngồi bất động trên tảng đá trong đầu, cằm tì tay, chờ một ngày được đứng dậy?</p>
+<p>Rodin đúc người suy tư bằng đồng để ông ngồi mãi. Chúng ta không bằng đồng. Chúng ta có quyền đứng dậy.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Lời hứa trên bìa sách, đổi cách nghĩ thì đổi đời, đi xa hơn những gì bằng chứng cho phép. Thành công còn phụ thuộc nơi ta sinh ra, sức khỏe, thời thế và may rủi. Maxwell lại suy ngược từ những người đã thành công để tìm điểm chung, nên dễ mắc lỗi chỉ nhìn kẻ sống sót: ta không bao giờ thấy những người nghĩ y hệt mà vẫn thất bại. Hãy đọc cuốn sách như lời khuyên của một người từng trải, không phải một công thức đã được kiểm chứng. Riêng thói quen viết để nghĩ cho rõ thì có cơ sở vững: các thí nghiệm của James Pennebaker từ năm 1986 cho thấy việc viết giúp con người sắp xếp lại ý nghĩ và cảm xúc của mình.</p></div>
+</div>
+</section>
+
+<div class="part-head" id="phan-1" data-toc="Phần I · Nhìn xa và nhìn trúng">
+  <div class="lbl">PHẦN I</div>
+  <h2>Nhìn xa và nhìn trúng</h2>
+  <div class="en" style="color:#f2dccb">Big Picture · Focus</div>
+  <p>Hai kiểu tư duy đối nhau như hai nấc của ống kính máy ảnh: mở rộng ra để thấy cả khu rừng, rồi thu hẹp lại để thấy đúng một cái cây. Người nghĩ giỏi biết lúc nào vặn nấc nào.</p>
+</div>
+
+<section class="chapter" id="ch1" data-toc="Tư duy toàn cảnh: Bầu trời trong miệng giếng" data-en="Cultivate Big-Picture Thinking" data-num="1">
+  <div class="ch-head">
+    <div class="lbl">Phần I · Chương 1</div>
+    <h2>Tư duy toàn cảnh</h2>
+    <div class="ent">Cultivate Big-Picture Thinking · sách gốc: Chương 1</div>
+    <div class="esub"><i>Bầu trời trong miệng giếng</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 9 phút</b></div>
+<div class="essay">
+<p class="ess-first">Hơn hai nghìn năm trước, Trang Tử kể chuyện một con ếch sống dưới đáy giếng cạn. Nó khoe với con rùa biển Đông rằng mình sung sướng biết bao: nhảy lên thì ngồi trên thành giếng, lặn xuống thì nghỉ trong hốc gạch, cả vũng nước này là của riêng nó. Rùa biển định thò chân vào thăm, nhưng chân trái chưa lọt hết thì chân phải đã vướng. Nó lùi ra, kể cho ếch nghe về biển: nghìn dặm chưa đủ để nói hết chiều rộng, nghìn trượng chưa đủ để nói hết chiều sâu, mười năm lụt nước không dâng, tám năm hạn nước không cạn. Con ếch nghe xong, sững sờ, thấy mình nhỏ lại.</p>
+<p>Câu chuyện đã đi qua nhiều thứ tiếng, và ở đâu người ta cũng cười con ếch. Nhưng nếu nghĩ cho công bằng, con ếch chẳng hề ngu. Nó tả rất đúng thế giới của nó. Bầu trời trong miệng giếng quả thật tròn và nhỏ. Vũng nước dưới đáy quả thật là của riêng nó. Cái sai của nó không ở đôi mắt mà ở cái khung: nó thấy đúng mọi thứ trong khung, rồi nhầm cái khung với toàn bộ thế giới. Và cái sai ấy mới đáng sợ, vì nó không gây cảm giác gì cả. Người đeo kính mờ còn biết mình nhìn mờ. Người nhìn qua một cái khung hẹp lại thấy mọi thứ sắc nét, hợp lý, chắc chắn. Không cái giếng nào treo biển báo "bạn đang ở trong giếng".</p>
+<p>John C. Maxwell mở chương đầu tiên bằng chính căn bệnh không triệu chứng ấy. Người nghĩ giỏi, ông viết, là người biết nới rộng khung nhìn: ra ngoài bản thân, ra ngoài việc đang làm, ra ngoài thế giới quen thuộc, để thấy các mảnh nối với nhau thế nào. Và ông thêm một điều mà người đọc vội hay bỏ qua: khung càng rộng thì không chỉ thấy nhiều hơn, mà còn làm được nhiều hơn. Trong cách nghĩ của ông, toàn cảnh không phải thú ngắm mây của người nhàn rỗi. Nó là điều kiện để hành động cho đúng.</p>
+<p>Năm 1968, phi hành gia William Anders bay quanh Mặt Trăng và bất chợt thấy Trái Đất nhô lên trên chân trời xám: một viên bi xanh trắng giữa khoảng đen vô tận. Tấm ảnh ông chụp đi khắp thế giới, và nhiều người sau này trở về từ quỹ đạo kể lại cùng một cảm giác: biên giới quốc gia biến mất, những cuộc cãi vã dưới mặt đất bỗng nhỏ đến buồn cười. Nhưng không ai trong chúng ta có vé lên Mặt Trăng. Maxwell cũng không đòi điều ấy. Ông chỉ đòi một việc khiêm tốn hơn và khó hơn: mỗi ngày trèo lên thành giếng thêm một bậc.</p>
+<div class="orn ess-orn">❦</div>
+<p>Người trèo được, theo cách ông tả, trước hết là người không chịu ngừng học. Thiếu thông minh hiếm khi là lý do con ếch ở dưới đáy; thiếu tư liệu mới là lý do. Muốn nối những thứ tưởng chẳng liên quan thì trong đầu phải có những thứ ấy đã. Maxwell kể mỗi sáng ông nhìn lịch trong ngày và tự hỏi: hôm nay gặp ai, đọc gì, ngồi trong phòng họp nào, và ở chỗ nào mình dễ học được điều mới nhất. Câu hỏi nghe đơn giản, nhưng nó đảo ngược thói quen của phần đông chúng ta. Ta cũng gặp người, cũng đọc, cũng họp, nhưng ta bước vào như con ếch nhìn trời, thấy đúng điều mình vốn sẽ thấy. Người học không ngừng bước vào với một cái túi rỗng sẵn, nên điều mới có chỗ mà rơi vào.</p>
+<p>Người trèo được cũng là người biết im lặng. Maxwell kể có lần ngồi ăn tối với hai huấn luyện viên trưởng của giải bóng bầu dục chuyên nghiệp Mỹ. Ông hỏi họ cả trăm câu về làm việc nhóm, rồi ngồi nghe. Có một nghịch lý dễ thương ở đây: người muốn thấy rộng phải chịu nói ít. Mỗi phút ta nói là một phút ta chỉ nghe lại những gì mình đã biết, tức là đi vòng quanh lòng giếng của chính mình. Lắng nghe mới là bám vào vách giếng của người khác mà trèo lên. Ai đến cuộc họp cũng mang theo cái miệng. Người thấy toàn cảnh mang theo một câu hỏi.</p>
+<p>Bậc khó nhất trên vách giếng là cái tôi. Maxwell tả một cảnh mà ai từng đi hội nghị đều nhận ra. Người tham dự hỏi bãi đỗ xe ở đâu, ghế có êm không, giờ nghỉ có cà phê không. Người diễn giả hỏi đèn có đủ sáng, âm thanh có rõ, khán giả ngồi có gần không. Cùng một căn phòng, cùng một buổi sáng, mỗi người thấy một căn phòng khác nhau, và không ai sai. Ta là ai thì quyết định ta thấy gì. Không người nào thoát được thói quen nhìn thế giới của mình trước; người tư duy toàn cảnh chỉ khác ở chỗ họ biết mình đang làm thế, và chịu bước ra ngoài cái khung một chút. Họ không bỏ góc nhìn của mình. Người diễn giả vẫn phải lo ánh đèn. Họ chỉ cộng thêm góc nhìn của người khác, như người chụp ảnh lùi một bước để người đứng cạnh lọt vào khung hình.</p>
+<p>Và khi đã quen trèo, người ta bắt đầu sống khác. Maxwell mượn lời Montaigne: giá trị của đời không nằm ở số ngày dài, mà ở cách ta dùng những ngày ấy. Người sống trọn nhìn một chuyện xảy ra và thấy cùng lúc vấn đề, con người, các mối quan hệ, thời điểm, và những giá trị đang được đặt cược. Vì thấy nhiều mặt, họ ít bị bất ngờ. Vì từng ngồi ở nhiều ghế, họ độ lượng hơn với những lối nghĩ khác mình. Sự độ lượng ấy chẳng phải đức tính trời ban. Nó là phần thưởng rất thực tế của người đã đứng ở nhiều chỗ.</p>
+<div class="orn ess-orn">❦</div>
+<p>Đến đây, một người thực tế sẽ nhíu mày. Thấy rộng thì hay đấy, nhưng việc vẫn phải làm từng việc, hóa đơn vẫn phải trả từng tháng. Maxwell trả lời bằng những lẽ rất đời. Người không thấy toàn cảnh khó dẫn dắt được ai: có người thấy toàn cảnh mà không làm lãnh đạo, nhưng hiếm người lãnh đạo nào thiếu nó mà dẫn đội đi xa. Họ phải thấy tầm nhìn trước người khác, cân được những tình huống nhiều biến số, vẽ được con đường cả đội sẽ đi cùng những chướng ngại trên đường, chỉ cho mọi người thấy tương lai nối với quá khứ ra sao, và chọn đúng lúc để bước. Không việc nào trong số ấy làm được từ đáy giếng. Toàn cảnh cũng là gốc của tinh thần đồng đội: người thợ không biết bức tường mình xây đỡ cái mái nào sẽ xây theo ý mình cho đẹp, và cái mái sẽ trả giá.</p>
+<p>Câu sắc nhất của chương nằm ở lẽ thứ hai: người quên đích cuối cùng sẽ thành nô lệ của việc trước mắt. Tập trung giúp ta làm được việc; toàn cảnh cho ta biết việc nào đáng làm. Nhà tương lai học Alvin Toffler khuyên nghĩ về những việc lớn trong khi làm những việc nhỏ, để mọi việc nhỏ đi đúng hướng. Ai cũng từng có những ngày bận đến tối mặt, mà đêm nằm xuống không nhớ nổi mình đã làm được gì cho điều mình thật sự muốn. Đó là ngày ta chăm chỉ như con kiến nhưng quên mất tổ kiến nằm ở đâu. Toàn cảnh còn giúp ta chịu đựng những việc tẻ nhạt mà cần thiết. Người không thấy ngôi nhà thì trát vữa như người bị phạt. Người thấy ngôi nhà thì trát vữa như người đang dựng nhà.</p>
+<p>Lẽ cuối cùng hướng về phía chưa có bản đồ. Maxwell châm biếm rằng câu "đến đâu hay đến đó" hẳn do một người không thấy được toàn cảnh nghĩ ra. Thế giới được dựng bởi những người đã qua cầu trong đầu từ lâu, trước khi kẻ khác ra tới bờ sông. Họ không giỏi tiên tri. Họ chỉ trèo lên thành giếng sớm hơn người khác vài năm. Và vùng chưa có bản đồ không chỉ là tương lai. Có khi nó là lòng của người ngồi trước mặt ta: khách hàng, người bạn đời, đứa con, người đang gặp nạn. Thấy được điều họ thấy là chìa khóa của mọi mối quan hệ ấy, và nó cũng đòi ta trèo lên đúng những bậc kia.</p>
+<div class="orn ess-orn">❦</div>
+<p>Vậy làm sao để trèo? Maxwell không đưa ra một kỹ thuật, ông đưa ra những thái độ. Thái độ đầu tiên là thôi đòi hỏi sự chắc chắn. Người thấy toàn cảnh chịu được mơ hồ, không vội nhét mọi dữ kiện vào ngăn kéo có sẵn, và có thể giữ hai ý trái ngược trong đầu mà không bứt rứt, chờ đến khi bức tranh đủ rộng để cả hai tìm được chỗ. Con ếch của Trang Tử rất chắc chắn về thế giới của nó, và chính sự chắc chắn ấy là sợi xích giữ nó dưới đáy. Thái độ thứ hai là học từ mọi trải nghiệm, cả thắng lẫn thua, nhất là thua. Việc này càng khó khi tuổi càng cao và chức càng lớn, vì khi ấy ta có đủ uy tín để đổ mọi thất bại cho thời thế; mỗi lời đổ lỗi là một viên gạch xây cao thêm thành giếng. Thái độ thứ ba là hỏi ý nhiều người nhưng biết chọn người mà hỏi: người hiểu và thương mình, người giỏi nghề, người từng trải hơn mình trong đúng chuyện đang bàn. Mở khung không có nghĩa là mở toang cửa cho mọi tiếng ồn. Thái độ cuối cùng là cho phép mình rộng ra. Xã hội thích xếp người vào hộp, và phần đông chúng ta đã lỡ "kết hôn" với hiện trạng. Muốn thấy toàn cảnh, đôi khi phải đi con đường người quen không hiểu. Và khi thế giới của mình rộng thêm một chút, Maxwell khuyên hãy ăn mừng. Lời khuyên nghe trẻ con, nhưng ai từng bước ra khỏi vùng quen thuộc đều biết cái giá của bước ấy đủ lớn để xứng một bữa tiệc.</p>
+<p>Không ai trong chúng ta là con ếch hoàn toàn, cũng chẳng ai là rùa biển. Ta đang bám ở một bậc nào đó trên vách giếng: chuyện này ta thấy rộng, chuyện kia ta vẫn coi trời bằng vung mà chưa từng nghi. Câu hỏi Maxwell để lại cuối chương là ta có đang nghĩ ra ngoài bản thân và thế giới của mình hay không. Có lẽ cách trả lời trung thực nhất là chọn một chuyện đang làm mình bực bội, rồi nhìn nó lần lượt qua bốn khung: nó là gì với tôi, với những người sống và làm việc cạnh tôi, với những người tôi phục vụ, và với chính tôi của năm năm nữa. Thường thì đến khung thứ ba, chuyện đã khác hẳn cái nhìn đầu tiên. Và ta sẽ bắt đầu ngờ rằng mình đang ngồi trong một cái giếng.</p>
+<p>Ngờ được như thế là đã lên được một bậc.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Lời khuyên chịu đựng sự mơ hồ có bằng chứng vững. Philip Tetlock theo dõi hàng trăm chuyên gia dự báo trong gần hai mươi năm và thấy người dự báo giỏi hơn là người biết nhiều thứ nhỏ, chịu được mâu thuẫn, sẵn sàng sửa ý; người nhìn mọi thứ qua một ý lớn duy nhất và rất tự tin thì dự báo kém hơn (2005). Nhưng nhìn quá xa cũng có giá. Theo Yaacov Trope và Nira Liberman (2010), khi nghĩ về những điều xa xôi, ta nghĩ trừu tượng: chú ý tới "vì sao" mà quên "làm thế nào". Người mê toàn cảnh dễ hứa nhiều hơn làm được, và đó là lý do chương sau phải được đọc như mặt kia của cùng một ống kính.</p></div>
+</div>
+</section>
+
+<section class="chapter" id="ch2" data-toc="Tư duy tập trung: Chiếc kính lúp dưới nắng trưa" data-en="Engage in Focused Thinking" data-num="2">
+  <div class="ch-head">
+    <div class="lbl">Phần I · Chương 2</div>
+    <h2>Tư duy tập trung</h2>
+    <div class="ent">Engage in Focused Thinking · sách gốc: Chương 2</div>
+    <div class="esub"><i>Chiếc kính lúp dưới nắng trưa</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Gần như đứa trẻ nào ở bất cứ đâu, trong một buổi trưa nắng nào đó, cũng từng làm một thí nghiệm mà người lớn không khuyến khích: cầm chiếc kính lúp, nghiêng nó trên một mẩu giấy, đưa lên đưa xuống cho đến khi đốm sáng co lại thành một chấm trắng chói. Lúc đầu chẳng có gì. Đốm sáng to, nhạt, ấm áp vô hại như nắng trên sân. Rồi nó nhỏ dần, nhỏ dần, và đến một khoảnh khắc nào đó, một sợi khói mảnh bốc lên. Mẩu giấy cháy thủng một lỗ.</p>
+<p>Mặt trời không mạnh thêm chút nào trong lúc ấy. Nó vẫn rải đều xuống sân, xuống phố, xuống đồng ruộng, và không đốt nổi một ngọn cỏ. Chỉ một điều thay đổi: ánh sáng được gom về một điểm. Có lẽ chưa từng có bài giảng nào về sự tập trung thuyết phục hơn trò chơi ấy, và chưa từng có đứa trẻ nào cần ai giải thích nó.</p>
+<p>Maxwell kể một chuyện khác, của người lớn, nhưng cùng một bài học. Một buổi tối tháng Bảy năm 1991, mẹ của Bill Gates mời Warren Buffett đến nhà dùng bữa. Hai người, sau này đều là những người giàu nhất nước Mỹ, gặp nhau lần đầu. Giữa bữa, cha của Gates hỏi cả bàn rằng yếu tố quan trọng nhất của thành công là gì. Theo cuốn tiểu sử Buffett của Alice Schroeder, cả hai người cùng đưa ra một câu trả lời, chỉ một chữ: tập trung.</p>
+<p>Maxwell định nghĩa tư duy tập trung là dọn sạch những thứ gây xao lãng và bừa bộn trong đầu, để dồn toàn bộ sức nghĩ vào một vấn đề cho đến khi thấy rõ nó. Ông mở đầu bằng lời Bertrand Russell, rằng khả năng tập trung trong thời gian dài là điều cốt yếu cho mọi thành tựu khó, rồi kể một chuyện nhỏ đến buồn cười trên sân golf. Nhóm chơi phía trước quên cắm lá cờ trở lại lỗ. Không thấy đích, ông không sao tập trung nổi, càng đánh càng bực, càng bực càng đánh tệ. Ông rút ra một điều mà người chơi golf nào cũng biết và người đi làm nào cũng quên: muốn tập trung, trước hết phải thấy được lá cờ.</p>
+<div class="orn ess-orn">❦</div>
+<p>Đốm sáng gom lại làm được những việc mà nắng tản mát không làm nổi. Nó dồn năng lượng về một đích, và việc càng khó, từ học một cú ném bóng xoáy đến giải một bài toán của doanh nghiệp, càng đòi nhiều thời gian nghĩ dồn về một chỗ. Nó cũng cho ý tưởng thời gian để lớn. Maxwell nói khi ngồi bàn ý với nhóm, ông muốn càng nhiều ý càng tốt, nhưng muốn đưa một ý lên tầm cao hơn thì phải chuyển từ mở rộng sang chọn lọc. Có khi ông nghĩ về một ý nhiều ngày mà nó chẳng khá lên. Có khi sự bền bỉ được đền đáp, và khi ấy không chỉ ý tưởng lớn lên mà cả người nghĩ cũng lớn lên. Tập trung cũng làm cho đích hiện rõ, như lá cờ trở về chỗ cũ trên sân cỏ. Và nó đưa người ta lên bậc tiếp theo, vì chẳng ai đạt tới sự xuất sắc khi vẫn làm thầy mọi nghề. Maxwell dẫn Harry Overstreet: tâm trí non nớt nhảy từ thứ này sang thứ khác, tâm trí trưởng thành tìm cách đi đến cùng.</p>
+<p>Nhưng không ai cầm kính lúp chiếu khắp sân. Câu hỏi thật sự của chương không phải có nên tập trung hay không, mà là đặt kính ở đâu. Maxwell thú nhận chính ông chỉ dành thời gian nghĩ sâu cho bốn việc: lãnh đạo, sáng tạo, giao tiếp và gây dựng quan hệ có chủ đích; những thứ khác ông nghĩ vừa đủ. Ông chọn bằng ba tấm lọc, đặt chồng lên nhau như ba thấu kính.</p>
+<p>Tấm thứ nhất là thứ tự ưu tiên. Edward de Bono có một câu chua chát: kết luận là chỗ ta dừng lại vì đã mệt nghĩ. Nhiều người chọn ưu tiên đúng theo kiểu ấy, nghĩ đến đâu hết hơi thì dừng ở đó, hoặc để người khác đặt lịch giùm. Maxwell khuyên dùng quy tắc tám mươi hai mươi, dồn phần lớn công sức vào phần nhỏ những việc quan trọng nhất, hoặc vào những cơ hội hứa hẹn quả lớn. Tấm lọc thứ hai là năng khiếu, và ở đây ông kể một mẩu truyện tranh. Charlie Brown than rằng cậu sẽ chẳng bao giờ thành cầu thủ chuyên nghiệp; cô bạn Lucy khuyên cậu đặt mục tiêu gần hơn, chẳng hạn lần sau ra sân thử đi tới chỗ ném bóng mà đừng vấp ngã. Nhiều người lớn lên trong một ngôi nhà toàn những Lucy như thế, ít lời khích lệ, nên mơ hồ về sở trường của chính mình cho đến tận tuổi trưởng thành. Họ cần hỏi những người hiểu mình xem mình sáng nhất ở đâu, và lục lại những lần mình từng làm tốt. Tấm lọc thứ ba là ước mơ. Nếu ý nghĩ cứ quay về một vùng hết lần này đến lần khác, có lẽ ước mơ nằm ở đó, và khi đã tìm ra thì đừng ngoái lại. Maxwell thêm một nhận xét tinh tế: người trẻ nên để mắt tới nhiều thứ vì họ còn đang tìm mình, còn càng lớn tuổi, càng đi xa, người ta càng phải tập trung.</p>
+<div class="orn ess-orn">❦</div>
+<p>Gom được ánh sáng đã khó, giữ nó đứng yên còn khó hơn, vì tay chỉ cần run một chút là đốm sáng tản ra và mẩu giấy nguội lại. Maxwell giữ tay mình bằng nhiều cách. Ông làm việc quan trọng trước, không phải việc dễ, việc khó hay việc gấp, và tự che chắn mình khỏi những lần bị cắt ngang. Ông thừa nhận mình luôn sống trong một mâu thuẫn: làm lãnh đạo thì phải ở gần người, muốn nghĩ thì phải rút đi. Ông không chọn một bên. Ông đi chậm giữa đám đông để hiểu người ta cần gì, rồi rút khỏi đám đông để nghĩ cách giúp họ, và ở đâu thì có mặt trọn vẹn ở đó. Ông dành giờ cho việc nghĩ, nhất là buổi sáng, và nhắc rằng việc nhảy qua lại giữa các việc có thể làm mất tới bốn mươi phần trăm năng suất; ông kể một công ty cấm nhân viên mở thư điện tử trước mười giờ sáng. Ông để chủ đề đang nghĩ ngay trên bàn làm việc, ngày nào cũng thấy, nhờ trợ lý nhắc và gom thêm tư liệu, một thói quen đã theo ông ba mươi năm. Ông viết mục tiêu ra giấy, và đòi mục tiêu phải đủ rõ để nhìn thấy, đủ gần để chạm tới, đủ hữu ích để thay đổi đời ai đó. Ông dẫn nhà sản xuất kịch David Belasco: nếu không viết được ý tưởng của anh lên mặt sau tấm danh thiếp của tôi, nghĩa là anh chưa có ý tưởng rõ ràng. Và thỉnh thoảng ông dừng lại hỏi xem những giờ nghĩ dồn ấy có sinh ra được gì, có đưa mình gần đích hơn hay không.</p>
+<p>Phần thành thật nhất của chương, và có lẽ phần ít ai muốn đọc, là cái giá. Muốn đốm sáng nhỏ lại thì phần còn lại của sân phải tối đi; không có thấu kính nào gom được ánh sáng mà không để lại bóng râm. Cha của Maxwell thường nói: hãy tìm một việc con làm giỏi, rồi đừng làm gì khác. Maxwell kể ông đã phải chấp nhận không thể quen hết mọi người, nên giữ một vòng thân cận vững và nhờ vài người bạn kể cho nghe những người bạn khác đang ra sao. Ông không thể tự làm mọi việc, nên mỗi tuần giao đi những dự án ông rất muốn ôm lấy, theo một nguyên tắc ông gọi là mười, tám mươi, mười: ông lo mười phần trăm đầu, vẽ tầm nhìn, đặt khuôn khổ, trao nguồn lực và lời động viên; người nhận việc lo tám mươi phần trăm ở giữa; rồi ông quay lại giúp hoàn tất mười phần trăm cuối. Ông không thể đi khắp nơi, dù rất thích cùng vợ du lịch. Và ông thôi mong mình biết hết mọi chuyện, vì chín mươi chín phần trăm những gì xảy ra trên đời ông chẳng cần biết, còn phần cần biết thì vợ ông sẽ nhắc. Trong lời kể ấy có tiếng cười, nhưng dưới tiếng cười là một nỗi tiếc thật: người tập trung không phải người không ham muốn gì khác, mà là người đã chọn để nhiều ham muốn của mình ở lại trong bóng tối.</p>
+<div class="orn ess-orn">❦</div>
+<p>Câu hỏi Maxwell để lại cuối chương là ta có dám dọn sạch xao lãng và bừa bộn trong đầu để nghĩ thật rõ về vấn đề thật hay không. Có lẽ nên trả lời nó bằng một tờ giấy chứ không phải bằng một lời hứa. Bên trái, viết ra mọi thứ ta đang ôm. Bên phải, chỉ được giữ lại những gì vượt qua cả ba tấm lọc: mang lại nhiều nhất, dùng đúng sở trường, nằm trên con đường ta muốn đi. Rồi khoanh một thứ bên trái mà tháng này ta sẽ buông hẳn, giao cho người khác, hoặc chỉ làm ở mức vừa đủ. Câu hỏi khó hơn sẽ hiện ra ngay sau đó: thứ ta không buông được, ta giữ vì nó quan trọng, hay vì ta ngại nói lời từ chối?</p>
+<p>Nắng thì chia đều cho mọi người. Chỉ người cầm kính lúp mới biết lửa nằm ở đâu.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Về cái giá của việc làm nhiều thứ một lúc, Maxwell có bằng chứng: con số "tới bốn mươi phần trăm" bắt nguồn từ các nghiên cứu của David Meyer và cộng sự (2001) về chi phí chuyển đổi giữa các việc. Nhưng mục tiêu cũng có mặt tối. Lisa Ordóñez và cộng sự, trong bài "Goals Gone Wild" (2009), cho thấy mục tiêu quá hẹp hay quá gắt có thể khiến người ta gian lận, bỏ qua những điều quan trọng không được đo, và học được ít hơn. Hãy giữ đốm sáng trên lá cờ, nhưng đừng để con số ghi trên lá cờ che mất lý do mình nhắm tới nó.</p></div>
+</div>
+</section>
+
+<div class="part-head" id="phan-2" data-toc="Phần II · Mở ra khả năng">
+  <div class="lbl">PHẦN II</div>
+  <h2>Mở ra khả năng</h2>
+  <div class="en" style="color:#f2dccb">Creativity · Possibility</div>
+  <p>Hai kiểu tư duy làm tăng số lối đi trước mặt: sáng tạo sinh ra nhiều phương án, còn tư duy khả thể giữ cho ta tin rằng việc khó vẫn có lời giải. Một bên là cái đầu, một bên là niềm tin.</p>
+</div>
+
+<section class="chapter" id="ch3" data-toc="Tư duy sáng tạo: Những mảnh kính trong ống vạn hoa" data-en="Harness Creative Thinking" data-num="3">
+  <div class="ch-head">
+    <div class="lbl">Phần II · Chương 3</div>
+    <h2>Tư duy sáng tạo</h2>
+    <div class="ent">Harness Creative Thinking · sách gốc: Chương 3</div>
+    <div class="esub"><i>Những mảnh kính trong ống vạn hoa</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Năm 1816, nhà vật lý người Scotland David Brewster đặt mấy tấm gương nghiêng vào một cái ống, rắc vào đáy ống vài mảnh kính màu vụn, rồi đặt cho đồ chơi ấy một cái tên Hy Lạp nghe rất trịnh trọng: kaleidoscope, ống ngắm những hình đẹp. Người ta mua nó nhiều đến mức chính ông không kịp hưởng lợi, vì kẻ làm nhái nhanh hơn người cầm bằng sáng chế. Nhưng điều đáng nghĩ không nằm ở chuyện buôn bán. Nó nằm ở cái ống: bên trong chẳng có gì mới cả. Vẫn mấy mảnh kính ấy, vẫn mấy tấm gương ấy. Vậy mà mỗi lần xoay tay, một hình hoa chưa ai từng thấy hiện ra, và sẽ không bao giờ hiện ra đúng như thế lần nữa.</p>
+<p>Chúng ta thường nghĩ về sáng tạo như một phép màu của thiên tài: một người ngồi một mình, bỗng lóe lên một điều chưa ai từng nghĩ tới, từ hư không. Hình dung ấy lãng mạn, và gần như hoàn toàn sai. John C. Maxwell mở chương về sáng tạo bằng việc tháo bỏ chính nó. Ông nhắc rằng người đời hay thần tượng hóa ý tưởng nguyên bản, nhưng sáng tạo thường là sự tổng hợp những ý tưởng nhặt nhạnh dọc đường. Ngay cả những họa sĩ ta cho là độc đáo nhất cũng đã học từ thầy, bắt chước người đi trước, rồi trộn nhiều lối vẽ thành giọng riêng của mình. Sáng tạo, nói cách khác, giống cái ống vạn hoa hơn là giống phép thuật: không tạo ra mảnh kính mới, chỉ xoay những mảnh cũ thành hình mới.</p>
+<p>Tin vui ẩn trong nhận xét ấy rất lớn. Nếu sáng tạo là phép màu, thì người không được trời ban chỉ biết đứng ngoài nhìn. Nhưng nếu sáng tạo là nghệ thuật xoay ống, thì ai cũng học được, miễn là có mảnh kính trong tay và chịu xoay.</p>
+<div class="orn ess-orn">❦</div>
+<p>Maxwell tả người sáng tạo bằng một chân dung có sáu nét, và đọc kỹ thì nét nào cũng là một cách đối xử với những mảnh kính. Trước hết, họ trân trọng ý tưởng. Annette Moser-Wellman, người ông dẫn lời, nhận xét rằng những người sáng tạo bậc cao đều tận tụy với ý tưởng và dựa vào kỷ luật chứ không chỉ dựa vào tài năng. Nghe hiển nhiên, nhưng thử nhìn quanh: có bao nhiêu người viết ý tưởng của mình ra giấy, giữ chúng lại, quay về với chúng? Phần lớn chúng ta đối xử với ý tưởng như với giấc mơ buổi sáng, nhớ được một lúc rồi để nó tan theo ly cà phê. Ai không quý ý tưởng thì sẽ có rất ít ý tưởng, cũng như ai không nhặt mảnh kính thì cái ống của họ trống trơn.</p>
+<p>Người sáng tạo cũng thích có nhiều lựa chọn, vì lựa chọn là chìa khóa để tìm ra câu trả lời hay nhất, chứ không chỉ câu trả lời duy nhất. Người có phương án dự phòng có một thứ tự do mà người chỉ có một đường không bao giờ biết. Họ chịu được sự mơ hồ, không vội lấp mọi khoảng trống, thậm chí thích thú với những chỗ hở và lệch lạc của đời sống, vì đó là nơi điều mới có thể chen vào. Và họ chấp nhận những gì khác thường. Maxwell dẫn lời Kingman Brewster, người từng làm hiệu trưởng Đại học Yale nhiều năm, rằng có mối liên hệ giữa người sáng tạo và những kẻ gàn dở, nên muốn có người sáng tạo thì phải chịu đựng được vài kẻ gàn. Một tổ chức muốn mọi người đều ngay hàng thẳng lối sẽ có được sự ngay hàng thẳng lối, và chỉ có thế.</p>
+<p>Nét thứ năm là nét trung tâm của chân dung, và cũng là nét gần nhất với cái ống vạn hoa: người sáng tạo nối những thứ không liên quan. Maxwell đưa ra một chuỗi năm bước mà ông tự dùng. Đầu tiên là nghĩ: ý tưởng này là gì? Rồi gom: những tư liệu nào liên quan tới nó? Rồi tạo: những ý tưởng nào có thể làm nó hay hơn? Rồi sửa: cần thay đổi gì để những ý ấy tốt lên? Và cuối cùng là nối: đặt ý tưởng vào đúng bối cảnh của nó, để nó trọn vẹn và có sức nặng. Ông so sánh quá trình ấy với việc lái xe: ta biết mình định đi đâu, nhưng chỉ khi xe đã lăn bánh ta mới thấy được những cảnh mà đứng yên một chỗ thì không bao giờ thấy. Ống vạn hoa cũng vậy. Không ai nhìn ra hình hoa khi cái ống còn nằm im trên bàn.</p>
+<p>Nét cuối cùng là nét đòi hỏi nhiều can đảm nhất: người sáng tạo không sợ thất bại. Maxwell nói một câu gọn đến mức khó chịu: sáng tạo đồng nghĩa với thất bại. Muốn sáng tạo thì phải sẵn lòng trông ngớ ngẩn, phải bò ra đầu cành dù biết cành có thể gãy. Người sáng tạo không để những ý hỏng ngăn mình nghĩ ra những ý thành công. Ống vạn hoa không cho ra hình đẹp ở mọi lần xoay. Người không chịu nổi một hình xấu sẽ không bao giờ xoay đến hình đẹp.</p>
+<div class="orn ess-orn">❦</div>
+<p>Tại sao lại phải nhọc công như thế? Maxwell trả lời bằng những phần thưởng mà sáng tạo đem lại, và chúng có một điểm chung đáng ngạc nhiên: phần thưởng của sáng tạo là thêm sáng tạo. Sáng tạo làm mọi thứ có giá trị hơn, dù là phát minh, mở ra điều hoàn toàn mới, hay đổi mới, làm điều cũ theo cách mới; và Maxwell nhắc rằng đổi mới phổ biến hơn phát minh nhiều. Sáng tạo tự nhân lên: nhà thơ Maya Angelou nói không ai dùng cạn sáng tạo, càng dùng càng có nhiều. Nó thu hút người khác, vì như câu nói ông trích, sáng tạo là trí thông minh đang vui chơi, mà con người vốn kính phục trí thông minh và không cưỡng lại được niềm vui. Nó giúp ta học nhiều hơn, vì Ernie Zelinski gọi sáng tạo là niềm vui của việc không biết hết mọi thứ; người sáng tạo là người còn chịu học, thấy nhiều lời giải hơn là thấy vấn đề. Và nó thách thức hiện trạng, vì hiện trạng và sáng tạo không thể sống chung một nhà.</p>
+<p>Nếu sáng tạo đáng giá đến thế, tại sao nó hiếm đến thế? Câu trả lời của Maxwell không đổ lỗi cho thiếu tài. Ông đổ lỗi cho môi trường, cho những câu nói, và cho cái hộp ta tự nhốt mình vào. Ông lập một danh sách hai mươi bốn câu giết chết sáng tạo, và người đọc sẽ đỏ mặt khi nhận ra mình đã nói gần hết: tôi không phải người sáng tạo; cứ làm theo quy định; thực tế một chút đi; chưa ai làm thế bao giờ; chúng ta thử rồi; không có thời gian; không có tiền; vâng, nhưng mà. Mỗi câu ấy là một bàn tay giữ chặt cái ống vạn hoa không cho xoay.</p>
+<p>Thay cho những câu ấy, ông khuyên những câu hỏi. Antony Jay nói đầu óc thiếu sáng tạo có thể nhận ra câu trả lời sai, nhưng phải có đầu óc sáng tạo mới nhận ra câu hỏi sai. Maxwell gợi ý những câu như: vì sao phải làm theo cách này? Gốc của vấn đề là gì? Điều này làm tôi nhớ đến điều gì? Mặt ngược lại của nó là gì? Ai nhìn chuyện này khác tôi? Nếu không làm gì cả thì sao? Mỗi câu hỏi là một vòng xoay, đẩy các mảnh kính rơi vào một vị trí khác.</p>
+<p>Nhưng câu hỏi hay vẫn chết trong đất cằn. Maxwell nhấn mạnh rằng một ý mới rất mong manh, một cái nhếch mép hay một cái ngáp cũng đủ giết nó. Vì thế người muốn sáng tạo phải dựng một nhà kính cho ý tưởng. Đó là nơi người ta cảm thấy mình được phép, vì theo David Hills, điều quyết định lớn nhất là nhân viên có cảm thấy mình được phép sáng tạo hay không. Đó là nơi có lòng tin, vì sáng tạo luôn kèm rủi ro. Đó là nơi những người khác thường được đón nhận, nơi đổi mới được coi trọng ngang với phát minh, như Sam Weston, cha đẻ món đồ chơi G.I. Joe, định nghĩa sáng tạo là kết hợp hợp lý hai thứ có sẵn thành một khái niệm mới. Đó là nơi người ta được tô màu ra ngoài đường kẻ, và nơi giấc mơ có sức nặng: Martin Luther King đã nói "tôi có một giấc mơ", chứ không nói "tôi có một mục tiêu".</p>
+<p>Hai lời khuyên cuối cùng của Maxwell đi ra ngoài nhà kính. Hãy ở gần những người sáng tạo, vì sáng tạo lây lan: trong một buổi bàn ý tốt, người này ném ra một ý, người kia lấy nó làm bàn đạp, người thứ ba bẻ nó sang hướng hay hơn, rồi có ai đó đưa nó lên một tầm hoàn toàn mới. Và hãy bước ra khỏi cái hộp của mình. Maxwell thú nhận ông có thói quen chỉ đọc sách về lãnh đạo, nên phải ép mình đọc rộng ra. Ông tóm lại bằng một câu đáng nhớ: muốn ra khỏi hộp của mình, hãy chui vào hộp của người khác. Đi đến nơi lạ, tìm hiểu một nền văn hóa khác, đọc một cuốn sách ngoài nghề, là nhặt thêm mảnh kính mới bỏ vào ống.</p>
+<div class="orn ess-orn">❦</div>
+<p>Đọc chương này xong, có lẽ ta nên thôi hỏi mình có sáng tạo hay không, và hỏi một câu thực tế hơn: trong ống của mình đang có những mảnh kính nào, và lần cuối mình xoay nó là khi nào? Lần tới cần một ý mới, thử ép mình viết ra đủ mười phương án, kể cả những phương án ngớ ngẩn, trước khi cho phép mình chấm điểm bất kỳ phương án nào. Và thử đếm, trong một tuần, bao nhiêu lần mình đã nói hay nghe thấy "thử rồi", "không có tiền", "vâng, nhưng mà". Mỗi lần như thế là một lần cái ống bị giữ chặt.</p>
+<p>Câu hỏi Maxwell để lại là ta có đang cố thoát khỏi cái hộp của những giới hạn để khám phá ý tưởng và lựa chọn mới hay không. Có lẽ ta không cần phá hộp. Chỉ cần nhớ rằng thế giới đã chứa sẵn đủ mảnh kính cho hàng triệu hình hoa chưa ai thấy. Việc của người sáng tạo không phải đúc kính. Việc của họ là xoay.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Maxwell hơi đề cao chuyện cả nhóm ngồi cùng phòng động não. Từ thí nghiệm của Michael Diehl và Wolfgang Stroebe (1987) đến nhiều phân tích tổng hợp sau này, kết quả khá nhất quán: cùng số người, để mỗi người nghĩ riêng rồi gom ý lại thường cho nhiều ý hay hơn là ngồi chung một phòng thay nhau phát biểu, vì người ta phải chờ đến lượt, ngại bị đánh giá, và vô thức đi theo người nói trước. Cách khắc phục đơn giản: cho mọi người viết ý của mình trước, rồi mới bàn chung. Còn câu "sáng tạo đồng nghĩa với thất bại" thì có cơ sở: Dean Keith Simonton (1997) cho thấy những người có nhiều tác phẩm xuất sắc nhất cũng là người có nhiều tác phẩm tầm thường nhất, vì muốn trúng nhiều thì phải bắn nhiều.</p></div>
+</div>
+</section>
+
+<section class="chapter" id="ch4" data-toc="Tư duy khả thể: Con ong nghệ không đọc sách khí động học" data-en="Explore Possibility Thinking" data-num="4">
+  <div class="ch-head">
+    <div class="lbl">Phần II · Chương 4</div>
+    <h2>Tư duy khả thể</h2>
+    <div class="ent">Explore Possibility Thinking · sách gốc: Chương 6</div>
+    <div class="esub"><i>Con ong nghệ không đọc sách khí động học</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Có một giai thoại đã đi vòng quanh thế giới suốt gần một thế kỷ, được in trên áp phích văn phòng, được kể trong các buổi hội thảo, được các diễn giả nói với giọng xúc động: theo tính toán của các nhà khoa học, con ong nghệ lẽ ra không thể bay. Thân nó quá nặng, cánh nó quá nhỏ, mọi công thức khí động học đều nói rằng nó phải rơi. Nhưng con ong nghệ không biết điều đó, nên nó cứ bay.</p>
+<p>Giai thoại ấy, như ta sẽ thấy ở cuối chương, không hoàn toàn đúng. Nhưng nó sống dai vì nó chạm vào một điều có thật trong lòng người: ta biết, đâu đó trong mình, rằng rất nhiều lần ta không làm được một việc chỉ vì đã có ai đó chứng minh rằng nó không làm được. Con ong nghệ của giai thoại không giỏi hơn ai. Nó chỉ không đọc bản chứng minh.</p>
+<p>John C. Maxwell gọi điều ấy là tư duy khả thể: tin rằng có lời giải, rồi đi tìm nó, kể cả khi người xung quanh nói rằng không thể. Ông mở chương bằng câu chuyện của George Lucas. Giữa những năm 1970, Lucas muốn làm một bộ phim khoa học viễn tưởng với những trận chiến giữa các phi thuyền mà chưa xưởng phim nào ở Hollywood làm nổi. Người trong nghề bảo những cảnh ấy chưa từng làm được và không thể làm được. Lucas lập riêng một công ty nhỏ trong một nhà kho ở California để tự làm, đặt tên là Industrial Light and Magic. Bộ phim ấy là <i>Chiến tranh giữa các vì sao</i>. Và Maxwell kể tiếp: công ty sinh ra để làm điều không thể ấy về sau trở thành nguồn nuôi những dự án khác của Lucas, và qua nó, trong hai thập niên, Lucas gần như định nghĩa lại điện ảnh.</p>
+<p>Nhưng chi tiết đáng nhớ nhất lại nằm ở cuối chương, gần như một lời thú tội. Lucas nói ông không phải người lạc quan bẩm sinh. Ông nói mình rất hay hoài nghi, và lạc quan là tấm khiên ông tự chọn để chống lại chính sự hoài nghi ấy. Tư duy khả thể, vậy là, không phải một tính khí trời cho. Nó là một lựa chọn, có khi là lựa chọn khó nhọc của một người vốn chẳng tin vào điều gì dễ dàng.</p>
+<div class="orn ess-orn">❦</div>
+<p>Vì sao nên chọn như thế? Maxwell đưa ra những lẽ mà nếu nghĩ kỹ thì không phải lời động viên, mà là những nhận xét gần như cơ học về cách niềm tin vận hành. Người tin rằng mình làm được một việc khó, và làm được, sẽ thấy nhiều cánh cửa khác mở ra, như ILM đã mở ra cho Lucas. Người nghĩ lớn thu hút những người lớn và những cơ hội lớn, vì không ai muốn góp sức vào một con thuyền mà thuyền trưởng đã tin là sẽ chìm. Niềm tin cũng lây sang người khác: đứng cạnh một người tin vào lời giải, ta tự nhiên tự tin hơn và dám nghĩ xa hơn. Giáo sư David Schwartz gọi những người nghĩ lớn là chuyên gia tạo ra những bức tranh tích cực, hướng về phía trước, trong đầu mình và trong đầu người khác. Ước mơ, dưới tay họ, lớn từ cỡ một gò đất thành cỡ một ngọn núi.</p>
+<p>Maxwell kể một chuyện về một hãng xe hơi trong những năm 1970, khi giá dầu tăng vọt và luật buộc xe phải tiết kiệm nhiên liệu hơn. Một nhóm kỹ sư dày dạn được giao cắt bớt thật nhiều trọng lượng của xe. Họ kết luận không làm được: quá tốn kém, không an toàn. Hãng giao bài toán cho một nhóm kỹ sư ít kinh nghiệm hơn. Nhóm này cắt được hàng trăm cân Anh khỏi mỗi chiếc xe. Họ làm được, theo Maxwell, vì họ nghĩ là làm được. Câu chuyện không cho biết tên hãng hay năm tháng, và ta nên đọc nó như một ngụ ngôn. Nhưng ngụ ngôn ấy chỉ ra một điều mà ai từng làm việc trong tổ chức đều thấy: kinh nghiệm vừa là tài sản, vừa là bản chứng minh rằng con ong không bay được.</p>
+<p>Niềm tin còn cho ta năng lượng, vì chẳng ai hăng hái lao vào một trận đấu mình chắc chắn thua. Và nó giữ ta khỏi bỏ cuộc. Maxwell kể chuyện thị trưởng New York Rudy Giuliani sau ngày 11 tháng 9 năm 2001. Mười sáu tiếng sau khi máy bay lao vào hai tòa tháp, khi về tới căn hộ gần sáng, ông không ngủ mà mở cuốn tiểu sử Churchill của Roy Jenkins, đọc những chương về Thế chiến thứ hai, để xem Churchill đã giữ tinh thần người London ra sao trong những trận bom năm 1940. Rồi ông làm điều tương tự cho người New York. Khi mặt đất sụp dưới chân, người ta đi tìm một người khác từng đứng vững trên mặt đất sụp.</p>
+<div class="orn ess-orn">❦</div>
+<p>Nếu tư duy khả thể là một lựa chọn, thì nó cũng là một kỹ năng tập được. Maxwell chỉ ra vài cách, và cách đầu tiên nghe như một lời đùa. Nhà tâm lý thể thao Bob Rotella nói ta không cần phải nghĩ tích cực, chỉ cần loại bỏ mọi ý nghĩ tiêu cực, phần còn lại sẽ ổn. Khi bắt đầu liệt kê mọi lý do khiến việc này không thể thành, hãy tự bảo mình đừng đi tiếp con đường ấy, và hỏi một câu khác: điều gì đúng ở đây? Nếu sự bi quan đã thành phản xạ, hãy nhờ một người gần gũi nhắc mỗi khi nó bật ra. Phản xạ không bị đánh bại bằng ý chí. Nó bị đánh bại bằng một người khác đứng canh.</p>
+<p>Cách thứ hai nghe táo bạo hơn: tránh xa những "chuyên gia". Theo Maxwell, những người tự xưng là chuyên gia đã bắn hạ nhiều giấc mơ hơn bất kỳ ai. Nhà tiên phong tên lửa Wernher von Braun, người hiểu rõ hơn ai hết những giới hạn của vật lý, nói ông đã học cách dùng chữ "không thể" một cách cực kỳ thận trọng. Đây là lời khuyên cần đọc kỹ, và ta sẽ trở lại nó ở cuối chương.</p>
+<p>Cách thứ ba là câu chuyện hay nhất trong chương, do Don Soderquist, người từng là phó chủ tịch của Walmart, kể lại. Ông đi cùng Sam Walton vào cửa hàng của một đối thủ ở thành phố Huntsville, bang Alabama. Đó là cửa hàng tệ nhất ông từng thấy: vắng khách, lối đi bừa bộn, kệ hàng trống, bẩn thỉu. Ra ngoài, Walton hỏi ông nghĩ gì. Soderquist kể một tràng chê. Walton hỏi lại: anh có thấy cái giá treo vớ da không? Đó là cái giá đẹp nhất ông từng thấy; ông đã lật nó lên, chép tên nhà sản xuất để đặt cho Walmart. Rồi ông hỏi tiếp: anh có thấy quầy mỹ phẩm dành cho phụ nữ da màu không? Walmart chỉ có vài bộ, còn cửa hàng này có cả một dãy dài; ông đã chép tên nhà phân phối. Soderquist nói đó là bài học ông không bao giờ quên. Hai người cùng bước qua một cửa hàng. Một người thấy mười lý do nó thất bại. Người kia thấy hai lý do mình có thể khá hơn.</p>
+<p>Những cách còn lại Maxwell nói gọn hơn, nhưng chúng cùng một hướng. Hãy mơ lớn hơn một cỡ, vì phần đông chúng ta mơ quá nhỏ; đặt mục tiêu vượt quá chỗ mình thấy thoải mái một nấc, và ta sẽ bị buộc phải lớn lên. Hãy chất vấn hiện trạng, vì ai cũng muốn đời mình khá hơn nhưng ai cũng muốn được yên ổn, mà không ai vừa tiến bộ vừa giữ nguyên được. Và hãy tìm cảm hứng ở những người đã làm được việc lớn, nghiên cứu họ như học trò nghiên cứu thầy. Maxwell khép lại bằng câu của George Bernard Shaw mà Robert Kennedy làm cho nổi tiếng: có người nhìn sự vật như nó đang là và hỏi tại sao; tôi mơ những điều chưa từng có và hỏi tại sao không.</p>
+<div class="orn ess-orn">❦</div>
+<p>Có một bài tập nhỏ rút từ câu chuyện của Walton. Hãy nghĩ tới một người, một nơi, hay một đối thủ mà ta hay chê. Quay lại đó, bằng chân hoặc bằng trí nhớ, với đúng một nhiệm vụ: tìm ra ba điều họ làm tốt hơn mình, và cấm chê. Rồi mỗi khi sắp buột miệng nói "không được đâu", thử đổi câu ấy thành một câu hỏi: điều gì phải đúng thì việc này mới thành? Viết các điều kiện ra. Có thể nó vẫn không thành. Nhưng ta sẽ biết chính xác nó vướng ở đâu, và thiếu cái gì, thay vì chỉ biết rằng nó "không thể".</p>
+<p>Câu hỏi Maxwell để lại cuối chương là ta có dám thả cho sự hăng hái của tư duy khả thể tìm lời giải, kể cả cho những tình huống tưởng như vô vọng hay không. Có lẽ nên hỏi thêm một câu riêng tư hơn: có việc gì ta đã gác lại nhiều năm, chỉ vì ai đó từng bảo "không được đâu"? Và người ấy có thật hiểu việc ta định làm, hay chỉ hiểu vì sao nó khó?</p>
+<p>Con ong nghệ không cần ai cho phép mới bay. Nhưng nó cũng không nhảy từ vách đá. Hai điều ấy, như ta sắp thấy, phải đi cùng nhau.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Giai thoại con ong nghệ "không thể bay" là một hiểu lầm. Nó bắt nguồn từ một phép tính nhanh của các kỹ sư những năm 1930, khi họ áp công thức cánh máy bay cố định vào cánh côn trùng. Các nhà sinh học về sau giải thích rõ: con ong vỗ cánh rất nhanh và tạo ra những xoáy khí mà cánh máy bay không có. Con ong bay được vì vật lý, chứ không phải bất chấp vật lý. Còn niềm tin vào khả năng của mình thì có giá trị thật: Albert Bandura (1977) và rất nhiều nghiên cứu sau đó cho thấy người tin mình làm được một việc cụ thể sẽ cố gắng hơn và bền bỉ hơn. Nhưng Gabriele Oettingen (2014) chỉ ra rằng chỉ mơ tưởng tích cực lại làm người ta bớt nỗ lực; cách hiệu quả hơn là hình dung điều mình muốn, rồi hình dung ngay trở ngại lớn nhất, rồi lập kế hoạch vượt nó. Và lời khuyên "tránh xa chuyên gia" rất nguy hiểm nếu hiểu theo nghĩa đen: chuyên gia hay đoán sai điều sẽ xảy ra, nhưng thường nói đúng điều gì là không an toàn, như một cây cầu, một loại thuốc, hay một khoản đầu tư hứa lãi quá cao.</p></div>
+</div>
+</section>
+
+<div class="part-head" id="phan-3" data-toc="Phần III · Bám đất và tính đường">
+  <div class="lbl">PHẦN III</div>
+  <h2>Bám đất và tính đường</h2>
+  <div class="en" style="color:#f2dccb">Reality · Strategy · Bottom Line</div>
+  <p>Ba kiểu tư duy đưa ý tưởng từ trên mây xuống mặt đất: nhìn thẳng vào sự thật, vạch con đường đi, và giữ mắt vào cái đích cuối cùng. Thiếu ba thứ này, sáng tạo và niềm tin của Phần II chỉ còn là mơ.</p>
+</div>
+
+<section class="chapter" id="ch5" data-toc="Tư duy thực tế: Hải đồ không vẽ theo ước mơ" data-en="Employ Realistic Thinking" data-num="5">
+  <div class="ch-head">
+    <div class="lbl">Phần III · Chương 5</div>
+    <h2>Tư duy thực tế</h2>
+    <div class="ent">Employ Realistic Thinking · sách gốc: Chương 4</div>
+    <div class="esub"><i>Hải đồ không vẽ theo ước mơ</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Năm 1965, viên phi công hải quân Mỹ James Stockdale bị bắn rơi và bị giam gần tám năm trong nhà tù Hỏa Lò ở Hà Nội. Nhiều năm sau, nhà nghiên cứu quản trị Jim Collins ngồi với ông để viết cuốn <i>Từ tốt đến vĩ đại</i>, và hỏi một câu đơn giản: những ai đã không trụ được? Câu trả lời làm Collins sững người. Những người lạc quan, Stockdale nói. Họ tin rằng Giáng sinh này sẽ được về. Giáng sinh qua đi. Rồi họ tin Phục sinh. Phục sinh qua đi. Rồi lễ Tạ ơn, rồi lại Giáng sinh. Và họ gục, không vì roi vọt, mà vì niềm hy vọng cứ hẹn rồi lỡ hẹn.</p>
+<p>Những người trụ được, theo Stockdale, giữ hai thứ cùng lúc, hai thứ tưởng như không thể đứng chung: một niềm tin không lay chuyển rằng cuối cùng mình sẽ vượt qua, và một kỷ luật nhìn thẳng vào những sự thật tàn nhẫn nhất của hiện tại. Collins gọi đó là nghịch lý Stockdale. Người đi biển gọi đó là cách đọc hải đồ: con tàu có thể đi tới bất cứ bến nào, nhưng tấm hải đồ chỉ vẽ đá ngầm ở đúng chỗ đá ngầm nằm, chứ không vẽ theo nơi thuyền trưởng mong nó nằm.</p>
+<div class="orn ess-orn">❦</div>
+<p>John C. Maxwell mở chương về tư duy thực tế bằng lời của Max De Pree, người từng đứng đầu hãng nội thất Herman Miller: trách nhiệm đầu tiên của người lãnh đạo là định nghĩa thực tại. Rồi ông làm một việc hiếm thấy ở các diễn giả: ông thú nhận mình từng sợ chương này. Thời trẻ, ông tránh nghĩ thực tế vì sợ nó làm tắt ngọn lửa sáng tạo. Ông kể mình đi qua từng chặng: lúc đầu không nghĩ thực tế chút nào; rồi thỉnh thoảng có nghĩ nhưng thấy nó tiêu cực và đẩy việc ấy cho người khác; rồi bị buộc phải nghĩ thực tế để giải quyết rắc rối và học từ sai lầm; và cuối cùng mới chọn nghĩ thực tế từ trước khi rắc rối xảy đến, biến nó thành một phần đều đặn của đời mình. Lời thú nhận ấy có giá trị hơn mọi lời khuyên trong chương. Nó cho thấy nhìn thẳng vào sự thật không phải một năng khiếu, mà là một thói quen mà ngay cả người lạc quan bẩm sinh cũng phải tập.</p>
+<p>Định nghĩa của ông ngắn gọn đến mức dễ bị bỏ qua: thực tại là khoảng cách giữa điều ta hy vọng và điều đang là. Không phải điều tồi tệ, không phải điều đáng sợ, chỉ là khoảng cách. Và nghĩ thực tế, theo cách hiểu ấy, là đo khoảng cách ấy cho đúng, như người hoa tiêu đo độ sâu trước khi cho tàu vào luồng.</p>
+<p>Từ định nghĩa ấy, những lợi ích mà Maxwell kể ra nối vào nhau rất tự nhiên. Người thấy rõ khoảng cách thì giảm được rủi ro, vì mọi hành động đều có hệ quả, và chỉ ai thấy trước hệ quả mới chuẩn bị được cho nó. Họ có được mục tiêu và kế hoạch. Maxwell kể ông từng gặp những người kinh doanh rất tích cực, tràn đầy hy vọng vào công việc của mình, và ông nói với họ một tin buồn mà sau này thành câu nổi tiếng nhất chương: hy vọng không phải là chiến lược. Người nghĩ thực tế còn phân biệt được số ít quyết định thật sự quan trọng, gắn với mục đích, với vô số quyết định chỉ cần làm cho xong.</p>
+<p>Nhìn thẳng vào khoảng cách cũng là chất xúc tác cho thay đổi, vì người chỉ trông vào hy vọng hiếm khi thấy cần đổi gì, khi mà thành bại đều nằm trong tay may rủi. Nó cho người ta cảm giác an toàn: ai đã nghĩ qua kịch bản tệ nhất và có sẵn phương án dự phòng thì vững hơn hẳn. Maxwell nói thất vọng là khoảng cách giữa kỳ vọng và thực tại, và nghĩ thực tế chính là thu hẹp khoảng cách ấy trước khi nó kịp làm ta đau. Nó đem lại uy tín, vì người lãnh đạo lúc nào cũng bị bất ngờ bởi những điều bất ngờ thì sớm muộn sẽ mất lòng tin của người theo. Trước khi nói về tầm nhìn, người lãnh đạo giỏi tự hỏi: điều này có làm được không, giấc mơ này có chỗ cho mọi người hay chỉ cho vài người, và tôi đã chỉ ra những gì khiến nó khó thành chưa?</p>
+<p>Và nó đặt nền móng cho mọi điều khác. Maxwell dẫn Edison: giá trị của một ý tưởng nằm ở việc dùng nó. Không ai xây được nhà lơ lửng giữa trời. Nghĩ thực tế gỡ bỏ những chữ "giá mà" để ý tưởng trở nên dùng được. Ông còn có một nhận xét đẹp: nếu sáng tạo là điều ta làm khi không sợ thất bại, thì thực tế là cách ta đứng vững khi thất bại thật sự xảy ra. Có một điểm tựa giữa bất định khiến người ta bình tĩnh hơn. Và cuối cùng, chính sự thực tế lại là thứ đưa giấc mơ vào đời. Nhà văn John Galsworthy nhận xét rằng chủ nghĩa lý tưởng tăng tỷ lệ thuận với khoảng cách giữa ta và vấn đề. Đứng càng xa, ta càng mơ đẹp. Muốn giải được vấn đề, phải đến đủ gần để thấy nó xấu xí ra sao.</p>
+<div class="orn ess-orn">❦</div>
+<p>Làm sao để tập? Maxwell kể năm cách ông tự rèn, và chúng đi từ thái độ đến kỹ thuật. Trước hết là học cách yêu sự thật, kể cả khi nó làm ta giận. Tổng thống Harry Truman nói ông chưa bao giờ mắng ai cả, ông chỉ nói sự thật và người ta tưởng đó là bị mắng. Con người có xu hướng phóng đại thành công và giảm nhẹ thất bại. Nhà báo Ted Koppel nói sự thật ở dạng tinh khiết nhất không phải một cái vỗ vai lịch sự, mà là một lời trách móc gào lên. Maxwell tóm lại: sự thật sẽ giải phóng bạn, nhưng trước hết nó sẽ làm bạn nổi giận.</p>
+<p>Rồi là làm bài tập ở nhà: thu thập dữ kiện trước khi kết luận. Chester Bowles khuyên gạt định kiến sang một bên, gom mọi dữ kiện, chọn quyết định trung thực nhất, rồi giữ lấy nó. Lập luận chặt chẽ đến đâu mà đứng trên dữ liệu sai thì cũng đổ. Maxwell thêm một ý mà người ham độc đáo nên nghe: hãy xem người khác đã làm gì trong tình huống tương tự, vì suy nghĩ không cần phải nguyên bản, chỉ cần đúng.</p>
+<p>Rồi là cân lợi hại. Bên nào nhiều điểm cộng hơn chưa chắc đã thắng, vì các điểm không nặng như nhau. Giá trị của việc liệt kê là nó buộc ta đào sâu vào dữ kiện, nhìn từ nhiều phía, và tính đủ cái giá phải trả.</p>
+<p>Cách thứ tư là trái tim của chương: hình dung kịch bản tệ nhất. Nếu doanh số không đạt thì sao? Nếu doanh thu chạm đáy, không phải cái đáy của người lạc quan mà cái đáy thật, thì sao? Nếu khách không trả tiền, nếu người giỏi nhất trong nhóm đổ bệnh, nếu không ai đến? Maxwell nói rõ mục đích không phải để bi quan, mà để sẵn sàng. Người thủy thủ hỏi bão sẽ đến từ hướng nào không phải vì ghét biển, mà vì muốn về nhà.</p>
+<p>Và cuối cùng là khớp suy nghĩ với nguồn lực. Khi đã liệt kê được cái lợi, cái hại và kịch bản tệ nhất, khoảng cách giữa điều mình muốn và điều mình có sẽ hiện ra rõ ràng. Nguồn lực tồn tại để lấp khoảng cách ấy. Nếu không có nguồn lực nào lấp được, thì kế hoạch cần sửa, chứ không phải lòng quyết tâm.</p>
+<p>Maxwell khép chương bằng một điều ông tận mắt thấy. Tháng Hai năm 2002, năm tháng sau ngày 11 tháng 9, ông dự trận chung kết bóng bầu dục Super Bowl ở New Orleans. Lần đầu tiên, trận đấu được xếp vào hàng sự kiện an ninh đặc biệt cấp quốc gia. Hàng trăm nhân viên mật vụ, đường phố bị chặn, một xa lộ bị đóng, máy bay bị cấm bay trên sân. Khán giả được khuyên đến sớm năm tiếng. Hàng rào cao hơn hai mét vây quanh, có xạ thủ trên mái nhà, có khám người và máy dò kim loại, có kế hoạch sơ tán đã diễn tập. Ông nói mình không hề thấy lo. Đó là điều xảy ra khi những người có trách nhiệm coi trọng sự thực tế.</p>
+<div class="orn ess-orn">❦</div>
+<p>Có một bài tập rút thẳng từ chương này, gọi là khám nghiệm trước khi chết. Trước một kế hoạch lớn, hãy tưởng tượng một năm sau nó đã thất bại thảm hại, rồi viết ra mọi lý do có thể đã dẫn đến thất bại ấy. Chọn ba lý do khả dĩ nhất, và thêm vào kế hoạch một bước phòng ngừa cho mỗi lý do. Rồi vẽ hai cột: điều tôi hy vọng, và điều đang là, bằng con số nếu được: tiền, thời gian, người, kỹ năng. Kẻ một mũi tên giữa hai cột và ghi lên đó: nguồn lực nào lấp được khoảng cách này?</p>
+<p>Câu hỏi Maxwell để lại là ta có đang xây một nền móng tinh thần vững chắc trên thực tại hay không. Có lẽ nên hỏi cụ thể hơn: trong kế hoạch lớn nhất của mình lúc này, ta đã trả lời bằng giấy trắng mực đen câu hỏi "nếu điều tệ nhất xảy ra thì sao" chưa? Và ai là người thường nói thẳng với ta những sự thật khó nghe, lần cuối ta cảm ơn họ là khi nào?</p>
+<p>Stockdale không trụ được tám năm vì ông bi quan, cũng không vì ông lạc quan. Ông trụ được vì ông đọc hải đồ đúng như nó vẽ, và vẫn tin vào bến.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Lời khuyên lường trước điều xấu được khoa học ủng hộ mạnh. Roger Buehler, Dale Griffin và Michael Ross (1994) mô tả "ngụy biện lập kế hoạch": ta luôn đánh giá thấp thời gian và chi phí để làm xong việc của chính mình, kể cả khi biết lần trước mình đã sai. Kỹ thuật khám nghiệm trước khi chết do nhà tâm lý Gary Klein đề xuất (2007) được dùng rộng rãi để chống lại sự lạc quan quá đà của cả nhóm. Nhưng Shelley Taylor và Jonathon Brown (1988) cũng cho thấy người khỏe mạnh về tinh thần thường thấy mình tốt hơn thực tế một chút, và chút ảo tưởng ấy giúp họ giữ tinh thần. Kịch bản tệ nhất nên là một bài tập có giờ bắt đầu và giờ kết thúc, không phải một trạng thái thường trực. Về trận Super Bowl, cũng nên nhớ rằng cảm thấy an toàn và thật sự an toàn là hai chuyện khác nhau; chuyên gia an ninh Bruce Schneier gọi những biện pháp chỉ làm người ta yên tâm mà không làm họ an toàn hơn là "sân khấu an ninh".</p></div>
+</div>
+</section>
+
+<section class="chapter" id="ch6" data-toc="Tư duy chiến lược: Mảnh giấy trong túi áo vị tướng" data-en="Utilize Strategic Thinking" data-num="6">
+  <div class="ch-head">
+    <div class="lbl">Phần III · Chương 6</div>
+    <h2>Tư duy chiến lược</h2>
+    <div class="ent">Utilize Strategic Thinking · sách gốc: Chương 5</div>
+    <div class="esub"><i>Mảnh giấy trong túi áo vị tướng</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Ngày 5 tháng 6 năm 1944, ít giờ trước khi quân Đồng minh đổ bộ lên các bãi biển Normandy, tướng Dwight Eisenhower ngồi xuống viết một mảnh giấy ngắn. Đó là lời tuyên bố ông sẽ đọc nếu cuộc đổ bộ thất bại: quân đã rút, quyết định tấn công là của ông, dựa trên những thông tin tốt nhất có được, và nếu có ai phải chịu trách nhiệm cho sai lầm thì người ấy là ông, chỉ một mình ông. Ông gấp mảnh giấy bỏ vào túi áo, ghi nhầm ngày thành tháng Bảy vì quá mệt. May mắn thay, ông không bao giờ phải dùng đến nó. Nhiều năm sau, ông nói một câu được trích dẫn khắp nơi: kế hoạch thì vô giá trị, nhưng việc lập kế hoạch thì là tất cả.</p>
+<p>Câu nói nghe như một nghịch lý của nhà binh, nhưng mảnh giấy trong túi áo đã giải thích nó. Không kế hoạch nào của cuộc đổ bộ ấy diễn ra đúng như trên bản đồ. Gió đổi, thủy triều lệch, lính nhảy dù rơi sai chỗ. Nhưng người đã nghĩ qua mọi nhánh rẽ, kể cả nhánh tồi tệ nhất, thì không bị nhánh nào làm cho tê liệt. Ông đã đi qua thất bại trong đầu trước khi bước vào thử thách ngoài đời.</p>
+<div class="orn ess-orn">❦</div>
+<p>John C. Maxwell mở chương về tư duy chiến lược bằng một câu không rõ của ai, nhưng ai nghe cũng thấy nhột: phần đông chúng ta dành thời gian lên kế hoạch cho kỳ nghỉ hè nhiều hơn là cho cả cuộc đời. Rồi ông nhắc rằng chiến lược không phải đặc sản của những vị tướng như Hannibal vượt dãy Alps hay của giới kinh doanh. Nó có ích cho mọi phần của đời sống.</p>
+<p>Ông kể cách chính mình làm. Phần đông người ta lên kế hoạch từng ngày: sáng dậy viết vài dòng việc cần làm rồi lao vào, có người chẳng viết cả dòng ấy. Ít người hơn lên kế hoạch từng tuần, và thường làm được nhiều hơn. Maxwell đi xa hơn: đầu mỗi tháng, ông dành nửa ngày để xếp lịch cho bốn mươi ngày tới, không phải ba mươi, để tháng sau không bao giờ đánh úp được ông. Ông xếp chuyến đi và thời gian cho gia đình trước, rồi đến các dự án và bài nói, rồi chặn giờ để nghĩ, viết, làm việc và gặp người; ông xếp cả giờ vui chơi, đi xem kịch, xem bóng, đánh golf; và chừa vài khoảng trống nhỏ cho điều bất ngờ. Xếp xong, ông có thể nói gần như từng giờ mình sẽ làm gì trong mấy tuần tới.</p>
+<p>Người đọc có thể mỉm cười trước sự tỉ mỉ ấy, nhưng Maxwell không lên kế hoạch vì thích ngăn nắp. Ông lên kế hoạch vì những gì nó làm cho ông. Kế hoạch làm cho việc khó trở nên đơn giản; Cervantes viết rằng chuẩn bị sẵn sàng là đã thắng một nửa. Ông còn nói về hệ thống, thứ mà ông định nghĩa rất gọn: một hệ thống đơn giản là một chiến lược tốt được lặp lại. Giới diễn giả biết tiếng ông vì hệ thống lưu trích dẫn, câu chuyện và bài báo theo chủ đề; khi cần minh họa một ý, ông chỉ việc mở đúng ngăn.</p>
+<p>Kế hoạch cũng buộc ta đặt đúng câu hỏi. Maxwell dẫn sáu câu hỏi của người bạn Bobb Biehl, tác giả cuốn <i>Masterplanning</i>, và chúng đáng chép ra: hướng đi, tức là làm gì tiếp theo và vì sao; tổ chức, tức là ai chịu trách nhiệm việc gì, ai báo cáo cho ai, người có đặt đúng chỗ không; tiền, tức là thu chi dự kiến ra sao, có kham nổi không; theo dõi, tức là có đang đi đúng đích không; đánh giá tổng thể, tức là chất lượng có đạt yêu cầu không; và tinh chỉnh, tức là làm sao hiệu quả hơn, gần lý tưởng hơn.</p>
+<p>Kế hoạch tốt còn buộc ta may đo. Tướng George Patton nói những vị tướng thành công lập kế hoạch cho vừa với hoàn cảnh, chứ không cố tạo ra hoàn cảnh cho vừa với kế hoạch. Không có chiến lược nào mặc vừa cho mọi người; lối nghĩ đại khái là kẻ thù của thành tựu. Kế hoạch chuẩn bị cho ngày mai bất định, như một cây cầu bắc từ chỗ ta đứng tới chỗ ta muốn đến; nhà văn Mary Webb gọi việc ấy là thắng yên cương cho giấc mơ trước khi cưỡi nó. Kế hoạch thu hẹp biên độ sai, như người đánh golf: lệch vài độ khi vung gậy, quả bóng rơi cách lỗ cả trăm mét. Và kế hoạch cho ta ảnh hưởng. Maxwell kể một câu đùa: một giám đốc khoe công ty có kế hoạch ngắn hạn và kế hoạch dài hạn; kế hoạch ngắn hạn là sống sót đủ lâu để tới được kế hoạch dài hạn. Người có kế hoạch là người nắm quyền dẫn dắt: nhân viên muốn theo ông chủ có kế hoạch kinh doanh tốt, tình nguyện viên muốn theo người có kế hoạch rõ, trẻ con muốn đi cùng người lớn đã lo chu đáo cho kỳ nghỉ hè.</p>
+<div class="orn ess-orn">❦</div>
+<p>Từ những lợi ích ấy, Maxwell đưa ra con đường bảy bước, và ta có thể hình dung chúng như bảy nhịp của một cây cầu. Nhịp đầu tiên là chia nhỏ vấn đề. Henry Ford tạo ra dây chuyền lắp ráp bằng cách chia việc theo chức năng, và nói rằng không có việc gì đặc biệt khó nếu ta chia nó thành những việc nhỏ. Chia theo chức năng, theo thời gian, theo trách nhiệm, theo mục đích, cách nào cũng được, miễn là chia. Trong một triệu người chỉ có một người ôm trọn mọi thứ trong đầu được.</p>
+<p>Nhịp thứ hai là hỏi vì sao trước khi hỏi làm thế nào. Eugene Grace, người đứng đầu hãng thép Bethlehem, nói hàng nghìn kỹ sư có thể thiết kế cầu, tính lực, vẽ máy; nhưng kỹ sư vĩ đại là người biết cây cầu có nên được xây hay không, xây ở đâu, và khi nào. Hỏi vì sao giúp ta thấy hết tầm của cơ hội. Nhảy vào "làm thế nào" quá sớm thì có khi xây rất giỏi một cây cầu không dẫn tới đâu cả.</p>
+<p>Nhịp thứ ba là tìm ra vấn đề thật. Quá nhiều người vội tìm lời giải rồi giải nhầm bài. Hãy đặt câu hỏi thăm dò, chất vấn mọi giả định, tiếp tục thu thập thông tin ngay cả khi tưởng đã tìm ra vấn đề, và hỏi: còn điều gì khác có thể là vấn đề thật? Trên hết, gạt lịch trình riêng của mình sang một bên, vì không gì làm mờ phán đoán bằng nó. Khi đã tìm đúng vấn đề, lời giải thường đơn giản.</p>
+<p>Nhịp thứ tư là rà lại nguồn lực: thời gian, tiền, vật tư, tài sản, nợ nần, những ai trong nhóm có thể tạo khác biệt. Chiến lược bỏ qua nguồn lực là chiến lược đã thua từ trên giấy. Nhịp thứ năm là lập kế hoạch, bắt đầu từ điều hiển nhiên, vì ai cũng thấy điều hiển nhiên, nên bắt đầu từ đó tạo được đồng thuận và đà đi xa hơn. Con đường dẫn tới điều phức tạp được xây trên những điều cơ bản.</p>
+<p>Nhịp thứ sáu là đặt đúng người vào đúng chỗ, và Maxwell nói về nó bằng một chuỗi câu như tục ngữ: người sai đem đến rắc rối thay vì tiềm năng; chỗ sai đem đến bực bội thay vì thỏa mãn; kế hoạch sai đem đến đau lòng thay vì trưởng thành. Đúng cả ba thì mọi thứ khớp vào nhau. Và nhịp cuối cùng là lặp lại quy trình mãi mãi. Người bạn Olan Hendrix của ông nói tư duy chiến lược giống như tắm rửa: phải làm đi làm lại. Thane Yost thêm một câu đáng treo trong phòng thay đồ của mọi đội bóng: ý chí chiến thắng chẳng đáng gì nếu không có ý chí chuẩn bị.</p>
+<p>Maxwell khép chương bằng một bài báo ông đọc trong lúc viết sách, và câu chuyện ấy cho thấy chiến lược có thể đi xa đến đâu. Hàng triệu người Do Thái ở Mỹ đọc nghi thức lễ Vượt Qua từ một cuốn sách nhỏ gọi là Haggadah, do hãng cà phê Maxwell House phát hành, đã hơn bảy mươi năm. Nó bắt đầu như một chiến lược tiếp thị. Khoảng năm 1923, chuyên gia tiếp thị Joseph Jacobs khuyên hãng nhờ một giáo sĩ chứng nhận cà phê của họ hợp chuẩn kosher cho dịp lễ, để vẫn bán được trong tuần Vượt Qua. Rồi ông gợi ý tặng kèm cuốn Haggadah. Từ đó cuốn sách thành truyền thống của nhiều gia đình, và hãng vẫn bán được cà phê mỗi mùa lễ. Một cây cầu bắc cho chuyện buôn bán, rồi trở thành một phần của ký ức cả một cộng đồng.</p>
+<div class="orn ess-orn">❦</div>
+<p>Chương này để lại một bài tập dễ hiểu mà khó làm. Hãy chọn một mục tiêu đang làm ta ngợp, và viết ra ba dòng: vì sao tôi muốn điều này, trong một câu; vấn đề thật là gì, không phải triệu chứng; và ba phần nhỏ nhất mà mục tiêu có thể chia ra. Với mỗi phần nhỏ, viết một câu theo mẫu: nếu gặp tình huống ấy, thì tôi sẽ làm việc này. Và thử phương pháp của Maxwell ở quy mô nhỏ hơn: cuối tuần này dành ba mươi phút xếp lịch cho mười bốn ngày tới, đặt gia đình và sức khỏe vào trước, rồi việc lớn nhất, rồi hai khoảng để nghĩ, rồi một điều vui, và chừa vài khoảng trống.</p>
+<p>Câu hỏi Maxwell để lại là ta có đang thực hiện những kế hoạch chiến lược cho mình phương hướng hôm nay và mở rộng tiềm năng ngày mai hay không. Có lẽ câu hỏi thẳng hơn là câu hỏi ở đầu chương: năm nay ta đã dành bao nhiêu giờ cho kỳ nghỉ, và bao nhiêu giờ cho điều quan trọng nhất của đời mình?</p>
+<p>Eisenhower không bao giờ phải đọc mảnh giấy trong túi áo. Nhưng chính vì đã viết nó, ông bước vào ngày khó nhất đời mình mà không sợ.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Kế hoạch có thể trở thành nhà tù. Giáo sư Henry Mintzberg, trong cuốn <i>The Rise and Fall of Strategic Planning</i> (1994), cho thấy nhiều chiến lược thành công thật ra là chiến lược nảy sinh: chúng thành hình dần từ những gì người ta học được trong lúc làm, chứ không theo một bản kế hoạch soạn sẵn; kế hoạch quá chi tiết khiến tổ chức chậm thích nghi. Câu của Eisenhower nói cùng một điều: giá trị nằm ở việc đã nghĩ kỹ, không nằm ở tờ giấy. Phần chia nhỏ việc và lập câu "nếu… thì" lại có bằng chứng tốt: Peter Gollwitzer (1999) và nhiều phân tích sau đó cho thấy những dự định cụ thể dạng "nếu gặp tình huống X, tôi sẽ làm Y" làm tăng rõ khả năng người ta thật sự làm. Còn lịch bốn mươi ngày của Maxwell là lịch của một người có trợ lý lo hậu cần; với người làm ca, cha mẹ có con nhỏ, hay người làm nghề hay có việc đột xuất, một khung thô với vài khoảng trống lớn thường thực tế hơn.</p></div>
+</div>
+</section>
+
+<section class="chapter" id="ch7" data-toc="Tư duy kết quả cốt lõi: Con mắt con chim gỗ" data-en="Rely on Bottom-Line Thinking" data-num="7">
+  <div class="ch-head">
+    <div class="lbl">Phần III · Chương 7</div>
+    <h2>Tư duy kết quả cốt lõi</h2>
+    <div class="ent">Rely on Bottom-Line Thinking · sách gốc: Chương 11</div>
+    <div class="esub"><i>Con mắt con chim gỗ</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Trong sử thi Mahabharata của Ấn Độ có một cảnh mà trẻ con nhiều nước châu Á từng được nghe kể. Thầy Drona treo một con chim gỗ trên cành cây cao, gọi lần lượt từng học trò ra kéo cung, và trước khi cho bắn, hỏi mỗi người một câu: con thấy gì? Người thứ nhất thấy cây, thấy cành, thấy con chim, thấy cả thầy đứng bên. Thầy bảo hạ cung. Người thứ hai thấy cành và con chim. Hạ cung. Đến lượt Arjuna, cậu trả lời: con chỉ thấy con mắt của con chim. Thầy bảo: bắn. Mũi tên trúng đích.</p>
+<p>Người ta hay kể chuyện ấy như một bài học về tập trung. Nhưng nó còn nói một điều sâu hơn. Arjuna không chỉ nhìn chăm chú. Cậu biết rõ đâu là đích. Cả cái cây, cả con chim, cả người thầy đều có mặt trước mắt cậu, đều thật, đều đáng để ý trong một lúc khác. Nhưng ở khoảnh khắc ấy, chỉ một điểm duy nhất là điều phải trúng. Mọi thứ còn lại, dù đẹp đến đâu, chỉ là cảnh.</p>
+<div class="orn ess-orn">❦</div>
+<p>John C. Maxwell đặt chương này ở cuối cuốn sách gốc, như một lời nhắc rằng mọi kiểu tư duy khác rốt cuộc phải dẫn tới kết quả. Ông mượn một chữ của giới kế toán: dòng cuối cùng, dòng ghi lãi hay lỗ ở cuối bảng cân đối. Rồi ông nới rộng nó ra thành mục tiêu thật của bất cứ việc gì, điều ta thật sự muốn đạt được. Một gia đình, một hội nhóm, một nhà thờ, một câu lạc bộ đều có dòng cuối cùng của mình, và thường thì nó không đo bằng tiền. Ông hỏi một câu khiến người đọc phải dừng lại: bạn có đo sự thành công của gia đình mình bằng số tiền còn lại cuối tháng không?</p>
+<p>Câu chuyện ông chọn để kể là câu chuyện của Frances Hesselbein. Năm 1976, bà trở thành giám đốc điều hành toàn quốc của Hội Nữ Hướng đạo Mỹ. Bà chưa bao giờ định làm quản lý. Bà cùng chồng làm một xưởng phim quảng cáo nhỏ ở thị trấn Johnstown, bang Pennsylvania. Đầu những năm 1950, bà nhận dẫn một đội hướng đạo của nhà thờ "tạm thời", dù con duy nhất của bà là con trai; bà dẫn đội ấy chín năm. Khi bà nhận việc ở cấp toàn quốc, tổ chức đang đi xuống: phương hướng mơ hồ, thiếu nữ mất hứng thú, phụ nữ đi làm ngày càng nhiều nên khó tìm người tình nguyện.</p>
+<p>Bà bắt đầu bằng ba câu hỏi rất giản dị học được từ Peter Drucker: công việc của chúng ta là gì, khách hàng của chúng ta là ai, và khách hàng coi trọng điều gì? Câu trả lời trở thành dòng cuối cùng của cả tổ chức: giúp mỗi cô gái đạt tới tiềm năng cao nhất của chính mình. Mười bốn năm sau, khi bà rời đi, số thành viên là các cô gái da màu đã tăng gấp ba. Năm 1998, Tổng thống Bill Clinton trao cho bà Huân chương Tự do, và nói rằng bà đã chia sẻ công thức của mình với vô số tổ chức có dòng cuối cùng không đo bằng đô la, mà bằng những cuộc đời được thay đổi.</p>
+<div class="orn ess-orn">❦</div>
+<p>Biết rõ con mắt con chim đem lại gì? Maxwell trả lời bằng những điều mà người từng làm việc trong một tổ chức mơ hồ đều thấm. Nó cho sự rõ ràng. Ông hỏi đi chơi bowling khác đi làm ở chỗ nào: chơi bowling thì chỉ ba giây sau khi ném là biết mình làm tốt hay dở. Người ta mê thể thao một phần vì không phải chờ, không phải đoán. Biết dòng cuối cùng giúp đo kết quả nhanh hơn, và cho mọi việc nhỏ một thước đo chung. Nó giúp đánh giá mọi tình huống: Hesselbein đem mọi thứ ra soi dưới mục tiêu "tiềm năng cao nhất của mỗi cô gái", từ cơ cấu tổ chức, bà đổi từ hình kim tự tháp sang hình tròn, các nhóm xếp quanh một trục, đến từng loại huy hiệu các em có thể nhận.</p>
+<p>Nó giúp ra quyết định tốt nhất. Khi tổ chức đang khó, nhiều nhóm bên ngoài muốn tranh thủ các thành viên làm việc cho mục đích của họ. Dưới thời Hesselbein, nói "không" trở nên dễ, vì tổ chức biết dòng cuối cùng của mình. Nó nâng tinh thần, vì khi biết đích và nhắm vào đích thì khả năng thắng cao hơn, và không gì nâng tinh thần bằng chiến thắng. Nhưng Maxwell nhấn mạnh: ta chỉ bắn trúng được cái đích mà ta biết nó ở đâu. Và nó bảo đảm tương lai, vì những tổ chức bền lâu đều có người đứng đầu biết rõ dòng cuối cùng, rồi ra quyết định, phân bổ nguồn lực, tuyển người và dựng cơ cấu quanh nó.</p>
+<div class="orn ess-orn">❦</div>
+<p>Tìm ra con mắt con chim khó hơn ta tưởng, vì quanh nó luôn có cả một cái cây. Maxwell đưa ra năm bước, và bước đầu tiên là bước khó nhất: nhận diện dòng cuối cùng thật. Nó có thể lớn như sứ mệnh của cả một tổ chức hay nhỏ như điều ta muốn từ một dự án. Điều quan trọng là càng cụ thể càng tốt, vì một cái đích mơ hồ như "thành công" thì không ai nhắm được. Muốn tìm nó, phải gạt ra những gì mình thích, những cảm xúc làm mờ phán đoán, và những tính toán chính trị. Rồi hỏi: khi đã bỏ hết những thứ không quan trọng, tôi bắt buộc phải đạt được điều gì? Điều gì nhất định phải xảy ra? Điều gì là chấp nhận được?</p>
+<p>Bước thứ hai là biến nó thành trọng tâm thật, chứ không chỉ là khẩu hiệu treo tường. Ai cũng từng nói chuyện với một người mà ý định thật dường như khác với lời họ nói. Có khi đó là lừa dối, nhưng có khi họ không biết dòng cuối cùng của chính mình. Tổ chức cũng thế: sứ mệnh treo trên tường nói một đằng, mục tiêu thật nói một nẻo. Maxwell dẫn lời George W. Merck, người đứng đầu hãng dược Merck: thuốc là để chữa cho con người, không phải để kiếm lời; lợi nhuận sẽ theo sau, và nếu chúng tôi nhớ điều ấy thì lợi nhuận chưa bao giờ vắng mặt. Lợi nhuận phục vụ mục đích, chứ không tranh chỗ với mục đích. Nếu lợi nhuận là đích thật còn giúp người chỉ là phương tiện, thì tổ chức bị xé làm hai và làm dở cả hai.</p>
+<p>Bước thứ ba là lập kế hoạch để đạt nó. Maxwell nói rõ chỉ có một dòng cuối cùng, không phải hai hay ba. Kế hoạch thường là xác định những bộ phận then chốt phải vận hành tốt. Khi dòng cuối cùng của từng hoạt động đạt, dòng cuối cùng chung sẽ đạt. Nếu cộng các mục tiêu nhỏ mà không ra mục tiêu lớn, thì hoặc chiến lược sai, hoặc ta chưa tìm ra dòng cuối cùng thật. Bước thứ tư là cho mọi người cùng nhắm vào nó: mỗi thành viên phải biết đích lớn và vai trò của mình trong đó, biết dòng cuối cùng của mình góp vào dòng chung ra sao. Và bước thứ năm là giữ một hệ thống, theo dõi liên tục. Dave Sutherland, người từng điều hành một công ty của Maxwell, cho rằng nhiều tổ chức gặp rắc rối vì trộn hệ thống hoặc đổi qua đổi lại. Ông nói tư duy kết quả cốt lõi không làm một lần là xong, nó phải thành nếp sống; hồi trước, tối nào ông cũng gọi cho từng người trong đội bán hàng để hỏi đúng câu hỏi về kết quả mà họ biết chắc mình sẽ bị hỏi.</p>
+<div class="orn ess-orn">❦</div>
+<p>Chương này để lại một bài tập bắt chước Hesselbein. Hãy chọn một vai trò của mình, làm cha mẹ, làm quản lý, làm chủ một cửa hàng, làm thành viên một nhóm, và trả lời ba câu hỏi của Drucker theo lối đời thường: việc thật của tôi trong vai trò này là gì, tôi phục vụ ai, và họ coi trọng điều gì? Từ đó viết dòng cuối cùng của mình trong một câu không quá hai mươi chữ. Rồi lấy danh sách việc của tuần này, đánh dấu bên cạnh mỗi việc: góp thẳng vào dòng cuối cùng, cần nhưng gián tiếp, hay không liên quan. Nếu dấu thứ ba nhiều hơn dấu thứ nhất, hãy bỏ bớt một việc.</p>
+<p>Câu hỏi Maxwell để lại là ta có đang giữ mắt mình trên dòng cuối cùng để gặt trọn thành quả của việc suy nghĩ hay không. Có lẽ nên hỏi riêng tư hơn: nếu chỉ được viết một câu về dòng cuối cùng của gia đình mình, ta sẽ viết gì? Và người bạn đời của ta có viết giống như thế không?</p>
+<p>Arjuna bắn trúng vì cậu biết chính xác mình phải trúng điều gì. Phần lớn chúng ta trượt không phải vì tay run, mà vì chưa bao giờ hỏi mình đang nhắm vào đâu.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Hãy cẩn thận khi biến kết quả thành con số. Nhà kinh tế Charles Goodhart (1975) và nhà tâm lý Donald Campbell (1976) cùng chỉ ra một quy luật mà sau này được tóm lại thành câu: khi một thước đo trở thành mục tiêu, nó thôi là thước đo tốt. Ngân hàng Wells Fargo ở Mỹ là một ví dụ đắt giá: chỉ tiêu bán chéo sản phẩm cao đến mức nhân viên lặng lẽ mở hàng triệu tài khoản mà khách chưa từng yêu cầu; năm 2016 vụ việc vỡ lở, ngân hàng bị phạt nặng và mất lòng tin nhiều năm. Câu chuyện Hesselbein thành công chính vì bà chọn một dòng cuối cùng là một giá trị, tiềm năng của mỗi cô gái, rồi mới tìm cách đo nó. Còn câu "chỉ có một dòng cuối cùng" là một sự giản lược: Robert Kaplan và David Norton (1992) cho rằng tổ chức cần nhìn cùng lúc tài chính, khách hàng, quy trình nội bộ, và học hỏi phát triển. Hai cách nhìn có thể dung hòa: một dòng cuối cùng ở trên cùng, và vài thước đo cân bằng bên dưới để không mặt nào bị hy sinh.</p></div>
+</div>
+</section>
+
+<div class="part-head" id="phan-4" data-toc="Phần IV · Soi lại mình và đám đông">
+  <div class="lbl">PHẦN IV</div>
+  <h2>Soi lại mình và đám đông</h2>
+  <div class="en" style="color:#f2dccb">Reflection · Questioning</div>
+  <p>Hai kiểu tư duy nhìn ngược lại: một bên nhìn về quá khứ của chính mình để rút ra bài học, một bên nhìn tỉnh táo vào điều đám đông đang tin. Cả hai đều cần dừng lại giữa dòng chảy để hỏi.</p>
+</div>
+
+<section class="chapter" id="ch8" data-toc="Tư duy suy ngẫm: Con mèo và chiếc nắp bếp" data-en="Learn from Reflective Thinking" data-num="8">
+  <div class="ch-head">
+    <div class="lbl">Phần IV · Chương 8</div>
+    <h2>Tư duy suy ngẫm</h2>
+    <div class="ent">Learn from Reflective Thinking · sách gốc: Chương 7</div>
+    <div class="esub"><i>Con mèo và chiếc nắp bếp</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 7 phút</b></div>
+<div class="essay">
+<p class="ess-first">Mark Twain có một câu mà người đọc nào cũng bật cười, rồi một lúc sau mới thấy nhói. Ông viết rằng ta nên cẩn thận chỉ rút ra từ một trải nghiệm đúng phần khôn ngoan nằm trong nó, và dừng ở đó, kẻo lại giống con mèo từng ngồi lên chiếc nắp bếp nóng. Nó sẽ không bao giờ ngồi lên nắp bếp nóng nữa, thế là tốt. Nhưng nó cũng sẽ không bao giờ ngồi lên nắp bếp nguội nữa.</p>
+<p>Con mèo của Twain không thiếu kinh nghiệm. Nó có thừa. Nó chỉ thiếu một việc: dừng lại mà nghĩ xem kinh nghiệm ấy thật sự dạy điều gì. Không có bước ấy, bài học trở thành nỗi sợ, và nỗi sợ thì không phân biệt được nóng với nguội. Rất nhiều người chúng ta biết, và có lẽ cả chính ta, đang sống với vài chiếc nắp bếp nguội mà mình không dám ngồi lên nữa, chỉ vì một lần nào đó, ở một nơi nào đó, có một chiếc nắp từng nóng.</p>
+<div class="orn ess-orn">❦</div>
+<p>John C. Maxwell tự nhận mình là người của hành động, nhiều năng lượng, thích thấy việc được làm xong. Nhưng ông cũng là người suy ngẫm, và ông có một hình ảnh dễ nhớ cho thói quen ấy: suy ngẫm là cái nồi nấu chậm của trí óc. Nó để ý nghĩ liu riu trên lửa nhỏ cho đến khi chín. Mục đích của ông không phải để hoài niệm, mà để học từ thành công lẫn sai lầm, để biết điều gì nên lặp lại và điều gì nên đổi.</p>
+<p>Cái nồi ấy nấu ra những thứ mà bếp lửa lớn của hành động không nấu được. Trước hết là một cái nhìn đúng tầm. Khi các con còn nhỏ, sau mỗi chuyến đi chơi, dù là Disney World hay thủ đô Washington, Maxwell luôn hỏi chúng hai câu: con thích gì nhất, và con học được gì? Trẻ con không tự thấy giá trị và cái giá của một trải nghiệm nếu không có ai gợi. Người lớn cũng chẳng khác là bao: phần đông chúng ta chỉ thấy hết những hy sinh của cha mẹ khi chính mình làm cha mẹ. Đó là thứ tầm nhìn chỉ đến khi người ta chịu quay lại nhìn.</p>
+<p>Nồi nấu chậm cũng giúp đời sống bên trong trung thực hơn với cảm xúc của chính nó. Ít ai sáng suốt giữa lúc cảm xúc dâng cao. Người thích cảm giác mạnh lao đi tìm lại cảm giác ấy mà không hỏi vì sao mình cần nó. Người từng đau tránh mọi tình huống giống nỗi đau cũ, và tự trói mình, như con mèo kia. Suy ngẫm giúp ta lùi khỏi cảm xúc để nhìn lại bằng con mắt khác: nhìn lúc phấn khởi bằng sự chín chắn, nhìn mất mát bằng sự thật và lý lẽ. Tổng thống George Washington nói ta không nên ngoái lại quá khứ, trừ khi để rút ra bài học hữu ích từ những lỗi lầm đã qua và để hưởng lợi từ một kinh nghiệm đã trả giá đắt.</p>
+<p>Nó còn làm ta tự tin hơn khi quyết định. Đã nghĩ kỹ về một chuyện thì lần sau gặp lại, ta không phải nghĩ lại từ đầu; con đường đã có sẵn những cột mốc. Thời gian nghĩ ngắn lại, trực giác sắc hơn. Nó làm rõ bức tranh lớn: một người mất việc, nếu chịu suy ngẫm, có thể thấy chuỗi sự kiện đã dẫn tới đó và phần nào là trách nhiệm của mình; và nếu nhìn tiếp những gì xảy ra sau, có khi thấy công việc mới hợp với mình hơn. Và cuối cùng, nó biến kinh nghiệm thành thứ có giá. Ai mới ra trường cũng từng bực vì không được giao việc chỉ vì "thiếu kinh nghiệm", trong khi có những người hai mươi năm trong nghề vẫn làm dở. Kinh nghiệm tự nó không làm đời quý hơn. Suy ngẫm mới biến kinh nghiệm thành sự thấu hiểu. Hai mươi năm kinh nghiệm, với người không bao giờ dừng lại nhìn, chỉ là một năm kinh nghiệm lặp lại hai mươi lần.</p>
+<div class="orn ess-orn">❦</div>
+<p>Nếu suy ngẫm quý như thế, sao ít người làm? Maxwell không trách ai lười. Ông chỉ ra rằng tự xét mình không đến tự nhiên: khó tập trung, thấy nhàm, hoặc ngại chạm vào điều đau. Socrates nói đời sống không được xem xét thì không đáng sống, nhưng chính Socrates cũng biết xem xét là việc khó. Vì thế Maxwell khuyên phải dành thời gian cho nó, như hẹn một cuộc gặp quan trọng; không xếp lịch thì sẽ không bao giờ làm.</p>
+<p>Suy ngẫm cũng cần sự một mình. Không ai suy ngẫm tử tế được cạnh cái tivi đang mở, trong một ô làm việc điện thoại reo liên tục, hay khi bọn trẻ đang chơi trong phòng. Maxwell dùng những khoảng ngắn: ba mươi phút trong bồn nước nóng, một giờ ngồi trên tảng đá ở vườn sau, vài giờ trong chiếc ghế êm ở văn phòng. Nồi nấu chậm không cần căn bếp lớn, chỉ cần không ai mở nắp liên tục.</p>
+<p>Ông còn có một cách mà ít người nghĩ tới: đọc lại lịch và nhật ký. Phần đông dùng lịch để lên kế hoạch; ít ai dùng nó để nhìn lại. Mà lịch là tấm gương trung thực nhất về cách ta đã tiêu thời gian, về việc những gì ta làm có khớp với những gì ta nói là quan trọng hay không. Maxwell không viết nhật ký để biết mình nghĩ gì; ông nghĩ trước, rồi ghi lại những ý quan trọng và những việc cần làm, xếp ý theo chủ đề để tìm lại nhanh, còn việc thì làm ngay hoặc giao người khác.</p>
+<p>Nhưng trái tim của chương là những câu hỏi. Câu hỏi càng hay, vàng đào được càng nhiều. Maxwell hỏi mình theo từng nhóm. Về sự trưởng thành: hôm nay tôi học được gì, sẽ áp dụng thế nào, và khi nào? Về giá trị cho người khác: hôm nay tôi giúp được ai, làm sao tôi biết, tôi có thể theo tiếp không? Về lãnh đạo: tôi có làm gương không, có nâng người khác lên không? Về đức tin: tôi có đối xử với người như tôi muốn được đối xử không? Về hôn nhân và gia đình: tôi có thể hiện tình thương không, và họ có cảm nhận được không? Về những người thân cận: tôi đã dành đủ thời gian cho họ chưa, làm sao giúp họ thành công? Và về khám phá: hôm nay tôi gặp điều gì cần nghĩ thêm? Một người bạn của ông, Dick Biggs, dùng một tờ giấy chia ba cột: năm, bước ngoặt, tác động. Một cách khác cũng ba cột: chuyện gì đã xảy ra, nó có nghĩa là gì, và tôi sẽ làm gì.</p>
+<p>Bước cuối cùng là bước biến cái nồi thành bữa ăn: củng cố điều học được bằng hành động. Khi đọc sách, Maxwell đánh dấu những ý mang đi được và đọc lại khi gấp sách. Khi nghe giảng, ông ghi chép để lưu. Ở hội nghị, ông dùng một bộ ký hiệu riêng: mũi tên là xem lại, ngôi sao là xếp vào hồ sơ chủ đề, ngoặc là sẽ dùng trong bài nói của mình, một kiểu mũi tên khác là ý này sẽ cất cánh nếu được làm. Phần đông người đi hội nghị về nhà gấp sổ lại và không bao giờ mở ra nữa; thứ họ mang về chỉ là một cơn hăng hái ngắn ngủi. Ông tóm lại ba giá trị của suy ngẫm: nó cho ông cái nhìn đúng bối cảnh, giữ ông gắn với hành trình của chính mình, và cho ông lời khuyên và phương hướng cho phía trước.</p>
+<div class="orn ess-orn">❦</div>
+<p>Bài tập của chương này đơn giản đến mức dễ coi thường. Tối nay, trước khi ngủ, dành mười lăm phút, vẽ ba cột: chuyện gì đã xảy ra, nó có nghĩa là gì, tôi sẽ làm gì. Ghi một hai chuyện trong ngày làm mình vui hay bực. Cột giữa trả lời: chuyện này nói gì về tôi, về người kia, về cách tôi làm việc? Cột cuối: một việc nhỏ, cụ thể, tôi sẽ làm hoặc sẽ thôi làm. Và mỗi quý một lần, mở lịch ba tháng qua ra, tô một màu cho những việc phục vụ điều quan trọng nhất của mình, một màu khác cho những việc không, rồi nhìn tỉ lệ hai màu.</p>
+<p>Câu hỏi Maxwell để lại là ta có thường xuyên tách ra để dừng lại và suy ngẫm, để nghĩ với sự thấu hiểu hay không. Có lẽ nên hỏi thêm câu của con mèo: trong một năm qua, mình đã ngồi lên chiếc nắp bếp nóng nào, và rồi đã tránh xa luôn những chiếc nắp nguội nào?</p>
+<p>Kinh nghiệm không làm ta khôn hơn. Điều ta rút ra từ nó mới làm được việc ấy. Con mèo của Twain có đủ kinh nghiệm. Nó chỉ thiếu mười lăm phút ngồi nghĩ, ở một chỗ không phải là cái nắp bếp.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Suy ngẫm có tác dụng thật, và đo được. Giada Di Stefano, Francesca Gino, Gary Pisano và Bradley Staats (2014) nghiên cứu nhân viên mới ở một trung tâm chăm sóc khách hàng: nhóm được dành mười lăm phút cuối mỗi ngày để viết ra điều mình học được làm bài kiểm tra cuối khóa tốt hơn đáng kể so với nhóm kia, dù mỗi ngày tập ít hơn mười lăm phút. Nhưng suy ngẫm khác với nghiền ngẫm. Các nhà tâm lý như Paul Trapnell và Jennifer Campbell (1999) phân biệt suy ngẫm, xuất phát từ tò mò, với nghiền ngẫm, xuất phát từ lo âu: lặp đi lặp lại một chuyện đau mà không rút ra bài học nào. Nghiên cứu của Susan Nolen-Hoeksema cho thấy nghiền ngẫm làm tâm trạng xấu đi và gắn với trầm cảm. Dấu hiệu để phân biệt: suy ngẫm kết thúc bằng một việc để làm, còn nghiền ngẫm kết thúc bằng một cảm giác nặng hơn.</p></div>
+</div>
+</section>
+
+<section class="chapter" id="ch9" data-toc="Chất vấn lối nghĩ số đông: Chiếc nắp ống kính" data-en="Question Popular Thinking" data-num="9">
+  <div class="ch-head">
+    <div class="lbl">Phần IV · Chương 9</div>
+    <h2>Chất vấn lối nghĩ số đông</h2>
+    <div class="ent">Question Popular Thinking · sách gốc: Chương 8</div>
+    <div class="esub"><i>Chiếc nắp ống kính</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Benno Müller-Hill, giáo sư di truyền học ở Đại học Köln, kể lại một kỷ niệm thời đi học mà Maxwell chép vào sách. Một buổi sáng, thầy dạy vật lý dựng một chiếc kính thiên văn giữa sân trường để bốn mươi học sinh lần lượt xếp hàng nhìn một hành tinh và các vệ tinh của nó. Cậu đầu tiên nhìn, nói chẳng thấy gì; thầy bảo cậu cận thị, chỉ cách chỉnh tiêu cự, và cậu nói giờ thì thấy rồi. Cứ thế từng người bước lên, và ai cũng thấy đúng điều mình được dặn là sẽ thấy. Đến cậu gần cuối hàng, cậu nói mình chẳng thấy gì hết. Thầy quát: đồ ngốc, phải chỉnh ống kính chứ! Cậu chỉnh mãi, vẫn nói chỉ thấy một màu đen. Thầy bực, cúi xuống nhìn, rồi đứng thẳng dậy với một vẻ mặt rất lạ. Nắp ống kính vẫn còn đậy. Không ai trong số họ đã thấy gì cả.</p>
+<p>Câu chuyện buồn cười, nhưng nó buồn cười theo cách một tấm gương buồn cười. Ba mươi mấy học sinh ấy không nói dối. Họ thật lòng tin rằng mình đã thấy, vì người trước đã thấy, vì thầy bảo sẽ thấy, vì không thấy thì thật ngượng. Và người duy nhất dám nói "tôi chẳng thấy gì" lại bị gọi là đồ ngốc.</p>
+<div class="orn ess-orn">❦</div>
+<p>John C. Maxwell mở chương này bằng câu của nhà kinh tế John Maynard Keynes: cái khó không nằm ở việc nảy ra ý tưởng mới, mà ở việc thoát khỏi những ý tưởng cũ. Rồi ông thừa nhận một điều mà tác giả sách tự lực hiếm khi nói: chống lại lối nghĩ số đông khó với bất kỳ ai. Người kinh doanh đi ngược truyền thống công ty, người mục sư đưa một lối nhạc mới vào nhà thờ, người mẹ trẻ không theo những lời khuyên cha mẹ truyền lại, cậu thiếu niên không chạy theo thời trang, ai cũng trả giá. Ông còn nói thẳng rằng nhiều ý trong chính cuốn sách này đi ngược lối nghĩ số đông.</p>
+<p>Rồi ông làm một việc vừa hài hước vừa nghiêm túc: ông liệt kê những chữ "quá" của lối nghĩ số đông. Quá tầm thường để hiểu giá trị của suy nghĩ tốt. Quá cứng nhắc để nhận ra sức mạnh của việc đổi cách nghĩ. Quá lười để học cách nghĩ có chủ đích. Quá nhỏ để thấy cái khôn của tư duy toàn cảnh. Quá tự mãn để mở hết tiềm năng của sự tập trung. Quá truyền thống để biết niềm vui sáng tạo. Quá duy tâm để chịu nghĩ thực tế. Quá thiếu kỷ luật để dùng tới chiến lược. Quá hạn hẹp để cảm được năng lượng của khả thể. Quá chạy theo mốt để học bài học của suy ngẫm. Quá nông để chất vấn số đông. Quá kiêu để hưởng lợi từ việc cùng nghĩ. Quá vị kỷ để nếm sự mãn nguyện của nghĩ cho người. Và quá hời hợt để gặt thành quả của tư duy kết quả. Đọc xong danh sách ấy, khó ai không thấy mình trong vài dòng. Maxwell kết luận: nếu muốn nghĩ cho tốt, hãy chuẩn bị làm phật lòng người khác.</p>
+<div class="orn ess-orn">❦</div>
+<p>Vì sao phải chất vấn số đông? Maxwell đưa ra những lý do đi từ nhẹ đến nặng. Lý do đầu tiên là lối nghĩ số đông nhiều khi chẳng phải là nghĩ. Người bạn Kevin Myers của ông nói cái phiền của lối nghĩ số đông là nó không đòi ta phải nghĩ gì cả: đi theo người khác và hy vọng họ đã nghĩ kỹ thì dễ hơn nhiều. Maxwell lấy ví dụ những lời khuyên chứng khoán của vài chuyên gia: khi chúng được công bố thì phần đông đã đổ xô theo, và người kiếm được tiền từ mã ấy đã kiếm xong trước khi công chúng nghe tin.</p>
+<p>Lý do thứ hai là nó cho người ta một hy vọng giả. Người ta tìm sự an toàn trong số đông: nhiều người làm thì chắc là đúng. Không hẳn. Số đông từng tin Trái Đất là trung tâm vũ trụ, cho đến Copernicus. Số đông từng nghĩ mổ xẻ không cần dụng cụ sạch, cho đến Joseph Lister. Số đông từng cho rằng phụ nữ không nên đi bầu. Có một khoảng cách rất lớn giữa được chấp nhận và sáng suốt. Đôi khi cái sai ít lộ hơn: hàng triệu người Mỹ chất chồng nợ thẻ tín dụng vì lối nghĩ "mua trước, trả sau", rồi trả mãi, trả mãi.</p>
+<p>Lý do thứ ba là số đông chậm chấp nhận đổi thay. Nó yêu hiện trạng, đặt niềm tin vào những ý tưởng của lúc này và bám lấy chúng. Donald M. Nelson nói ta phải bỏ ý nghĩ rằng cách làm cũ nhất định là cách tốt nhất; ngược lại, ta nên cho rằng gần như việc gì cũng có một cách làm tốt hơn. Và lý do cuối cùng nghe tàn nhẫn mà đúng: lối nghĩ số đông chỉ đem lại kết quả trung bình. Maxwell tóm nó bằng ba chữ: phổ biến, bình thường, trung bình. Nó là cái tệ nhất của cái tốt và cái tốt nhất của cái tệ. Muốn kết quả không tầm thường thì phải bỏ lối nghĩ tầm thường.</p>
+<div class="orn ess-orn">❦</div>
+<p>Chất vấn không có nghĩa là chống đối. Maxwell đưa ra những cách để làm điều ấy cho có ích. Cách đầu tiên là nghĩ trước khi đi theo. Người ta đi theo nhau vì muốn đường dễ, vì sợ bị bỏ rơi, hoặc vì tin số đông có lý. Ông kể chuyện chính mình: khoảng một tháng sau ngày 11 tháng 9 năm 2001, ai cũng sợ đi máy bay và tránh New York. Vợ chồng ông nghe nói các rạp ở Broadway còn nhiều ghế trống, khách sạn còn nhiều phòng. Họ mua vé máy bay rẻ, đặt một khách sạn tốt với giá khoảng một nửa, và mua được vé vở nhạc kịch đang nóng nhất lúc ấy, <i>The Producers</i>. Bà ngồi bên cạnh khoe đã chờ một năm rưỡi mới có vé, rồi hỏi ông mua từ bao giờ. Ông nói: bà không muốn biết đâu; năm ngày trước. Maxwell rút ra ba điều: lối nghĩ khác số đông, kể cả khi thành công, thường bị đánh giá thấp, không được công nhận và bị hiểu lầm; nó chứa hạt giống của tầm nhìn và cơ hội; và mọi tiến bộ đều cần đến nó.</p>
+<p>Cách thứ hai là trân trọng những lối nghĩ khác mình. Larry Maxwell, anh trai tác giả, cố ý tuyển nhân viên bán hàng và quản lý từ những ngành khác hẳn ngành mình, và không khuyến khích họ sinh hoạt quá nhiều trong hiệp hội ngành, vì ở đó ai cũng nghĩ giống nhau. Ta nghĩ giống những người ta ở cạnh nhiều nhất. Cách thứ ba là liên tục chất vấn chính cách nghĩ của mình, kể cả cách nghĩ đã từng giúp mình thành công, vì có khi kẻ thù lớn nhất của thành công ngày mai là thành công hôm nay. Mục sư Andy Stanley nhắc rằng mọi truyền thống từng là một ý hay, có khi là một ý cách mạng, nhưng không phải truyền thống nào cũng là ý hay cho tương lai; và những người góp tay dựng nên cái đang có thường là người chống thay đổi mạnh nhất.</p>
+<p>Cách thứ tư là thử điều mới theo cách mới. Lần cuối ta làm một việc lần đầu tiên là khi nào? Đi một con đường khác đến chỗ làm, gọi một món lạ ở quán quen, nhờ một đồng nghiệp khác giúp một việc quen. Khi chuyển công ty về Atlanta, Maxwell lập tức thử nhiều đường khác nhau để tránh kẹt xe; từ nhà ra sân bay, ông tìm được chín đường. Ông nhận xét rằng phần đông người ta thà sống chung với vấn đề cũ còn hơn dấn thân tìm lời giải mới. Và cách cuối cùng là tập quen với cảm giác không thoải mái. Lối nghĩ số đông êm như một chiếc ghế bành cũ đã lún đúng theo hình người ngồi. Cái phiền của chiếc ghế cũ là đã lâu không ai nhìn kỹ nó; nhìn kỹ thì sẽ thấy đã đến lúc thay.</p>
+<p>Maxwell khép chương bằng một lời hứa đáng nhớ. Nếu bạn quyết định dựa trên điều hiệu quả nhất và đúng nhất thay vì điều được chấp nhận rộng rãi, thì trong những năm đầu bạn sẽ không sai như người ta nghĩ, trong những năm sau bạn sẽ không đúng như người ta nghĩ, và suốt những năm ấy, bạn sẽ khá hơn bạn từng nghĩ.</p>
+<div class="orn ess-orn">❦</div>
+<p>Bài tập của chương là đi tìm chiếc nắp ống kính của chính mình. Hãy chọn một điều "ai cũng biết" trong nghề hay trong nhà mình, rồi hỏi ba câu: điều này bắt đầu từ đâu, ai đã nói ra? Bằng chứng nào cho thấy hôm nay nó vẫn đúng? Nếu nó sai, ai được lợi và ai chịu thiệt? Rồi tìm một người ngoài nghề và hỏi họ nghĩ sao. Và trong tuần này, làm ba việc lần đầu tiên, mỗi tối ghi một dòng: mình đã thấy gì mà đi đường cũ sẽ không thấy.</p>
+<p>Câu hỏi Maxwell để lại là ta có đang cố ý từ chối những giới hạn của lối nghĩ thông thường để đạt những kết quả không thông thường hay không. Có lẽ nên hỏi thêm một câu cho người đã có tuổi nghề: mình đang làm điều gì chỉ vì "xưa nay vẫn thế", trong khi chính mình là người đã đặt ra cái "xưa nay" ấy?</p>
+<p>Trong hàng bốn mươi học sinh, chỉ một người dám nói mình chẳng thấy gì. Cậu không giỏi hơn ai. Cậu chỉ chịu tin mắt mình hơn tin cái hàng người phía trước.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Áp lực số đông là có thật. Thí nghiệm nổi tiếng của Solomon Asch (1951) cho thấy khi cả nhóm cố ý trả lời sai một câu hỏi rất dễ về độ dài đoạn thẳng, khoảng ba phần tư người tham gia đã chạy theo cái sai của nhóm ít nhất một lần. Nhưng đám đông cũng thường đúng. Năm 1907, Francis Galton phân tích gần tám trăm lần đoán cân nặng một con bò ở hội chợ: con số ở giữa gần như trúng, sai chưa tới một phần trăm. James Surowiecki (2004) chỉ ra đám đông khôn khi mỗi người đủ khác nhau và đoán độc lập, còn đám đông dại khi người ta nhìn nhau rồi mới đoán. Vì vậy câu hỏi đúng không phải "có nhiều người tin không", mà là "họ có tự nghĩ không". Bị chê cười cũng không chứng minh ta đúng; nhà thiên văn Carl Sagan đùa rằng người ta từng cười Columbus, cười anh em nhà Wright, nhưng người ta cũng cười chú hề Bozo. Còn câu "số đông đưa Đức Quốc xã lên nắm quyền" là cách nói giản lược: trong cuộc bầu cử tự do mà họ đạt cao nhất, tháng 7 năm 1932, đảng Quốc xã được khoảng 37% phiếu; Hitler lên nắm quyền nhờ những thỏa thuận của một thiểu số chính trị, rồi mới phá bỏ nền dân chủ.</p></div>
+</div>
+</section>
+
+<div class="part-head" id="phan-5" data-toc="Phần V · Nghĩ cùng người, nghĩ vì người">
+  <div class="lbl">PHẦN V</div>
+  <h2>Nghĩ cùng người, nghĩ vì người</h2>
+  <div class="en" style="color:#f2dccb">Shared · Unselfish</div>
+  <p>Hai kiểu tư duy đưa suy nghĩ ra khỏi cái đầu của một người: nghĩ chung để giỏi hơn khả năng một mình, và nghĩ cho người khác để đời sống có ý nghĩa hơn thành tích riêng. Maxwell gọi kiểu thứ hai là thứ có thể định nghĩa lại chữ thành công.</p>
+</div>
+
+<section class="chapter" id="ch10" data-toc="Tư duy cùng nhau: Ô chữ của Bletchley Park" data-en="Benefit from Shared Thinking" data-num="10">
+  <div class="ch-head">
+    <div class="lbl">Phần V · Chương 10</div>
+    <h2>Tư duy cùng nhau</h2>
+    <div class="ent">Benefit from Shared Thinking · sách gốc: Chương 9</div>
+    <div class="esub"><i>Ô chữ của Bletchley Park</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Đầu năm 1942, tờ <i>Daily Telegraph</i> ở London tổ chức một cuộc thi giải ô chữ: ai giải xong trong dưới mười hai phút thì được mời tham dự. Vài người thắng cuộc sau đó nhận được một lá thư bí ẩn, mời họ làm "một công việc có tầm quan trọng quốc gia". Họ được đưa về Bletchley Park, một trang viên ở vùng quê nước Anh, nơi các nhà toán học như Alan Turing, các nhà ngôn ngữ, các tay cờ vua, những người mê ô chữ, cùng hàng nghìn phụ nữ vận hành máy móc, làm việc ngày đêm để giải mã điện tín của quân Đức. Không một thiên tài đơn độc nào làm nổi việc ấy. Nhiều sử gia tin rằng công việc của họ đã góp phần rút ngắn cuộc chiến.</p>
+<p>Câu chuyện thường được kể như chuyện về thiên tài, và Turing xứng đáng với mọi lời khen. Nhưng chi tiết đáng ngẫm nhất lại là tờ báo. Người ta đi tìm trí tuệ không chỉ ở giảng đường, mà ở cả những người nhâm nhi ô chữ sau bữa sáng. Họ hiểu rằng một bài toán đủ lớn thì cần những cái đầu đủ khác nhau, và rằng cái đầu đáng giá nhất chưa chắc đã đội mũ giáo sư.</p>
+<div class="orn ess-orn">❦</div>
+<p>John C. Maxwell mở chương bằng câu của chuyên gia quản trị Ken Blanchard: không ai trong chúng ta khôn bằng tất cả chúng ta. Rồi ông thú nhận ngay rằng chính ông từng không coi trọng việc cùng nghĩ. Lời thú nhận ấy, như ta sẽ thấy, là chìa khóa của cả chương.</p>
+<p>Ông đưa ra những lý do vì sao nghĩ cùng nhau hơn nghĩ một mình, và chúng gần như những quan sát của người làm nghề. Nghĩ cùng nhau nhanh hơn: thế giới chạy quá nhanh để một người tự mò mẫm. Muốn học một kỹ năng mới, dùng một phần mềm mới, sửa cú vung gậy golf hay nấu một món lạ, ta tự loay hoay hay nhờ người biết chỉ cho? Làm cùng người khác là một lối tắt. Nghĩ cùng nhau còn đổi mới hơn. Ta hay tưởng những nhà cách tân lớn làm việc một mình, nhưng sáng tạo hiếm khi mọc lên từ chân không. Einstein nói nhiều lần trong ngày ông nhận ra đời sống bên ngoài và bên trong của mình được xây trên công sức của những người khác, cả người đang sống lẫn người đã khuất. Hãy nhìn Marie và Pierre Curie trong khoa học, Luis Buñuel và Salvador Dalí trong điện ảnh siêu thực, John Lennon và Paul McCartney trong âm nhạc.</p>
+<p>Nghĩ cùng nhau còn chín chắn hơn, và ở đây Maxwell kể một chuyện của chính ông. Thời làm mục sư trẻ, ông có ước mơ và năng lượng nhưng ít kinh nghiệm. Đầu những năm 1970, ông viết thư cho mười mục sư thành công nhất nước Mỹ, đề nghị trả họ một khoản tiền, rất lớn với ông lúc ấy, để được một giờ hỏi chuyện. Với những ai nhận lời, ông tìm đến, gần như chẳng nói gì ngoài vài câu hỏi, chỉ nghe và ghi chép. Ông nói những cuộc gặp ấy đã đổi đời ông. Anh có những trải nghiệm tôi không có, tôi có những trải nghiệm anh không có; gộp lại, ta có cả một kho.</p>
+<p>Nghĩ cùng nhau còn mạnh hơn, nếu hai cái đầu nghĩ cùng hướng. Maxwell ví nó với hai con ngựa cùng kéo một cỗ xe: kéo chung, chúng di chuyển được nhiều hơn tổng sức của từng con. Và vì mạnh hơn, nó sinh lời hơn. Doanh nhân Clarence Francis tin rằng mọi vấn đề trong gia đình, nơi làm việc, quốc gia và thế giới, xét đến tận gốc, đều là chuyện quan hệ và phụ thuộc lẫn nhau. Cuối cùng, Maxwell đi đến một khẳng định táo bạo: nghĩ cùng nhau là con đường duy nhất để có những ý tưởng lớn. Ông tin mọi ý tưởng lớn đều bắt đầu từ ba bốn ý tốt, và phần lớn ý tốt đến từ việc cùng nghĩ. Nhà soạn kịch Ben Jonson viết: kẻ chỉ tự học một mình thì có một gã ngốc làm thầy. Ở trường, ta được dạy thi đua xem ai đúng ai giỏi hơn, hiếm khi được dạy cùng nhau tìm ra câu trả lời hay.</p>
+<div class="orn ess-orn">❦</div>
+<p>Vậy tại sao, nếu nghĩ cùng nhau tốt đến thế, các cuộc họp lại thường là nơi ý tưởng đi vào để chết? Câu trả lời của Maxwell bắt đầu từ bên trong mỗi người. Muốn thật lòng nghe người khác, phải tự hỏi ba câu. Câu thứ nhất: tôi có vững vàng về cảm xúc không? Người thiếu tự tin, lo cho địa vị và quyền lực, thường gạt ý người khác và canh giữ lãnh thổ của mình. Maxwell kể có lần một người như thế vào ban điều hành của ông; sau vài cuộc họp ai cũng thấy người ấy chỉ cản trở. Ông hỏi một thành viên lão luyện vì sao người này cứ làm và nói những điều kìm chân cả nhóm, và ông không bao giờ quên câu trả lời: những người bị tổn thương sẽ làm tổn thương người khác.</p>
+<p>Câu thứ hai: tôi có coi trọng con người không? Ai không coi trọng người thì cũng không coi trọng ý của người. Khi quý ai, ta muốn ở gần, muốn nghe, muốn giúp, muốn chịu ảnh hưởng và muốn tôn trọng họ; khi không quý, ta tránh, không nghe, không giúp, phớt lờ, dửng dưng. Câu thứ ba: tôi có coi trọng chính việc trao đổi không? Ở đây Maxwell kể tiếp lời thú nhận của mình. Ông từng ghét việc cùng nghĩ, và khi một đồng nghiệp chất vấn, ông lần ra gốc rễ: hồi đại học, vài giảng viên không chuẩn bị bài, cả buổi bắt sinh viên chia sẻ những ý kiến thiếu hiểu biết. Ông nhận ra vấn đề không nằm ở việc chia sẻ ý tưởng, mà ở ai đang chia sẻ. Việc cùng nghĩ chỉ tốt bằng những người tham gia.</p>
+<p>Từ đó, những lời khuyên của ông về cách nuôi dưỡng việc cùng nghĩ trở nên dễ hiểu. Hãy chuyển từ cạnh tranh sang hợp tác. Jeffrey Fox, tác giả cuốn <i>How to Become CEO</i>, khuyên lấy ý tưởng từ bất cứ đâu, khách hàng, trẻ con, đối thủ, ngành khác, cả tài xế taxi; ai nghĩ ra không quan trọng. Người hợp tác muốn làm ý của người khác hay hơn, không muốn ganh với nó. Nếu là người chủ trì, hãy khen ý tưởng nhiều hơn khen người nghĩ ra; khi ý hay nhất luôn thắng chứ không phải người đề xuất, mọi người sẽ hăng hái góp hơn.</p>
+<p>Hãy có mục đích cho mỗi cuộc gặp. Với vợ con, cháu chắt và cha mẹ, Maxwell gặp không cần chương trình, vì đó là gia đình. Với hầu hết những người khác, ông biết rõ mình muốn đạt điều gì. Ông càng kính trọng sự khôn ngoan của ai thì càng nghe họ nhiều: với người ông dìu dắt, ông để họ hỏi và ông nói nhiều; với người dìu dắt ông, ông gần như im lặng.</p>
+<p>Và trên hết, hãy mời đúng người ngồi vào bàn. Maxwell đưa ra mười tiêu chuẩn, và đọc lên nghe như chân dung của một người bạn quý: muốn ý tưởng thành công hơn muốn mình nổi bật; làm được ý của người khác hay hơn; theo kịp một cuộc trò chuyện đổi hướng nhanh; trân trọng điểm mạnh của người khác ở chỗ mình yếu; hiểu giá trị chỗ ngồi của mình; đặt lợi ích của nhóm trên lợi ích riêng; làm những người quanh mình tốt hơn; chín chắn, từng trải và đã thành công trong đúng chuyện đang bàn; chịu trách nhiệm về quyết định; và rời bàn với tinh thần "chúng ta" chứ không phải "tôi". Ông nhận xét rằng ta thường chọn người cùng nghĩ vì tình bạn, vì tiện, hay vì tình cờ, và đó là lý do ta hiếm khi có được ý tưởng tầm cao. Cuối cùng, hãy trả công xứng đáng cho những người cùng nghĩ giỏi, và thường xuyên thách họ đóng góp ý tưởng.</p>
+<div class="orn ess-orn">❦</div>
+<p>Chương này để lại một bài tập dễ làm mà hiệu quả bất ngờ. Lần tới cần bàn một việc với vài người, hãy nêu vấn đề trong một câu, rồi cho mỗi người năm phút tự viết ý của mình ra giấy, không ai nói gì. Sau đó lần lượt đọc lên, không bình luận. Chỉ khi ấy mới bàn, và khi chọn thì chỉ nói "ý số mấy", không nói "ý của ai". Và trong tháng này, hãy nghĩ tới một người giỏi hơn mình ở đúng việc mình muốn làm tốt hơn, nhắn xin mười lăm phút, chuẩn bị ba câu hỏi, rồi làm như Maxwell với mười vị mục sư: nói ít, nghe nhiều, ghi chép.</p>
+<p>Câu hỏi Maxwell để lại là ta có thường xuyên mời người khác vào quá trình suy nghĩ của mình, để nghĩ vượt khỏi bản thân và đạt những kết quả nhân lên hay không. Có lẽ nên hỏi cụ thể hơn: nếu phải chọn năm người ngồi vào bàn cùng nghĩ về việc lớn nhất của mình năm tới, đó là ai? Có ai trong số ấy nghĩ khác hẳn mình không? Và lần cuối ta gạt đi một ý hay chỉ vì không ưa người nói ra nó là khi nào?</p>
+<p>Bletchley Park không tìm những người giống nhau. Nó tìm những người giải được những phần khác nhau của cùng một ô chữ.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Maxwell đúng về xu hướng lớn: Stefan Wuchty, Benjamin Jones và Brian Uzzi (2007) phân tích gần hai mươi triệu bài báo khoa học và hai triệu bằng sáng chế trong năm mươi năm, thấy công trình của nhóm ngày càng chiếm ưu thế và được trích dẫn nhiều hơn công trình của cá nhân. Nhưng nhóm cũng có thể ngốc hơn từng thành viên. Nhà tâm lý Irving Janis (1972) đặt ra khái niệm tư duy bầy đàn khi nghiên cứu những thất bại chính sách như vụ Vịnh Con Heo năm 1961: nhóm quá đồng lòng, không ai dám phản đối, cả nhóm cùng đi tới một quyết định tồi. Ngay từ năm 1913, kỹ sư Max Ringelmann đã đo được rằng người ta kéo dây yếu hơn khi kéo chung với nhiều người. Vì thế hình ảnh "hai con ngựa kéo được hơn tổng sức từng con" chỉ đúng khi nhóm được tổ chức tốt, và mười tiêu chuẩn chọn người của Maxwell, nhất là tiêu chuẩn muốn ý tưởng thành công hơn muốn mình nổi bật, chính là thuốc chữa cho hai căn bệnh ấy.</p></div>
+</div>
+</section>
+
+<section class="chapter" id="ch11" data-toc="Tư duy vì người khác: Bản cáo phó viết nhầm" data-en="Practice Unselfish Thinking" data-num="11">
+  <div class="ch-head">
+    <div class="lbl">Phần V · Chương 11</div>
+    <h2>Tư duy vì người khác</h2>
+    <div class="ent">Practice Unselfish Thinking · sách gốc: Chương 10</div>
+    <div class="esub"><i>Bản cáo phó viết nhầm</i></div>
+  </div>
+  <div class="mini-toc"><b>Đọc trong khoảng 8 phút</b></div>
+<div class="essay">
+<p class="ess-first">Năm 1888, người anh của nhà hóa học Thụy Điển Alfred Nobel qua đời ở Cannes. Theo một câu chuyện được kể rất nhiều lần, một tờ báo Pháp tưởng nhầm người chết là Alfred, và đăng một bản cáo phó với cái tít tàn nhẫn: kẻ buôn bán cái chết đã chết, ý nói người giàu lên nhờ thuốc nổ. Được đọc cáo phó của chính mình khi còn sống, Nobel bị ám ảnh bởi một câu hỏi: người đời sẽ nhớ về mình như thế nào? Năm 1895, ông viết di chúc để lại phần lớn gia sản lập ra những giải thưởng cho những người đem lại lợi ích lớn nhất cho nhân loại, trong đó có giải vì hòa bình.</p>
+<p>Như ta sẽ thấy ở cuối chương, câu chuyện ấy có lẽ không hoàn toàn đúng như người ta kể. Nhưng nó sống dai vì nó đặt ra một thí nghiệm tưởng tượng mà ai cũng làm được: nếu sáng mai mở báo ra và đọc thấy cáo phó của chính mình, viết bởi một người không thương cũng không ghét, dòng đầu tiên sẽ nói gì?</p>
+<div class="orn ess-orn">❦</div>
+<p>John C. Maxwell kể chuyện Nobel để nói một điều: không bao giờ quá muộn để đổi lòng. Ông mở chương bằng câu của Ben Sweetland: ta không thể cầm đuốc soi đường cho người khác mà không làm sáng con đường của chính mình. Và ông báo trước rằng trong mọi kiểu tư duy của cuốn sách, đây là kiểu có thể định nghĩa lại thành công là gì đối với bạn.</p>
+<p>Nghĩ cho người khác, theo Maxwell, đem lại trước hết một sự mãn nguyện riêng tư. Charles Burr nói người thích nhận thường không nhận được hạnh phúc; chính người cho mới nhận được nó. Sau một ngày phục vụ người khác không tính toán, người ta đi ngủ không hối tiếc. Ngay cả người khốn khổ nhất, như lão Scrooge trong truyện của Dickens, cũng có thể quay đầu. Nó làm đời người khác tốt hơn, và Maxwell dẫn một định nghĩa thành công nổi tiếng của Bessie Anderson Stanley, in năm 1905: người thành công là người đã sống tốt, cười nhiều và thương nhiều, được trẻ con yêu mến, làm trọn chỗ đứng và việc của mình, để lại thế giới tốt hơn lúc mình đến, dù bằng một khóm hoa được chăm cho đẹp hơn, một bài thơ trọn vẹn hay một tâm hồn được cứu. Chỉ khi bước ra khỏi mình để góp cho người khác, ta mới thật sự bắt đầu sống.</p>
+<p>Nó kéo theo những đức tính khác. Một đứa trẻ bốn tuổi ích kỷ trông bình thường; một người bốn mươi tuổi ích kỷ trông khó coi. Vì cho đi không vụ lợi là đi ngược bản năng, người làm được thường có thêm lòng biết ơn, tình thương, sự tôn trọng, kiên nhẫn và kỷ luật. Nó nâng chất lượng sống, vì thấy người cần và đáp lại nhu cầu ấy giúp đặt nhiều thứ về đúng chỗ của chúng, cho cả người cho lẫn người nhận. Maxwell có một câu chơi chữ: không đời nào trống rỗng bằng một đời xoay quanh cái tôi; không đời nào trọn vẹn bằng một đời đã trút bỏ cái tôi. Nó cho ta được làm một phần của điều lớn hơn mình. Giữa những năm 1980, hãng dược Merck phát triển một loại thuốc chữa bệnh mù sông, căn bệnh ký sinh làm hàng triệu người ở các nước nghèo mất thị lực. Những người cần thuốc không có tiền mua. Năm 1987, Merck tuyên bố tặng thuốc miễn phí cho bất kỳ ai cần, chừng nào còn cần. Bài học Maxwell rút ra: thay vì cố trở nên vĩ đại, hãy là một phần của điều gì đó vĩ đại hơn mình.</p>
+<p>Và cuối cùng, nó để lại di sản. Jack Balousek, một giám đốc ngành truyền thông, chia đời người làm ba phần: học, kiếm, trả. Một phần ba đầu để học, một phần ba giữa để làm việc kiếm sống, một phần ba cuối để trả lại. Maxwell phân biệt một điều tinh tế: nếu thành công, bạn có thể để lại tài sản cho người khác; nhưng muốn để lại di sản, bạn phải để nó lại trong người khác.</p>
+<div class="orn ess-orn">❦</div>
+<p>Nghĩ cho người khác không đến tự nhiên, nên Maxwell chỉ ra cách tập. Trước hết là đặt người khác lên trước, bắt đầu bằng việc nhận ra rằng không phải mọi thứ đều xoay quanh mình. Việc ấy cần khiêm nhường, và Ken Blanchard cùng Norman Vincent Peale có một câu định nghĩa khiêm nhường rất đẹp: người khiêm nhường không nghĩ về mình thấp hơn, họ chỉ nghĩ về mình ít hơn.</p>
+<p>Rồi là đặt mình vào nơi người ta cần giúp. Tin rằng mình sẵn lòng cho là một chuyện, thật sự cho là chuyện khác. Lúc đầu cho cái gì không quan trọng, phục vụ ở nhà thờ hay đền chùa, góp cho một ngân hàng thực phẩm, tình nguyện đem tay nghề của mình ra giúp; điều quan trọng là học cách cho và tập thói quen nghĩ như người cho. Rồi là cho một cách lặng lẽ, thậm chí giấu tên. Cho khi được ghi công dễ hơn cho khi không ai biết. Người cho để được vỗ tay thì đã nhận xong phần thưởng của mình. Có những lợi ích tinh thần chỉ đến với người cho giấu tên, và Maxwell khuyên: nếu chưa từng làm, hãy thử.</p>
+<p>Bậc cao nhất của nghĩ cho người là đầu tư có chủ đích vào sự trưởng thành của một người khác. Người bạn đời quý khoản tiền trong ngân hàng, hay thời gian ta dành cho họ? Đứa con nhỏ muốn món đồ chơi, hay sự chú ý trọn vẹn của ta? Những người thương ta muốn có ta hơn là muốn những gì ta cho. Ở đây Maxwell phác ra bốn kết cục của một mối quan hệ: tôi thắng anh thua, thì tôi thắng một lần; anh thắng tôi thua, thì anh thắng một lần; cả hai cùng thắng, thì thắng nhiều lần; cả hai cùng thua, thì chia tay. Phần đông người ta muốn chắc mình thắng trước. Người nghĩ cho người khác thì lo cho người kia thắng trước, và điều ấy tạo nên mọi khác biệt.</p>
+<p>Và cuối cùng, phải luôn xét lại động cơ của mình. Nhà văn Pháp La Rochefoucauld cảnh báo rằng cái trông như hào phóng thường chỉ là tham vọng khoác áo khác, bỏ qua một lợi nhỏ để nắm một lợi lớn. Muốn xét động cơ, hãy học Benjamin Franklin. Mỗi sáng ông tự hỏi: hôm nay mình sẽ làm điều tốt gì? Mỗi tối ông hỏi: hôm nay mình đã làm được điều tốt gì?</p>
+<p>Maxwell khép chương bằng một trải nghiệm riêng sau ngày 11 tháng 9 năm 2001. Cuối tuần ngay sau thảm họa, công ty ông đã lên lịch một buổi huấn luyện truyền hình trực tiếp; họ thêm vào một buổi cầu nguyện chừng một tiếng rưỡi và mời người xem quyên góp cho nạn nhân, số tiền được tổ chức World Vision phân phát. Chưa đầy hai tuần sau, ông đến khu đổ nát nơi hai tòa tháp từng đứng để cảm ơn và cầu nguyện cho những người đang dọn dẹp, phần đông là lính cứu hỏa và nhân viên thành phố, làm việc ngày đêm. Mỗi khi tìm thấy di hài một người, họ ra hiệu im lặng và đưa ra ngoài một cách thành kính. Maxwell dẫn lời nhà giáo dục Horace Mann: hãy thấy hổ thẹn nếu chết đi mà chưa giành được một thắng lợi nào cho nhân loại. Phần đông chúng ta sẽ không phải hy sinh mạng sống như những người lính cứu hỏa ấy, nhưng ai cũng có thể cho đi theo những cách khác.</p>
+<div class="orn ess-orn">❦</div>
+<p>Bài tập của chương này bắt chước Franklin. Trong một tuần, dán hai câu hỏi lên gương: buổi sáng, hôm nay mình sẽ làm điều tốt gì; buổi tối, hôm nay mình đã làm được điều tốt gì. Câu trả lời buổi sáng phải cụ thể: tên một người, một việc. Nếu có tối nào không có câu trả lời, đừng trách mình; chỉ cần sáng hôm sau chọn một việc nhỏ hơn. Và trong tháng này, hãy cho đi một thứ, thời gian, tiền bạc hay tay nghề, mà không ai biết là của mình. Không kể với ai, không đăng lên mạng. Cuối tháng, viết cho riêng mình vài dòng: cảm giác lần này khác gì những lần cho mà người ta biết?</p>
+<p>Câu hỏi Maxwell để lại là ta có liên tục nghĩ tới người khác và hành trình của họ hay không. Có lẽ câu hỏi của Nobel sắc hơn: nếu hôm nay ai đó viết nhầm cáo phó của ta, ta muốn dòng đầu tiên nói gì? Và dòng ấy còn cách cuộc đời ta đang sống bao xa?</p>
+<p>Nobel có cơ hội đọc bản cáo phó của mình khi còn kịp viết lại. Phần đông chúng ta không có tờ báo nào viết nhầm cho mình. Ta chỉ có những buổi sáng và những buổi tối, và hai câu hỏi của Franklin.</p>
+<div class="box crit"><p><b>Góc đọc tỉnh táo.</b> Cho đi làm ta hạnh phúc hơn, và điều ấy đo được: Elizabeth Dunn, Lara Aknin và Michael Norton (2008) đưa cho người tham gia một khoản tiền nhỏ, dặn một nửa tiêu cho mình, một nửa tiêu cho người khác; cuối ngày, nhóm tiêu cho người khác vui hơn rõ rệt, và nhiều nghiên cứu sau ở nhiều nước, kể cả nước nghèo, cho kết quả tương tự. Nhưng cho đi bất kể cũng có thể làm ta kiệt sức. Adam Grant, trong cuốn <i>Give and Take</i> (2013), thấy người hay cho có mặt ở cả nhóm thành công nhất lẫn nhóm kém thành công nhất trong nhiều nghề; khác biệt là người cho thành công vẫn giữ mục tiêu của mình và biết nói không với những kẻ chỉ biết lấy. Còn chuyện bản cáo phó của Nobel thì các sử gia đến nay vẫn chưa tìm thấy bài báo gốc với cái tít "kẻ buôn bán cái chết"; động cơ thật của Nobel có lẽ phức tạp hơn, vì ông quan tâm đến hòa bình từ lâu và là bạn thân của nhà hoạt động hòa bình Bertha von Suttner. Câu chuyện vẫn đáng kể như một ngụ ngôn, chỉ đừng dùng nó làm bằng chứng lịch sử.</p></div>
+</div>
+</section>
+
+<section class="chapter" id="chat-1" data-toc="Mười một câu hỏi bỏ túi">
+  <div class="ch-head">
+    <div class="lbl">Chắt lọc · Mục 1</div>
+    <h2>Mười một câu hỏi bỏ túi</h2>
+    <div class="ent">Eleven Thinking Questions</div>
+    <div class="esub">Một câu hỏi cho mỗi kiểu tư duy, để mang theo mỗi ngày</div>
+  </div>
+<div class="mini-toc"><b>Đọc trong khoảng 4 phút · Trong mục này</b><ol><li><a href="#cl1-1">Mười một câu hỏi tư duy</a></li><li><a href="#cl1-2">Câu hỏi mở mọi cánh cửa</a></li></ol></div>
+<div class="pt-head" id="cl1-1"><div class="lbl">THẺ BỎ TÚI</div><h3>Mười một câu hỏi tư duy</h3><div class="orn">❦</div></div>
+<p>Mỗi chương sách gốc kết thúc bằng một câu hỏi tư duy. Dưới đây là mười một câu ấy, được viết gọn lại bằng lời thường, xếp theo thứ tự chương của tài liệu. Bạn có thể chép ra một tấm thẻ và để trong ví.</p><div class="qcard"><b>1 · Toàn cảnh</b> <a href="#ch1">Ch.1</a><br>Tôi có đang nhìn ra ngoài bản thân và thế giới quen thuộc của mình không?</div><div class="qcard"><b>2 · Tập trung</b> <a href="#ch2">Ch.2</a><br>Tôi có dẹp được những thứ làm phân tán để nghĩ thật rõ về vấn đề thật không?</div><div class="qcard"><b>3 · Sáng tạo</b> <a href="#ch3">Ch.3</a><br>Tôi có đang cố ra khỏi cái hộp giới hạn của mình để tìm phương án mới không?</div><div class="qcard"><b>4 · Khả thể</b> <a href="#ch4">Ch.4</a><br>Tôi có tìm lời giải cả cho những việc tưởng như không thể không?</div><div class="qcard"><b>5 · Thực tế</b> <a href="#ch5">Ch.5</a><br>Suy nghĩ của tôi có đứng trên nền dữ kiện không?</div><div class="qcard"><b>6 · Chiến lược</b> <a href="#ch6">Ch.6</a><br>Kế hoạch của tôi có cho tôi hướng đi hôm nay và mở rộng khả năng ngày mai không?</div><div class="qcard"><b>7 · Kết quả cốt lõi</b> <a href="#ch7">Ch.7</a><br>Tôi có đang giữ mắt vào cái đích thật để thu được trọn vẹn kết quả của suy nghĩ không?</div><div class="qcard"><b>8 · Suy ngẫm</b> <a href="#ch8">Ch.8</a><br>Tôi có thường quay lại quá khứ để hiểu đúng và nghĩ sâu hơn không?</div><div class="qcard"><b>9 · Chất vấn số đông</b> <a href="#ch9">Ch.9</a><br>Tôi có dám bỏ lối nghĩ thông thường để có kết quả không thông thường không?</div><div class="qcard"><b>10 · Cùng nghĩ</b> <a href="#ch10">Ch.10</a><br>Tôi có mời những cái đầu khác cùng nghĩ để vượt quá tầm của mình không?</div><div class="qcard"><b>11 · Nghĩ cho người</b> <a href="#ch11">Ch.11</a><br>Tôi có nghĩ đến người khác và hành trình của họ không?</div><div class="box key"><span class="bt">Cách dùng</span><p>Đừng dùng cả mười một câu một lúc. Mỗi tuần chọn <b>một</b> câu, viết lên đầu trang lịch tuần, và mỗi tối trả lời nó trong một dòng. Mười một tuần là một vòng. Sau một vòng, bạn sẽ biết rõ kiểu tư duy nào mình mạnh, kiểu nào mình yếu, và nên đọc lại chương nào.</p></div>
+<div class="pt-head" id="cl1-2"><div class="lbl">NẾU CHỈ GIỮ MỘT</div><h3>Câu hỏi mở mọi cánh cửa</h3><div class="orn">❦</div></div>
+<p>Nếu chỉ được giữ một câu, nhiều người đọc Maxwell chọn câu của chương Tư duy suy ngẫm, vì nó là cửa vào của mọi câu khác: không dừng lại nhìn, ta không biết mình đang thiếu kiểu tư duy nào.</p>
+</section>
+
+<section class="chapter" id="chat-2" data-toc="Sáu cặp cân bằng">
+  <div class="ch-head">
+    <div class="lbl">Chắt lọc · Mục 2</div>
+    <h2>Sáu cặp cân bằng</h2>
+    <div class="ent">Six Balancing Pairs</div>
+    <div class="esub">Mười một kiểu tư duy không đứng riêng: chúng kéo nhau về hai phía, và cái khôn là biết dời điểm tựa</div>
+  </div>
+<div class="mini-toc"><b>Đọc trong khoảng 7 phút · Trong mục này</b><ol><li><a href="#cl2-1">Mười một kiểu tư duy thành sáu cái cân</a></li></ol></div>
+<div class="pt-head" id="cl2-1"><div class="lbl">HỆ THỐNG</div><h3>Mười một kiểu tư duy thành sáu cái cân</h3><div class="orn">❦</div></div>
+<p>Đọc lần lượt, mười một kiểu tư duy trông như mười một lời khuyên độc lập. Đặt cạnh nhau, chúng thành từng cặp kéo về hai phía. Người nghĩ giỏi không chọn một bên, mà biết lúc nào cần nghiêng về bên nào. Phần này không có trong sách; đó là cách tài liệu đề nghị để thấy cả cuốn sách như một hệ thống.</p><figure><svg viewBox="0 0 700 330" role="img" aria-label="Sáu cặp cân bằng"><rect x="0" y="0" width="700" height="330" fill="#fffdf3"/><text x="350" y="26" text-anchor="middle" font-size="18" fill="#7d2f2b">Sáu cặp cân bằng</text><rect x="70" y="44" width="150" height="32" rx="10" fill="#dfe8ee" stroke="#3f5a6b" stroke-width="1.6"/><text x="145.0" y="64.9" text-anchor="middle" font-size="14" fill="#3f5a6b">Nhìn rộng</text><rect x="480" y="44" width="150" height="32" rx="10" fill="#f2dfdb" stroke="#7d2f2b" stroke-width="1.6"/><text x="555.0" y="64.9" text-anchor="middle" font-size="14" fill="#7d2f2b">Nhìn sâu</text><line x1="222" y1="60" x2="478" y2="60" stroke="#a3702a" stroke-width="2"/><polygon points="350,63 340,75 360,75" fill="#a3702a"/><rect x="70" y="86" width="150" height="32" rx="10" fill="#dfe8ee" stroke="#3f5a6b" stroke-width="1.6"/><text x="145.0" y="106.9" text-anchor="middle" font-size="14" fill="#3f5a6b">Bay lên</text><rect x="480" y="86" width="150" height="32" rx="10" fill="#f2dfdb" stroke="#7d2f2b" stroke-width="1.6"/><text x="555.0" y="106.9" text-anchor="middle" font-size="14" fill="#7d2f2b">Bám đất</text><line x1="222" y1="102" x2="478" y2="102" stroke="#a3702a" stroke-width="2"/><polygon points="350,105 340,117 360,117" fill="#a3702a"/><rect x="70" y="128" width="150" height="32" rx="10" fill="#dfe8ee" stroke="#3f5a6b" stroke-width="1.6"/><text x="145.0" y="148.9" text-anchor="middle" font-size="14" fill="#3f5a6b">Kế hoạch</text><rect x="480" y="128" width="150" height="32" rx="10" fill="#f2dfdb" stroke="#7d2f2b" stroke-width="1.6"/><text x="555.0" y="148.9" text-anchor="middle" font-size="14" fill="#7d2f2b">Ứng biến</text><line x1="222" y1="144" x2="478" y2="144" stroke="#a3702a" stroke-width="2"/><polygon points="350,147 340,159 360,159" fill="#a3702a"/><rect x="70" y="170" width="150" height="32" rx="10" fill="#dfe8ee" stroke="#3f5a6b" stroke-width="1.6"/><text x="145.0" y="190.9" text-anchor="middle" font-size="14" fill="#3f5a6b">Một mình</text><rect x="480" y="170" width="150" height="32" rx="10" fill="#f2dfdb" stroke="#7d2f2b" stroke-width="1.6"/><text x="555.0" y="190.9" text-anchor="middle" font-size="14" fill="#7d2f2b">Cùng người</text><line x1="222" y1="186" x2="478" y2="186" stroke="#a3702a" stroke-width="2"/><polygon points="350,189 340,201 360,201" fill="#a3702a"/><rect x="70" y="212" width="150" height="32" rx="10" fill="#dfe8ee" stroke="#3f5a6b" stroke-width="1.6"/><text x="145.0" y="232.9" text-anchor="middle" font-size="14" fill="#3f5a6b">Theo</text><rect x="480" y="212" width="150" height="32" rx="10" fill="#f2dfdb" stroke="#7d2f2b" stroke-width="1.6"/><text x="555.0" y="232.9" text-anchor="middle" font-size="14" fill="#7d2f2b">Ngược</text><line x1="222" y1="228" x2="478" y2="228" stroke="#a3702a" stroke-width="2"/><polygon points="350,231 340,243 360,243" fill="#a3702a"/><rect x="70" y="254" width="150" height="32" rx="10" fill="#dfe8ee" stroke="#3f5a6b" stroke-width="1.6"/><text x="145.0" y="274.9" text-anchor="middle" font-size="14" fill="#3f5a6b">Cho mình</text><rect x="480" y="254" width="150" height="32" rx="10" fill="#f2dfdb" stroke="#7d2f2b" stroke-width="1.6"/><text x="555.0" y="274.9" text-anchor="middle" font-size="14" fill="#7d2f2b">Cho người</text><line x1="222" y1="270" x2="478" y2="270" stroke="#a3702a" stroke-width="2"/><polygon points="350,273 340,285 360,285" fill="#a3702a"/><text x="350" y="318" text-anchor="middle" font-size="14" fill="#5c4d3e" font-style="italic">người nghĩ giỏi không đứng ở một đầu, mà biết dời điểm tựa</text></svg><figcaption><b>Sơ đồ phần chắt lọc</b> · Sáu cái cân, mỗi cái có hai đĩa. Nhớ một câu: <i>kiểu tư duy nào cũng thành tật nếu dùng một mình.</i></figcaption></figure><h4 class="sec"><span class="num">·</span>1. Nhìn rộng và nhìn sâu · <a href="#ch1">Ch.1</a> và <a href="#ch2">Ch.2</a></h4><p>Toàn cảnh mở ống kính ra, tập trung thu ống kính lại. Người chỉ nhìn rộng thì nói hay mà làm ít; người chỉ nhìn sâu thì giỏi một việc nhưng có thể giỏi nhầm việc.</p><div class="box crit"><p>Dấu hiệu lệch: bạn có nhiều kế hoạch lớn mà ít việc xong (thiếu tập trung), hoặc làm rất chăm mà không còn nhớ để làm gì (thiếu toàn cảnh).</p></div><h4 class="sec"><span class="num">·</span>2. Bay lên và bám đất · <a href="#ch3">Ch.3</a> và <a href="#ch5">Ch.5</a></h4><p>Sáng tạo và khả thể làm tăng số lối đi; thực tế cắt bớt những lối đi vào vực. Chính Maxwell kể ông từng tránh nghĩ thực tế vì sợ mất sáng tạo, rồi mới hiểu hai thứ cần nhau. Nghịch lý Stockdale ở Chương 5 và cách đối chiếu tâm trí của Oettingen ở Chương 4 là hai cách giữ cặp này cân bằng.</p><div class="box crit"><p>Dấu hiệu lệch: mọi ý mới của bạn đều bị chính bạn bác bỏ trong năm phút (thiếu bay), hoặc bạn đã ba lần bắt đầu cùng một dự án mà chưa lần nào tính chi phí (thiếu đất).</p></div><h4 class="sec"><span class="num">·</span>3. Kế hoạch và ứng biến · <a href="#ch6">Ch.6</a> và <a href="#ch9">Ch.9</a></h4><p>Chiến lược cho ta cây cầu; chất vấn số đông nhắc rằng cây cầu có thể xây sai chỗ. Kế hoạch tốt có chỗ trống cho điều bất ngờ, như lịch bốn mươi ngày của Maxwell có những khoảng để trống.</p><div class="box crit"><p>Dấu hiệu lệch: bạn bám kế hoạch cả khi hoàn cảnh đã đổi, hoặc bạn đổi hướng mỗi tuần theo bất cứ điều gì đang thịnh.</p></div><h4 class="sec"><span class="num">·</span>4. Một mình và cùng người · <a href="#ch8">Ch.8</a> và <a href="#ch10">Ch.10</a></h4><p>Suy ngẫm và tập trung cần sự một mình; cùng nghĩ cần cái bàn tròn. Maxwell sống trong thế giằng co ấy và giải nó bằng cách quý cả hai: đi chậm giữa đám đông để hiểu, rút khỏi đám đông để nghĩ.</p><div class="box crit"><p>Dấu hiệu lệch: bạn không bao giờ có một giờ yên tĩnh (thiếu một mình), hoặc ý nào của bạn cũng chín trong đầu rồi mới đem ra, lúc đã quá muộn để người khác góp (thiếu cùng người).</p></div><h4 class="sec"><span class="num">·</span>5. Theo và ngược · <a href="#ch9">Ch.9</a> và <a href="#ch10">Ch.10</a></h4><p>Chất vấn số đông không có nghĩa là luôn đi ngược. Cùng nghĩ đòi hỏi biết lắng nghe; chất vấn đòi hỏi biết nghi ngờ. Đám đông khôn khi mọi người nghĩ độc lập; đám đông ngu khi mọi người nhìn nhau mà nghĩ.</p><div class="box crit"><p>Dấu hiệu lệch: bạn đồng ý với người nói sau cùng (theo quá), hoặc bạn phản bác để được thấy là khác người (ngược quá).</p></div><h4 class="sec"><span class="num">·</span>6. Cho mình và cho người · <a href="#ch7">Ch.7</a> và <a href="#ch11">Ch.11</a></h4><p>Kết quả cốt lõi giữ ta nhắm vào cái đích; nghĩ cho người nhắc rằng cái đích đáng theo nhất thường nằm trong đời người khác. Câu của George W. Merck nối hai chương lại: lợi nhuận đi theo mục đích. Nghiên cứu của Adam Grant thêm vế còn lại: người cho thành công vẫn giữ mục tiêu của riêng mình.</p><div class="box crit"><p>Dấu hiệu lệch: bạn đạt mọi chỉ tiêu mà thấy trống rỗng (thiếu cho người), hoặc bạn giúp tất cả mọi người trừ chính mình và gia đình mình (thiếu cho mình).</p></div>
+</section>
+
+<section class="chapter" id="chat-3" data-toc="Đọc Maxwell cho tỉnh táo">
+  <div class="ch-head">
+    <div class="lbl">Chắt lọc · Mục 3</div>
+    <h2>Đọc Maxwell cho tỉnh táo</h2>
+    <div class="ent">A Critical Reading</div>
+    <div class="esub">Nhìn cả cuốn sách bằng con mắt của chính nó: chỗ nào vững, chỗ nào cần dè dặt</div>
+  </div>
+<div class="mini-toc"><b>Đọc trong khoảng 7 phút · Trong mục này</b><ol><li><a href="#cl3-1">Cuốn sách nhìn từ xa</a></li><li><a href="#cl3-2">Chỗ vững và chỗ cần dè dặt</a></li><li><a href="#cl3-3">Lấy phương pháp, kiểm tra câu chuyện</a></li></ol></div>
+<div class="pt-head" id="cl3-1"><div class="lbl">NĂM NHẬN XÉT</div><h3>Cuốn sách nhìn từ xa</h3><div class="orn">❦</div></div>
+<p>Đọc xong mười một chương, đã đến lúc nhìn cả cuốn sách bằng con mắt của Chương 9: không tin vì nó bán chạy, cũng không bác bỏ vì nó dễ đọc. Dưới đây là năm nhận xét chung.</p><ol><li><p><b>Một cuốn sách của người diễn giả.</b> Sách ngắn, giọng nói chuyện, đầy câu trích và chuyện kể, ít số liệu. Đó vừa là điểm mạnh (dễ nhớ, dễ làm theo) vừa là điểm yếu (khó kiểm chứng). Một số câu trích nổi tiếng trong sách, như câu "suy nghĩ là việc nặng nhọc, vì thế mới ít người làm" gán cho Einstein, được nhiều nguồn khác gán cho Henry Ford, và nguồn gốc thật chưa rõ. Câu trích là để gợi ý, không phải để làm bằng chứng.</p></li><li><p><b>Nhìn từ người đã thắng.</b> Maxwell tìm điểm chung ở những người thành công rồi kết luận đó là nguyên nhân. Không có nhóm so sánh, ta không biết bao nhiêu người cũng nghĩ như vậy mà vẫn không thành công. Đây là <b>thiên lệch kẻ sống sót</b>, lỗi chung của phần lớn sách về thành công.</p></li><li><p><b>Thành công là chuyện của cái đầu, nhưng không chỉ của cái đầu.</b> Sách gần như không nói đến may mắn, hoàn cảnh xuất thân, sức khỏe, hay những rào cản mà người ta không tự nghĩ ra để vượt được. Đọc kỹ, chính Maxwell cũng thừa nhận phần nào ở Chương 10 và 11: người ta thành công nhờ người khác.</p></li><li><p><b>Bối cảnh Mỹ, đầu thế kỷ 21, và Kitô giáo.</b> Ví dụ chủ yếu là người Mỹ, doanh nghiệp Mỹ, sự kiện năm 2001–2002, và những giá trị Kitô giáo. Phần lớn lời khuyên vẫn dùng được ở nơi khác; một số chỗ, như lời khuyên tránh xa chuyên gia hay trả lương cao cho người giỏi, cần được đặt lại vào hoàn cảnh từng nơi.</p></li><li><p><b>Nhưng nhiều lời khuyên đứng vững trước nghiên cứu.</b> Đây là điều đáng nói nhất. Đặt từng chương cạnh khoa học hiện đại, phần lớn những lời khuyên cụ thể của Maxwell được ủng hộ: chi phí của việc làm nhiều việc một lúc, sức mạnh của mục tiêu cụ thể, giá trị của việc lường trước điều xấu, tác dụng của suy ngẫm, lợi ích của việc cho đi. Chỗ yếu thường nằm ở những câu nói tuyệt đối và những câu chuyện chưa được kiểm chứng.</p></li></ol>
+<div class="pt-head" id="cl3-2"><div class="lbl">BẢNG TỔNG HỢP</div><h3>Chỗ vững và chỗ cần dè dặt</h3><div class="orn">❦</div></div>
+<p>Bảng dưới gom lại những gì các mục <b>Đọc tỉnh táo</b> của từng chương đã bàn. Tên nghiên cứu và năm có trong từng chương và ở phần Nguồn.</p><div class="tw"><table class="t"><thead><tr><th>Kiểu tư duy</th><th>Chỗ vững (có nghiên cứu ủng hộ)</th><th>Chỗ cần dè dặt</th></tr></thead><tbody><tr><td>Tập trung</td><td>Chuyển việc liên tục làm giảm hiệu suất; mục tiêu cụ thể giúp làm tốt hơn</td><td>Mục tiêu quá hẹp có thể làm hỏng việc; trắc nghiệm tính cách ít tin cậy</td></tr><tr><td>Sáng tạo</td><td>Nhiều ý thì nhiều ý hay; môi trường quyết định nhiều</td><td>Động não chung một phòng kém hơn nghĩ riêng rồi gộp</td></tr><tr><td>Khả thể</td><td>Tin vào năng lực bản thân giúp bền bỉ hơn</td><td>Chỉ mơ mộng tích cực làm giảm nỗ lực; "tránh xa chuyên gia" là nguy hiểm</td></tr><tr><td>Thực tế</td><td>Ta luôn đoán thấp thời gian và chi phí; khám nghiệm trước khi chết có ích</td><td>Một chút ảo tưởng tích cực tốt cho tinh thần</td></tr><tr><td>Chiến lược</td><td>Kế hoạch dạng "nếu… thì" giúp làm điều mình định làm</td><td>Nhiều chiến lược thành công là chiến lược nảy sinh, không phải soạn sẵn</td></tr><tr><td>Kết quả cốt lõi</td><td>Đích rõ giúp ra quyết định nhanh</td><td>Biến kết quả thành chỉ tiêu dễ làm méo chính kết quả</td></tr><tr><td>Suy ngẫm</td><td>Mười lăm phút viết lại bài học mỗi ngày cải thiện kết quả học</td><td>Dễ trượt sang nghiền ngẫm; dễ mắc thiên lệch nhìn lại</td></tr><tr><td>Số đông</td><td>Áp lực đám đông có thật và mạnh</td><td>Đám đông độc lập thường đoán đúng; bị cười chê không chứng minh mình đúng</td></tr><tr><td>Cùng nghĩ</td><td>Nhóm ngày càng làm ra công trình tốt hơn cá nhân</td><td>Tư duy nhóm và ỷ lại xã hội</td></tr><tr><td>Cho người</td><td>Tiêu tiền cho người khác làm ta vui hơn</td><td>Cho quên mình dễ kiệt sức và bị lợi dụng</td></tr></tbody></table></div>
+<div class="pt-head" id="cl3-3"><div class="lbl">ĐIỀU THEN CHỐT</div><h3>Lấy phương pháp, kiểm tra câu chuyện</h3><div class="orn">❦</div></div>
+<div class="box key"><span class="bt">Điều then chốt</span><p>Đọc Maxwell như đọc lời khuyên của một người thầy từng trải: <b>lấy phương pháp, kiểm tra câu chuyện, và tự thử trên đời mình</b>. Một lời khuyên chỉ thật sự đúng với bạn khi bạn đã làm theo nó vài tuần và nhìn lại kết quả, tức là khi bạn đã dùng chính tư duy suy ngẫm của Chương 8 lên cả cuốn sách này.</p></div>
+</section>
+
+<section class="chapter" id="chat-4" data-toc="Lời cuối: mọi thứ bắt đầu từ một ý nghĩ">
+  <div class="ch-head">
+    <div class="lbl">Chắt lọc · Mục 4</div>
+    <h2>Mọi thứ bắt đầu từ một ý nghĩ</h2>
+    <div class="ent">One Final Thought</div>
+    <div class="esub">Năm điều Maxwell để lại ở trang cuối sách</div>
+  </div>
+<div class="mini-toc"><b>Đọc trong khoảng 3 phút · Trong mục này</b><ol><li><a href="#cl4-1">Từ một ý nghĩ đến một di sản</a></li></ol></div>
+<div class="pt-head" id="cl4-1"><div class="lbl">LỜI CUỐI</div><h3>Từ một ý nghĩ đến một di sản</h3><div class="orn">❦</div></div>
+<p>Maxwell khép sách bằng một trang ngắn gọi là <i>One Final Thought</i> (Một ý cuối cùng). Ông chúc người đọc thành công và để lại năm điều, mỗi điều đi kèm một câu trích. Viết lại bằng lời thường, năm điều ấy nối thành một chuỗi:</p><ol class="nl"><li><b>Mọi thứ bắt đầu từ một ý nghĩ.</b> Ông mượn ý của Emerson: đời người được làm nên từ những gì người ấy nghĩ suốt cả ngày.</li><li><b>Ta nghĩ gì quyết định ta là ai; ta là ai quyết định ta làm gì.</b> John Locke nói hành động của con người là người phiên dịch tốt nhất cho suy nghĩ của họ.</li><li><b>Suy nghĩ quyết định số phận; số phận quyết định di sản.</b> James Allen viết rằng hôm nay ta đứng ở nơi suy nghĩ đã đưa ta tới, và ngày mai ta sẽ ở nơi suy nghĩ đưa ta đi.</li><li><b>Người lên tới đỉnh nghĩ khác người khác.</b> Không gì hạn chế thành tựu bằng lối nghĩ nhỏ, không gì mở rộng khả năng bằng lối nghĩ được thả tự do.</li><li><b>Chúng ta có thể đổi cách nghĩ.</b> Ông kết bằng lời khuyên của Thánh Phaolô trong thư gửi tín hữu Philípphê: những gì là chân thật, cao quý, chính trực, trong sạch, đáng mến, hãy nghĩ đến những điều ấy.</li></ol><p>Chuỗi năm điều ấy cũng chính là đường đi của cuốn sách: từ một ý nghĩ, qua con người, ra hành động, thành số phận và di sản. Điểm đáng quý nhất của Maxwell có lẽ nằm ở điều thứ năm. Ông không hứa rằng ai cũng sẽ thành công. Ông chỉ nói, và điều này đúng với mọi người ở mọi tuổi: <b>cách nghĩ là thứ ta có thể đổi</b>, từng chút một, bắt đầu từ một giờ nghĩ mỗi tuần và một câu hỏi tự soi mỗi tối.</p><div class="box note"><span class="bt">Đọc tiếp</span><p>Tài liệu này kết thúc ở đây. Nếu bạn muốn bắt đầu ngay, hãy quay lại <a href="#ch0">Chương mở đầu</a>, làm bài thực hành "giờ nghĩ", và mang theo <a href="#chat-1">mười một câu hỏi bỏ túi</a>.</p></div>
+</section>
+
+<section class="chapter" id="doi-chieu" data-toc="Bảng đối chiếu với nguyên tác">
+  <div class="ch-head">
+    <div class="lbl">Phụ lục · Mục 1</div>
+    <h2>Bảng đối chiếu với nguyên tác</h2>
+    <div class="ent">Concordance</div>
+    <div class="esub">Chương nào trong tài liệu ứng với chương nào trong sách gốc</div>
+  </div>
+<div class="mini-toc"><b>Trong mục này</b><ol><li><a href="#pl1-1">Thứ tự chương</a></li></ol></div>
+<div class="pt-head" id="pl1-1"><div class="lbl">ĐỐI CHIẾU</div><h3>Thứ tự chương</h3><div class="orn">❦</div></div>
+<p>Tài liệu gom mười một chương thành năm Phần nên thứ tự khác sách gốc. Bảng dưới cho biết mỗi chương của tài liệu ứng với chương nào trong sách. Phần lớn phần Chắt lọc là phần bổ sung của tài liệu, không có trong sách.</p><div class="tw"><table class="t"><thead><tr><th>Tài liệu</th><th>Tên trong tài liệu</th><th>Tên tiếng Anh</th><th>Sách gốc</th></tr></thead><tbody><tr><td><a href="#ch0">Chương mở đầu</a></td><td>Nghĩ cũng là một nghề</td><td><i>Introduction</i></td><td>Lời giới thiệu</td></tr><tr><td><a href="#ch1">1</a></td><td>Tư duy toàn cảnh</td><td><i>Cultivate Big-Picture Thinking</i></td><td>Chương 1</td></tr><tr><td><a href="#ch2">2</a></td><td>Tư duy tập trung</td><td><i>Engage in Focused Thinking</i></td><td>Chương 2</td></tr><tr><td><a href="#ch3">3</a></td><td>Tư duy sáng tạo</td><td><i>Harness Creative Thinking</i></td><td>Chương 3</td></tr><tr><td><a href="#ch4">4</a></td><td>Tư duy khả thể</td><td><i>Explore Possibility Thinking</i></td><td>Chương 6</td></tr><tr><td><a href="#ch5">5</a></td><td>Tư duy thực tế</td><td><i>Employ Realistic Thinking</i></td><td>Chương 4</td></tr><tr><td><a href="#ch6">6</a></td><td>Tư duy chiến lược</td><td><i>Utilize Strategic Thinking</i></td><td>Chương 5</td></tr><tr><td><a href="#ch7">7</a></td><td>Tư duy kết quả cốt lõi</td><td><i>Rely on Bottom-Line Thinking</i></td><td>Chương 11</td></tr><tr><td><a href="#ch8">8</a></td><td>Tư duy suy ngẫm</td><td><i>Learn from Reflective Thinking</i></td><td>Chương 7</td></tr><tr><td><a href="#ch9">9</a></td><td>Chất vấn lối nghĩ số đông</td><td><i>Question Popular Thinking</i></td><td>Chương 8</td></tr><tr><td><a href="#ch10">10</a></td><td>Cùng nghĩ</td><td><i>Benefit from Shared Thinking</i></td><td>Chương 9</td></tr><tr><td><a href="#ch11">11</a></td><td>Nghĩ cho người khác</td><td><i>Practice Unselfish Thinking</i></td><td>Chương 10</td></tr><tr><td><a href="#chat-4">Chắt lọc · Mục 4</a></td><td>Lời cuối</td><td><i>One Final Thought</i></td><td>Ý cuối cùng</td></tr></tbody></table></div>
+</section>
+
+<section class="chapter" id="thuat-ngu" data-toc="Thuật ngữ Anh–Việt">
+  <div class="ch-head">
+    <div class="lbl">Phụ lục · Mục 2</div>
+    <h2>Thuật ngữ Anh–Việt</h2>
+    <div class="ent">Glossary</div>
+    <div class="esub">Các thuật ngữ dùng trong tài liệu, xếp theo chữ cái tiếng Anh</div>
+  </div>
+<div class="mini-toc"><b>Trong mục này</b><ol><li><a href="#pl2-1">Từ A đến W</a></li></ol></div>
+<div class="pt-head" id="pl2-1"><div class="lbl">THUẬT NGỮ</div><h3>Từ A đến W</h3><div class="orn">❦</div></div>
+<dl class="gl"><div><dt>After Action Review <i>· rút kinh nghiệm sau hành động</i></dt><dd>Buổi nhìn lại sau một nhiệm vụ quanh bốn câu hỏi. <a href="#ch8">Ch.8</a></dd></div><div><dt>Big-picture thinking <i>· tư duy toàn cảnh</i></dt><dd>Nhìn vượt qua bản thân và việc trước mắt để thấy các mảnh ghép nối nhau. <a href="#ch1">Ch.1</a></dd></div><div><dt>Bottom line <i>· kết quả cốt lõi</i></dt><dd>Cái đích cuối cùng, thứ thật sự muốn đạt; không chỉ là dòng lãi lỗ. <a href="#ch7">Ch.7</a></dd></div><div><dt>Construal level theory <i>· thuyết khoảng cách tâm lý</i></dt><dd>Nghĩ về điều ở xa thì nghĩ trừu tượng, dễ bỏ qua chuyện làm thế nào. <a href="#ch1">Ch.1</a></dd></div><div><dt>Creative thinking <i>· tư duy sáng tạo</i></dt><dd>Nối những ý có sẵn thành cái mới; quý ý tưởng, chịu được thất bại. <a href="#ch3">Ch.3</a></dd></div><div><dt>Emergent strategy <i>· chiến lược nảy sinh</i></dt><dd>Chiến lược hình thành dần qua những gì học được khi làm. <a href="#ch6">Ch.6</a></dd></div><div><dt>Equal-odds rule <i>· quy luật cơ hội ngang nhau</i></dt><dd>Nhiều tác phẩm thì nhiều tác phẩm xuất sắc; tỷ lệ trúng gần như không đổi. <a href="#ch3">Ch.3</a></dd></div><div><dt>Focused thinking <i>· tư duy tập trung</i></dt><dd>Gạt bỏ phân tán để nghĩ rõ về một vấn đề. <a href="#ch2">Ch.2</a></dd></div><div><dt>Goodhart's law <i>· luật Goodhart</i></dt><dd>Khi một thước đo thành mục tiêu, nó không còn là thước đo tốt. <a href="#ch7">Ch.7</a></dd></div><div><dt>Groupthink <i>· tư duy nhóm</i></dt><dd>Nhóm quá đồng lòng, không ai dám phản bác, cùng đi tới quyết định tồi. <a href="#ch10">Ch.10</a></dd></div><div><dt>Hindsight bias <i>· thiên lệch nhìn lại</i></dt><dd>Biết kết quả rồi thì tin là mình đã biết trước. <a href="#ch8">Ch.8</a></dd></div><div><dt>Implementation intention <i>· ý định thực hiện</i></dt><dd>Kế hoạch dạng "nếu tình huống X thì tôi làm Y". <a href="#ch6">Ch.6</a></dd></div><div><dt>Innovation / Invention <i>· cải tiến / phát minh</i></dt><dd>Làm việc cũ theo cách mới / tạo ra cái hoàn toàn mới. <a href="#ch3">Ch.3</a></dd></div><div><dt>Mental contrasting <i>· đối chiếu tâm trí</i></dt><dd>Hình dung điều mong, rồi hình dung vật cản bên trong mình, rồi lập kế hoạch vượt nó. <a href="#ch4">Ch.4</a></dd></div><div><dt>Planning fallacy <i>· ngụy biện kế hoạch</i></dt><dd>Luôn đoán thấp thời gian và chi phí hoàn thành việc của mình. <a href="#ch5">Ch.5</a></dd></div><div><dt>Popular thinking <i>· lối nghĩ số đông</i></dt><dd>Nghĩ và làm theo điều được nhiều người chấp nhận mà không tự nghĩ. <a href="#ch9">Ch.9</a></dd></div><div><dt>Possibility thinking <i>· tư duy khả thể</i></dt><dd>Tin rằng có lời giải rồi đi tìm nó. <a href="#ch4">Ch.4</a></dd></div><div><dt>Premortem <i>· khám nghiệm trước khi chết</i></dt><dd>Tưởng tượng kế hoạch đã thất bại rồi tìm lý do, trước khi bắt đầu. <a href="#ch5">Ch.5</a></dd></div><div><dt>Realistic thinking <i>· tư duy thực tế</i></dt><dd>Nhìn thẳng khoảng cách giữa điều mình mong và điều đang là. <a href="#ch5">Ch.5</a></dd></div><div><dt>Reflective thinking <i>· tư duy suy ngẫm</i></dt><dd>Nhìn lại trải nghiệm với câu hỏi đúng để rút ra bài học. <a href="#ch8">Ch.8</a></dd></div><div><dt>Rumination <i>· nghiền ngẫm</i></dt><dd>Nghĩ đi nghĩ lại chuyện buồn mà không ra bài học; khác với suy ngẫm. <a href="#ch8">Ch.8</a></dd></div><div><dt>Self-efficacy <i>· niềm tin vào năng lực bản thân</i></dt><dd>Niềm tin mình làm được một việc cụ thể (Bandura). <a href="#ch4">Ch.4</a></dd></div><div><dt>Shared thinking <i>· cùng nghĩ</i></dt><dd>Nghĩ chung với người khác để vượt quá tầm của một người. <a href="#ch10">Ch.10</a></dd></div><div><dt>Social loafing <i>· ỷ lại xã hội</i></dt><dd>Làm ít sức hơn khi làm chung với nhiều người. <a href="#ch10">Ch.10</a></dd></div><div><dt>Stockdale paradox <i>· nghịch lý Stockdale</i></dt><dd>Vừa tin chắc sẽ vượt qua, vừa nhìn thẳng sự thật tàn nhẫn. <a href="#ch5">Ch.5</a></dd></div><div><dt>Strategic thinking <i>· tư duy chiến lược</i></dt><dd>Chẻ nhỏ việc lớn, hỏi vì sao trước, đúng người đúng chỗ, lặp lại. <a href="#ch6">Ch.6</a></dd></div><div><dt>Survivorship bias <i>· thiên lệch kẻ sống sót</i></dt><dd>Chỉ nhìn người thành công mà quên những người làm giống vậy nhưng thất bại. <a href="#ch0">Ch.mở đầu</a></dd></div><div><dt>Unselfish thinking <i>· nghĩ cho người khác</i></dt><dd>Chuyển trọng tâm từ "tôi được gì" sang "người kia cần gì". <a href="#ch11">Ch.11</a></dd></div><div><dt>Win-win <i>· cùng thắng</i></dt><dd>Kết cục mà cả hai bên đều được, giữ quan hệ lâu dài. <a href="#ch11">Ch.11</a></dd></div></dl>
+</section>
+
+<section class="chapter" id="nguon" data-toc="Nguồn và ghi chú bản quyền">
+  <div class="ch-head">
+    <div class="lbl">Phụ lục · Mục 3</div>
+    <h2>Nguồn và ghi chú bản quyền</h2>
+    <div class="ent">Sources</div>
+    <div class="esub">Sách gốc, các sách được dẫn, và các nghiên cứu nhắc đến trong tài liệu</div>
+  </div>
+<div class="mini-toc"><b>Trong mục này</b><ol><li><a href="#pl3-1">Sách gốc và nghiên cứu</a></li></ol></div>
+<div class="pt-head" id="pl3-1"><div class="lbl">NGUỒN</div><h3>Sách gốc và nghiên cứu</h3><div class="orn">❦</div></div>
+<ul><li>John C. Maxwell, <i>How Successful People Think: Change Your Thinking, Change Your Life</i>, Center Street (Hachette Book Group), New York, 2009 (ấn bản điện tử tháng 6/2009). Đây là nguồn chính của toàn bộ tài liệu.</li><li>John C. Maxwell, <i>Thinking for a Change</i>, Warner Books, 2003 (bản đầy đủ mà cuốn sách trên rút gọn lại).</li><li>Jim Collins &amp; Jerry Porras, <i>Built to Last</i>, HarperBusiness, 1994; Jim Collins, <i>Good to Great</i>, HarperBusiness, 2001.</li><li>Bobb Biehl, <i>Masterplanning</i>, Broadman &amp; Holman, 1997; Annette Moser-Wellman, <i>The Five Faces of Genius</i>, Viking, 2001; Jeffrey J. Fox, <i>How to Become CEO</i>, Hyperion, 1998 (được sách dẫn).</li></ul><h4 class="sec"><span class="num">·</span>Các nghiên cứu và tư liệu được dẫn trong các chương</h4><ul><li>Asch, S. (1951). Effects of group pressure upon the modification and distortion of judgments.</li><li>Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. <i>Psychological Review</i>.</li><li>Buehler, R., Griffin, D. &amp; Ross, M. (1994). Exploring the "planning fallacy". <i>Journal of Personality and Social Psychology</i>.</li><li>Di Stefano, G., Gino, F., Pisano, G. &amp; Staats, B. (2014). Learning by Thinking. Harvard Business School Working Paper.</li><li>Diehl, M. &amp; Stroebe, W. (1987). Productivity loss in brainstorming groups. <i>Journal of Personality and Social Psychology</i>.</li><li>Dunn, E., Aknin, L. &amp; Norton, M. (2008). Spending money on others promotes happiness. <i>Science</i>.</li><li>Epstein, D. (2019). <i>Range</i>. Riverhead Books.</li><li>Fischhoff, B. (1975). Hindsight ≠ foresight. <i>Journal of Experimental Psychology</i>.</li><li>Frank, R. H. (2016). <i>Success and Luck</i>. Princeton University Press.</li><li>Galton, F. (1907). Vox Populi. <i>Nature</i>.</li><li>Gollwitzer, P. (1999). Implementation intentions. <i>American Psychologist</i>.</li><li>Grant, A. (2013). <i>Give and Take</i>. Viking.</li><li>Janis, I. (1972). <i>Victims of Groupthink</i>. Houghton Mifflin.</li><li>Kaplan, R. &amp; Norton, D. (1992). The Balanced Scorecard. <i>Harvard Business Review</i>.</li><li>Klein, G. (2007). Performing a Project Premortem. <i>Harvard Business Review</i>.</li><li>Locke, E. &amp; Latham, G. (2002). Building a practically useful theory of goal setting and task motivation. <i>American Psychologist</i>.</li><li>Meyer, D., Rubinstein, J. &amp; Evans, J. (2001). Executive control of cognitive processes in task switching. <i>Journal of Experimental Psychology: Human Perception and Performance</i> (được sách dẫn).</li><li>Mintzberg, H. (1994). <i>The Rise and Fall of Strategic Planning</i>. Free Press.</li><li>Oettingen, G. (2014). <i>Rethinking Positive Thinking</i>. Current.</li><li>Ophir, E., Nass, C. &amp; Wagner, A. (2009). Cognitive control in media multitaskers. <i>PNAS</i>.</li><li>Ordóñez, L. và cộng sự (2009). Goals Gone Wild. <i>Academy of Management Perspectives</i>.</li><li>Pennebaker, J. &amp; Beall, S. (1986). Confronting a traumatic event. <i>Journal of Abnormal Psychology</i>.</li><li>Ringelmann, M. (1913). Recherches sur les moteurs animés.</li><li>Simonton, D. K. (1997). Creative productivity. <i>Psychological Review</i>.</li><li>Surowiecki, J. (2004). <i>The Wisdom of Crowds</i>. Doubleday.</li><li>Taylor, S. &amp; Brown, J. (1988). Illusion and well-being. <i>Psychological Bulletin</i>.</li><li>Tetlock, P. (2005). <i>Expert Political Judgment</i>. Princeton University Press.</li><li>Trapnell, P. &amp; Campbell, J. (1999). Private self-consciousness and the five-factor model. <i>Journal of Personality and Social Psychology</i>.</li><li>Trope, Y. &amp; Liberman, N. (2010). Construal-level theory of psychological distance. <i>Psychological Review</i>.</li><li>Vosoughi, S., Roy, D. &amp; Aral, S. (2018). The spread of true and false news online. <i>Science</i>.</li><li>Woolley, A. và cộng sự (2010). Evidence for a collective intelligence factor. <i>Science</i>.</li><li>Wuchty, S., Jones, B. &amp; Uzzi, B. (2007). The increasing dominance of teams in production of knowledge. <i>Science</i>.</li><li>Tư liệu cho các ví dụ: Walter Isaacson, <i>Steve Jobs</i> (2011); Alice Schroeder, <i>The Snowball</i> (2008); Ed Catmull, <i>Creativity, Inc.</i> (2014); Chip &amp; Dan Heath, <i>Made to Stick</i> (2007); Jon Gertner, <i>The Idea Factory</i> (2012); Võ Nguyên Giáp, <i>Điện Biên Phủ – Điểm hẹn lịch sử</i> (2000); Nghị quyết 120/NQ-CP (2017) của Chính phủ Việt Nam.</li></ul><div class="box note"><span class="bt">Về bản quyền</span><p>Tài liệu này là bản <b>diễn giải và bình luận</b> bằng tiếng Việt nhằm mục đích học tập, không thay thế nguyên tác. Các câu của Maxwell và những người ông trích dẫn được kể lại bằng lời của tài liệu, chỉ giữ vài cụm ngắn. Hình ảnh mở đầu mỗi chương, các ví dụ ngoài sách, phần Sáu cặp cân bằng và các mục Đọc tỉnh táo là phần bổ sung của người biên soạn, không có trong sách gốc.</p></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>❦</p>
+    <p>Người thành công nghĩ như thế nào · Bản đọc hiểu và chiêm nghiệm tiếng Việt<br>Biên soạn cùng Claude · tháng 12/2026</p>
+    <p><a href="#home">Về trang đầu ↑</a></p>
+  </div>
+</footer>
+<div class="fab" aria-label="Điều hướng nhanh">
+  <a class="back3d" id="kwBackBtn" href="tang1.html" title="Quay lại đúng chỗ đang đọc ở Tầng 1"><span class="ic">↩</span>TẦNG 1</a>
+  <a href="#chon-tang" class="home3d" title="Về chỗ chọn ba tầng đọc"><span class="ic">⌂</span>HOME</a>
+</div>
+<button type="button" class="toc-btn" id="btnToc" title="Mở mục lục"><span class="ic">☰</span>MỤC LỤC</button>
+<div id="scrim"></div>
+<aside id="drawer" aria-label="Mục lục nhanh">
+  <div class="dh"><b>Mục lục</b><button type="button" class="x" id="btnClose" aria-label="Đóng">×</button></div>
+  <div id="drawerBody"></div>
+</aside>
+
+<script>
+(function(){
+  var toc=document.getElementById('muc-luc'), body=document.getElementById('drawerBody');
+  var drawer=document.getElementById('drawer'), scrim=document.getElementById('scrim');
+  if(toc){ var c=toc.cloneNode(true); c.removeAttribute('id'); body.appendChild(c); }
+  function openD(){ drawer.classList.add('open'); scrim.classList.add('open'); }
+  function closeD(){ drawer.classList.remove('open'); scrim.classList.remove('open'); }
+  document.getElementById('btnToc').addEventListener('click',openD);
+  [].forEach.call(document.querySelectorAll('.open-toc'),function(a){a.addEventListener('click',function(e){e.preventDefault();openD();});});
+  document.getElementById('btnClose').addEventListener('click',closeD);
+  scrim.addEventListener('click',closeD);
+  body.addEventListener('click',function(e){ if(e.target.closest('a')) closeD(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeD(); });
+
+
+  var bar=document.getElementById('progress');
+  function prog(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?(window.scrollY/h*100):0)+'%';
+  }
+  window.addEventListener('scroll',prog,{passive:true}); prog();
+
+  // open TOC chapter group automatically when a section link is targeted
+  function openTarget(){
+    var id=location.hash.slice(1); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    var d=el.closest('details'); if(d) d.open=true;
+  }
+  window.addEventListener('hashchange',openTarget);
+})();
+</script>
+<script>(function(){
+ try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+ var fromHome=false;try{fromHome=sessionStorage.getItem('kwHome')==='1';sessionStorage.removeItem('kwHome');}catch(e){}
+ function top(){window.scrollTo(0,0);}
+ if(location.hash==='#chon-tang'&&!fromHome){try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}top();window.addEventListener('load',top);}
+ else if(!location.hash){top();window.addEventListener('load',top);}
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.home3d, a[href$="#chon-tang"]');if(a){try{sessionStorage.setItem('kwHome','1');}catch(err){}}},true);
+})();</script>
+<script>(function(){var b=document.getElementById('kwBackBtn');var u=null;try{u=sessionStorage.getItem('kwBack');}catch(e){}if(u){b.href=u;b.classList.add('show');}b.addEventListener('click',function(){try{sessionStorage.removeItem('kwBack');}catch(e){}});})();</script>
+<!--SUA-BEGIN-->
+<style id="sua-style">
+#suabar{position:fixed;left:14px;bottom:18px;z-index:9999;display:flex;flex-direction:column;gap:8px;font-family:"Times New Roman",serif}
+#suabar button{font:bold 17.6px "Times New Roman",serif;letter-spacing:.04em;padding:11px 16px;border-radius:24px;border:1px solid #2b4f4c;cursor:pointer;color:#fff;background:#2f6f6a;box-shadow:0 4px 0 #1e4744,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.img{background:#55663a;border-color:#3a4727;box-shadow:0 4px 0 #3a4727,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.del{background:#6a5f4e;border-color:#4a4134;box-shadow:0 4px 0 #4a4134,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.save{background:#a3702a;border-color:#6e4a18;box-shadow:0 4px 0 #6e4a18,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.off{background:#7d2f2b;border-color:#5e1c18;box-shadow:0 4px 0 #5e1c18,0 6px 12px rgba(0,0,0,.25)}
+#suabar .note{background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:8px 12px;font-size:16.5px;max-width:260px;line-height:1.4;color:#2f2a22;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+body.sua-on [data-sid]:hover{outline:2px dashed #a3702a;outline-offset:2px}
+body.sua-on [data-sid]:focus-within{outline:2px solid #2f6f6a}
+body.sua-on .sua-changed{background:#fff3c4}
+#suafmt{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:9999;display:none;flex-wrap:wrap;align-items:center;gap:6px;max-width:min(760px,calc(100vw - 340px));background:#fffdf3;border:1px solid #e2d4a8;border-radius:14px;padding:8px 10px;box-shadow:0 4px 16px rgba(0,0,0,.2);font:16.5px "Times New Roman",serif;color:#2f2a22}
+#suafmt .lb{font-weight:bold;margin-right:2px}
+#suafmt button{font:bold 17.6px "Times New Roman",serif;min-width:34px;height:34px;padding:0 8px;border:1px solid #cdbf94;border-radius:8px;background:#fff;color:#2f2a22;cursor:pointer}
+#suafmt button:hover{background:#f6ecd0}
+#suafmt select{font:16.5px "Times New Roman",serif;height:34px;border:1px solid #cdbf94;border-radius:8px;background:#fff;padding:0 4px}
+#suafmt .sw{width:26px;min-width:26px;height:26px;padding:0;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #bbb}
+#suafmt .sep{width:1px;height:26px;background:#e2d4a8;margin:0 2px}
+@media (max-width:900px){#suafmt{top:56px;bottom:auto;max-width:calc(100vw - 20px)}}
+@media print{#suabar,#suafmt{display:none}}
+</style>
+<script id="sua-script">
+(function(){
+  var local = location.protocol === 'file:' || /[?&]sua=1/.test(location.search);
+  if (!local) return;
+  var BL = 'h1,h2,h3,h4,h5,h6,p,li,td,th,figcaption,blockquote,dt,dd,div';
+  function leaves(){
+    return [].filter.call(document.body.querySelectorAll(BL), function(e){
+      return !e.closest('#suabar,#suafmt,script,style,svg,noscript') && !e.querySelector(BL) && (e.textContent.trim() || e.querySelector('img'));
+    });
+  }
+  var P = {};
+  var seq = 0, orig = {}, editing = false, dirty = false;
+  function clean(h){ return h.replace(/\s(data-sid|contenteditable|spellcheck)="[^"]*"/g, '').replace(/\s?class="sua-changed"/g, ''); }
+  function init(){
+    var dataEl = document.getElementById('sua-data');
+    try { if (dataEl) P = JSON.parse(dataEl.textContent); } catch(err) {}
+    var L = leaves();
+    L.forEach(function(e){ var s = +e.getAttribute('data-sid'); if (s > seq) seq = s; });
+    Object.keys(P).forEach(function(s){ if (+s > seq) seq = +s; });
+    L.forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (!s || orig[s]) { seq++; s = String(seq); e.setAttribute('data-sid', s); }
+      orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+    });
+  }
+  function collect(){
+    var seen = {}, prev = null, n = 0;
+    leaves().forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (s && !seen[s] && orig[s]) {
+        seen[s] = 1;
+        if (e.innerHTML !== orig[s].html) {
+          var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+          p.after = clean(e.innerHTML);
+        }
+        prev = s;
+      } else {
+        seq++; s = String(seq); e.setAttribute('data-sid', s);
+        var cl = (e.className || '').replace('sua-changed', '').trim();
+        P[s] = { before: null, tag: e.tagName.toLowerCase(), anchor: prev, after: clean(e.innerHTML) };
+        if (cl) P[s].cls = cl;
+        if (prev) P[s].anchorText = (P[prev] && P[prev].before != null) ? P[prev].before : (orig[prev] ? orig[prev].text : null);
+        if (e.getAttribute('style')) P[s].style = e.getAttribute('style');
+        orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+        seen[s] = 1; prev = s;
+      }
+    });
+    Object.keys(orig).forEach(function(s){
+      if (seen[s]) return;
+      if (P[s] && P[s].before === null) { delete P[s]; return; }
+      var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+      p.deleted = true;
+    });
+    Object.keys(P).forEach(function(s){ n++; });
+    return n;
+  }
+  function save(){
+    var n = collect();
+    var root = document.documentElement.cloneNode(true);
+    var bar = root.querySelector('#suabar'); if (bar) bar.remove(); var fm = root.querySelector('#suafmt'); if (fm) fm.remove();
+    var b = root.querySelector('body'); b.removeAttribute('contenteditable'); b.classList.remove('sua-on');
+    [].forEach.call(root.querySelectorAll('.sua-changed'), function(e){ e.classList.remove('sua-changed'); if (!e.className) e.removeAttribute('class'); });
+    var old = root.querySelector('#sua-data'); if (old) old.remove();
+    var d = document.createElement('script'); d.type = 'application/json'; d.id = 'sua-data';
+    d.textContent = JSON.stringify(P).replace(/</g, '\\u003c');
+    root.querySelector('body').appendChild(d);
+    var html = '<!DOCTYPE html>\n' + root.outerHTML;
+    var name = (location.pathname.split('/').pop() || 'trang.html').replace(/(-DA-SUA)?\.html?$/i, '') + '-DA-SUA.html';
+    var blob = new Blob([html], { type: 'text/html' });
+    function fallback(){
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      dirty = false;
+      note('Đã lưu tệp <b>' + name + '</b> (' + n + ' chỗ sửa) vào thư mục <b>Downloads (Tải về)</b>. Bấm Ctrl+J để xem. Gửi tệp này vào chat cho Claude.');
+    }
+    if (window.showSaveFilePicker) {
+      window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Trang HTML', accept: { 'text/html': ['.html'] } }] })
+        .then(function(h){ return h.createWritable().then(function(w){ return w.write(blob).then(function(){ return w.close(); }); }).then(function(){
+          dirty = false;
+          note('Đã lưu tệp <b>' + h.name + '</b> (' + n + ' chỗ sửa) vào đúng thư mục bạn vừa chọn. Gửi tệp này vào chat cho Claude.');
+        }); })
+        .catch(function(err){ if (err && err.name === 'AbortError') { note('Bạn đã bấm Hủy, chưa lưu. Bấm <b>💾 LƯU</b> lại khi sẵn sàng.'); } else { fallback(); } });
+    } else { fallback(); }
+  }
+  var bar, btnEdit, btnSave, btnImg, btnDel, fileIn, noteEl, lastRange = null;
+  document.addEventListener('selectionchange', function(){
+    if (!editing) return;
+    var sel = window.getSelection();
+    if (sel && sel.rangeCount && !(sel.anchorNode && sel.anchorNode.parentElement && sel.anchorNode.parentElement.closest('#suabar,#suafmt'))) lastRange = sel.getRangeAt(0).cloneRange();
+  });
+  function curLeaf(){
+    var n = lastRange && lastRange.startContainer; if (!n) return null;
+    var el = n.nodeType === 1 ? n : n.parentElement;
+    return el && el.closest('[data-sid]');
+  }
+  function removeBox(){
+    var n = lastRange && lastRange.startContainer;
+    var el = n && (n.nodeType === 1 ? n : n.parentElement);
+    if (!el || el.closest('#suabar,#suafmt')) { note('Hãy bấm vào khung hoặc đoạn muốn xóa trước, rồi bấm <b>🗑 XÓA KHUNG</b>.'); return; }
+    function desc(x){ var t = (x.innerText || x.textContent || '').replace(/\s+/g, ' ').trim(); return x.querySelector('img') && !t ? 'hình này' : (t ? '«' + t.slice(0, 60) + (t.length > 60 ? '…' : '') + '»' : 'khung trống này'); }
+    var outer = el.closest('aside, figure, blockquote, .sua-img, .kbox, .callout, .tip, .chars, .guide2');
+    var inner = el.closest('li, p, h1, h2, h3, h4, h5, h6, td, [data-sid]');
+    var box = null;
+    if (outer && outer !== document.body) {
+      if (window.confirm('Xóa CẢ KHUNG ' + desc(outer) + '?')) box = outer;
+      else if (inner && inner !== outer && outer.contains(inner) && window.confirm('Chỉ xóa ĐOẠN ' + desc(inner) + '?')) box = inner;
+      else return;
+    } else if (inner && inner !== document.body) {
+      if (!window.confirm('Xóa ' + desc(inner) + '?')) return;
+      box = inner;
+    } else { note('Không tìm thấy khung để xóa ở chỗ này.'); return; }
+    box.parentNode.removeChild(box);
+    dirty = true; lastRange = null;
+    note('Đã xóa. Muốn lấy lại: bấm Ctrl+Z ngay, hoặc mở lại tệp trước khi lưu. Xong bấm <b>💾 LƯU</b>.');
+  }
+  function insertImage(file){
+    var leaf = curLeaf();
+    if (!leaf) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi chèn hình lại.'); return; }
+    var rd = new FileReader();
+    rd.onload = function(){
+      var im = new Image();
+      im.onload = function(){
+        var W = Math.min(1100, im.naturalWidth), H = Math.round(im.naturalHeight * W / im.naturalWidth);
+        var c = document.createElement('canvas'); c.width = W; c.height = H;
+        var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(im, 0, 0, W, H);
+        var url = c.toDataURL('image/jpeg', 0.82);
+        var cap = window.prompt('Chú thích dưới hình (có thể để trống):', '') || '';
+        var p = document.createElement('p'); p.className = 'sua-img';
+        p.setAttribute('style', 'text-align:center;margin:1.2em 0');
+        p.innerHTML = '<img src="' + url + '" alt="' + cap.replace(/"/g, '&quot;') + '" style="max-width:100%;height:auto;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.18)">' + (cap ? '<br><i style="font-size:.9em;color:#6a5f4e">' + cap.replace(/</g, '&lt;') + '</i>' : '');
+        leaf.parentNode.insertBefore(p, leaf.nextSibling);
+        p.classList.add('sua-changed'); dirty = true;
+        note('Đã chèn hình bên dưới đoạn bạn chọn. Muốn bỏ hình: bấm vào hình rồi nhấn Delete. Xong bấm <b>💾 LƯU</b>.');
+      };
+      im.src = rd.result;
+    };
+    rd.readAsDataURL(file);
+  }
+
+  var fmt;
+  function restore(){
+    if (!lastRange) return false;
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(lastRange); return true;
+  }
+  function cmd(name, val, css){
+    if (!restore()) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi trước, rồi mới chọn màu, cỡ chữ hay kiểu chữ.'); return; }
+    if (lastRange.collapsed && name !== 'removeFormat') { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi (kéo chuột qua chữ), rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, css !== false);
+    document.execCommand(name, false, val);
+    dirty = true;
+    var sel = window.getSelection(); if (sel.rangeCount) lastRange = sel.getRangeAt(0).cloneRange();
+  }
+  function setSize(px){
+    if (!restore() || lastRange.collapsed) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi cỡ, rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, false);
+    document.execCommand('fontSize', false, '7');
+    [].forEach.call(document.querySelectorAll('font[size="7"]'), function(f){
+      var sp = document.createElement('span'); sp.style.fontSize = px + 'px'; sp.style.lineHeight = '1.5';
+      while (f.firstChild) sp.appendChild(f.firstChild);
+      f.parentNode.replaceChild(sp, f);
+    });
+    dirty = true;
+  }
+  function buildFmt(){
+    fmt = document.createElement('div'); fmt.id = 'suafmt'; fmt.setAttribute('contenteditable', 'false');
+    function btn(label, title, fn, cls, bg){
+      var b = document.createElement('button'); b.type = 'button'; b.innerHTML = label; b.title = title; if (cls) b.className = cls; if (bg) b.style.background = bg;
+      b.onmousedown = function(e){ e.preventDefault(); }; b.onclick = fn; fmt.appendChild(b); return b;
+    }
+    function sel(title, opts, fn){
+      var x = document.createElement('select'); x.title = title;
+      opts.forEach(function(o){ var op = document.createElement('option'); op.value = o[0]; op.textContent = o[1]; x.appendChild(op); });
+      x.onchange = function(){ if (x.value) fn(x.value); x.selectedIndex = 0; }; fmt.appendChild(x); return x;
+    }
+    function sep(){ var d = document.createElement('span'); d.className = 'sep'; fmt.appendChild(d); }
+    var lb = document.createElement('span'); lb.className = 'lb'; lb.textContent = 'Chữ:'; fmt.appendChild(lb);
+    btn('<b>B</b>', 'In đậm (Ctrl+B)', function(){ cmd('bold', null, false); });
+    btn('<i>I</i>', 'In nghiêng (Ctrl+I)', function(){ cmd('italic', null, false); });
+    btn('<u>U</u>', 'Gạch dưới (Ctrl+U)', function(){ cmd('underline', null, false); });
+    sep();
+    sel('Cỡ chữ', [['', 'Cỡ chữ'], ['15', 'Nhỏ (15)'], ['17', 'Hơi nhỏ (17)'], ['19', 'Vừa (19)'], ['22', 'To (22)'], ['26', 'Rất to (26)'], ['32', 'Tiêu đề (32)']], function(v){ setSize(v); });
+    sel('Kiểu chữ', [['', 'Kiểu chữ'], ['Times New Roman', 'Times New Roman'], ['Arial', 'Arial'], ['Tahoma', 'Tahoma'], ['Verdana', 'Verdana'], ['Georgia', 'Georgia'], ['Segoe UI', 'Segoe UI']], function(v){ cmd('fontName', v); });
+    sep();
+    var lb2 = document.createElement('span'); lb2.className = 'lb'; lb2.textContent = 'Màu:'; fmt.appendChild(lb2);
+    [['#2f2a22', 'Đen'], ['#7d2f2b', 'Đỏ rượu'], ['#c0392b', 'Đỏ tươi'], ['#a3702a', 'Vàng đất'], ['#55663a', 'Xanh rêu'], ['#2f6f6a', 'Xanh ngọc'], ['#2c5d8a', 'Xanh dương'], ['#5b3f63', 'Tím mận']].forEach(function(c){
+      btn('', 'Chữ màu ' + c[1], function(){ cmd('foreColor', c[0]); }, 'sw', c[0]);
+    });
+    sep();
+    btn('<span style="background:#fff1a8;padding:0 4px">Tô vàng</span>', 'Tô nền vàng cho chữ', function(){ cmd('hiliteColor', '#fff1a8'); });
+    btn('Xóa định dạng', 'Bỏ màu, cỡ, kiểu chữ của đoạn đang bôi đen', function(){ cmd('removeFormat', null, false); });
+    document.body.appendChild(fmt);
+  }
+  function note(h){ noteEl.innerHTML = h; noteEl.style.display = h ? 'block' : 'none'; }
+  function toggle(){
+    editing = !editing;
+    document.body.contentEditable = editing ? 'true' : 'false';
+    document.body.spellcheck = false;
+    document.body.classList.toggle('sua-on', editing);
+    bar.setAttribute('contenteditable', 'false');
+    btnEdit.textContent = editing ? '✓ XONG SỬA' : '✎ SỬA';
+    btnEdit.className = editing ? 'off' : '';
+    btnSave.style.display = editing || dirty ? 'block' : 'none';
+    btnImg.style.display = editing ? 'block' : 'none';
+    btnDel.style.display = editing ? 'block' : 'none';
+    if (fmt) fmt.style.display = editing ? 'flex' : 'none';
+    note(editing ? 'Bấm vào chữ bất kỳ để sửa, như sửa Word. Ctrl+Z để hoàn tác. Đổi màu, cỡ, kiểu chữ: <b>bôi đen</b> chữ rồi chọn trên thanh <b>Chữ / Màu</b>. Thêm hình: bấm vào đoạn văn rồi bấm <b>🖼 CHÈN HÌNH</b>. Xóa một khung hay đoạn (kể cả khung trống): bấm vào nó rồi bấm <b>🗑 XÓA KHUNG</b> (hoặc dán hình bằng Ctrl+V). Xong bấm <b>💾 LƯU</b>.' : '');
+  }
+  function build(){
+    bar = document.createElement('div'); bar.id = 'suabar'; bar.setAttribute('contenteditable', 'false');
+    noteEl = document.createElement('div'); noteEl.className = 'note'; noteEl.style.display = 'none';
+    btnEdit = document.createElement('button'); btnEdit.textContent = '✎ SỬA'; btnEdit.onclick = toggle;
+    btnSave = document.createElement('button'); btnSave.className = 'save'; btnSave.textContent = '💾 LƯU'; btnSave.style.display = 'none'; btnSave.onclick = save;
+    fileIn = document.createElement('input'); fileIn.type = 'file'; fileIn.accept = 'image/*'; fileIn.style.display = 'none';
+    fileIn.onchange = function(){ if (fileIn.files[0]) insertImage(fileIn.files[0]); fileIn.value = ''; };
+    btnImg = document.createElement('button'); btnImg.className = 'img'; btnImg.textContent = '🖼 CHÈN HÌNH'; btnImg.style.display = 'none';
+    btnImg.onmousedown = function(e){ e.preventDefault(); };
+    btnImg.onclick = function(){ if (!curLeaf()) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi bấm 🖼 CHÈN HÌNH.'); return; } fileIn.click(); };
+    btnDel = document.createElement('button'); btnDel.className = 'del'; btnDel.textContent = '🗑 XÓA KHUNG'; btnDel.style.display = 'none';
+    btnDel.onmousedown = function(e){ e.preventDefault(); }; btnDel.onclick = removeBox;
+    bar.appendChild(noteEl); bar.appendChild(btnDel); bar.appendChild(btnImg); bar.appendChild(btnSave); bar.appendChild(btnEdit); bar.appendChild(fileIn);
+    document.body.appendChild(bar);
+  }
+  document.addEventListener('click', function(e){
+    if (!editing) return;
+    var a = e.target.closest && e.target.closest('a');
+    if (a && !a.closest('#suabar,#suafmt')) { e.preventDefault(); }
+  }, true);
+  document.addEventListener('input', function(e){
+    if (!editing) return;
+    dirty = true;
+    var el = e.target.nodeType === 1 ? e.target : e.target.parentElement;
+    var sel = window.getSelection(); var n = sel && sel.anchorNode;
+    var leaf = n && (n.nodeType === 1 ? n : n.parentElement); leaf = leaf && leaf.closest('[data-sid]');
+    if (leaf) leaf.classList.add('sua-changed');
+  }, true);
+  document.addEventListener('paste', function(e){
+    if (!editing) return;
+    e.preventDefault();
+    var cd = e.clipboardData || window.clipboardData;
+    var items = cd && cd.items ? [].slice.call(cd.items) : [];
+    var imgItem = items.filter(function(it){ return it.kind === 'file' && /^image\//.test(it.type); })[0];
+    if (imgItem) { insertImage(imgItem.getAsFile()); return; }
+    var t = cd.getData('text/plain');
+    document.execCommand('insertText', false, t);
+  }, true);
+  document.addEventListener('drop', function(e){
+    if (!editing) return;
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    e.preventDefault();
+    if (f && /^image\//.test(f.type)) {
+      var r = document.caretRangeFromPoint && document.caretRangeFromPoint(e.clientX, e.clientY);
+      if (r) lastRange = r;
+      insertImage(f);
+    }
+  }, true);
+  document.addEventListener('dragover', function(e){ if (editing) e.preventDefault(); }, true);
+  window.addEventListener('beforeunload', function(e){ if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+  function start(){ init(); build(); buildFmt(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!--SUA-END-->
+<script id="gon-bando-js">(function(){function op(){var d=document.querySelector('details.sodo-gap');if(d)d.open=true;}
+function chk(){if(location.hash==='#bd-1'||location.hash==='#ban-do')op();}chk();window.addEventListener('hashchange',chk);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$="#bd-1"],a[href$="#ban-do"]');if(a)op();},true);})();</script><script id="lang-sw-js">(function(){function f(){var n=document.querySelector('nav.tiernav'),b=document.getElementById('btnToc');if(!n||!b)return;b.style.top=(n.getBoundingClientRect().height+8)+'px';}window.addEventListener('load',f);window.addEventListener('resize',f);f();})();</script></body>
+</html>
