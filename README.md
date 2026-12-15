@@ -9,7 +9,7 @@ Trang chủ: **https://luongdang-blog.github.io**
 | Sách tóm tắt – phân tích | `sach/` | /sach/ |
 
 Kiểu chữ, màu, thanh menu dùng chung: `assets/site.css`.
-Thêm sách: đặt file bài phân tích vào `sach/` (tên không dấu, nối bằng gạch ngang), rồi thêm một dòng vào mảng `BOOKS` trong `sach/index.html`, điền `url`.
+Thêm sách: mỗi cuốn một thư mục trong `sach/` (index.html = Tầng 3, tang1.html, tang2.html, en-*.html, img/), rồi thêm một khối vào mảng `BOOKS` trong `sach/index.html`.
 
 ## Mục Nhạc
 
