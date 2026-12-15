@@ -92,18 +92,6 @@ a.book:hover{transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(40,50,
 {
 /* Thêm sách mới: chép một dòng {…} bên dưới, sửa nội dung. url để trống = chưa đăng. */
 const BOOKS = [
-  {title:'Introducing Ken Wilber', orig:'Concepts for an Evolving World', author:'Lew Howard', year:'2005', topic:'Triết học & tâm thức',
-   color:'#6b5a7f', summary:'Nhập môn tư tưởng "tích hợp" của Ken Wilber, chia thành từng khái niệm dễ hiểu: bức tranh lớn, bốn góc phần tư, holon.',
-   tags:['Ken Wilber','Tích hợp','Tâm thức'], url:''},
-  {title:'The Art of Systems Thinking', orig:'Nghệ thuật tư duy hệ thống', author:"Joseph O'Connor & Ian McDermott", year:'1997', topic:'Tư duy & quản trị',
-   color:'#2f6f6a', summary:'Nhìn sự việc như một hệ thống: vòng phản hồi, độ trễ, đòn bẩy. Công cụ để hiểu vì sao giải pháp nhanh thường làm vấn đề quay lại.',
-   tags:['Tư duy hệ thống','Ra quyết định','Kinh doanh'], url:''},
-  {title:'First Principles', orig:'Những nguyên lý đầu tiên', author:'Herbert Spencer', year:'1862', topic:'Triết học & tâm thức',
-   color:'#3f5674', summary:'Tác phẩm mở đầu hệ thống "triết học tổng hợp" của Spencer: cái Không thể biết, cái Có thể biết, và quy luật tiến hóa áp dụng cho mọi lĩnh vực.',
-   tags:['Tiến hóa','Triết học','Thế kỷ 19'], url:''},
-  {title:'Nhân sinh chỉ có một việc', orig:'人生只有一件事', author:'Kim Duy Thuần', year:'2021', topic:'Sống & tu dưỡng',
-   color:'#7a3b47', summary:'Nhật ký mười năm "học sống" của nhà sáng lập Business Weekly Đài Loan. Mười bốn bài theo bốn chặng: Thấy, Chuyển, Bớt, Về.',
-   tags:['Học sống','Lãnh đạo','Nhận lỗi'], url:''}
 ];
 const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const strip = s => String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/gi,'d').toLowerCase();
@@ -134,7 +122,8 @@ function render(){
         <div class="meta">${b.url?'<span class="status">Đọc bài phân tích →</span>':'<span class="status wait">Đang biên soạn</span>'}</div>
       </div></${tag}>`;
   }).join('');
-  document.getElementById('empty').style.display = list.length ? 'none' : 'block';
+  const em=document.getElementById('empty'); em.textContent = BOOKS.length ? 'Không có cuốn nào khớp.' : 'Kệ sách đang được sắp xếp lại. Sách mới sẽ sớm có mặt.'; em.style.display = list.length ? 'none' : 'block';
+  document.getElementById('chips').style.display = BOOKS.length ? 'flex' : 'none';
 }
 document.getElementById('q').addEventListener('input', render);
 chips(); render();
