@@ -1,0 +1,583 @@
+<!DOCTYPE html><html lang="vi"><head>
+<meta name="form-github" content="24px"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Một chiếc áo dài, mười hai cửa hiệu · Nhân sinh chỉ có một việc qua một câu chuyện (Tầng 1)</title><style>
+:root{--paper:#fdf8e1;--card:#fffdf3;--ink:#2f2a22;--ink2:#6a5f4e;--line:#e2d4a8;
+--wine:#7d2f2b;--moss:#55663a;--ochre:#a3702a;--stone:#3f5a6b;--plum:#5b3f63;--rose:#9b3d55;--brown:#6b4f2a;--teal:#2f6f6a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Times New Roman",Times,serif;font-size:20.6px;line-height:1.5}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px 40px}
+header.top{background:var(--wine);color:#fff8ec;padding:34px 18px 28px;text-align:center;position:relative}
+header.top .k{letter-spacing:.25em;font-size:14.9px;opacity:.85}
+header.top h1{margin:.15em 0 .05em;font-size:59.4px;font-weight:normal;letter-spacing:.02em}
+header.top .s{font-style:italic;font-size:24px;opacity:.92}
+header.top .t{margin-top:.8em;font-size:16px;opacity:.8}
+.sowhat{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:center;margin:30px 0 8px}
+.sowhat .big{font-size:26.3px;line-height:1.45}
+.sowhat .big b{color:var(--wine)}
+.sowhat ul{margin:.6em 0 0;padding-left:1.1em;color:var(--ink2);font-size:19.4px}
+.quote{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ochre);border-radius:8px;padding:16px 20px;font-style:italic;font-size:21.7px;color:var(--brown)}
+.quote small{display:block;font-style:normal;font-size:16px;color:var(--ink2);margin-top:.4em}
+h2.band{text-align:center;color:var(--wine);font-weight:normal;font-size:38.9px;margin:38px 0 4px;letter-spacing:.03em}
+h2.band span{display:block;font-size:19.4px;color:var(--ink2);font-style:italic;letter-spacing:0;margin-top:2px}
+.rule{width:120px;height:2px;background:var(--ochre);margin:12px auto 24px;opacity:.7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .hd{color:#fff;padding:10px 14px;font-size:22.9px;display:flex;align-items:center;gap:10px}
+.card .hd .n{font-size:17.1px;background:rgba(255,255,255,.22);border-radius:50%;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.card .ic{display:flex;justify-content:center;padding:14px 0 4px}
+.card .ic svg{width:230px;height:168px}
+.card .ess{text-align:center;font-style:italic;font-size:20.6px;padding:2px 16px 8px;line-height:1.4}
+.card ul{margin:0;padding:0 16px 0 34px;font-size:18.9px;flex:1}
+.card ul li{margin:.3em 0}
+.card .ap{margin:12px 14px 14px;padding:9px 12px;border-radius:7px;font-size:17.7px;line-height:1.4}
+.card .ap b{font-variant:small-caps;letter-spacing:.04em}
+.card .ch{font-size:15.4px;color:var(--ink2);padding:0 14px 12px;text-align:right}
+.card .ch a{color:inherit}
+.card.wide{grid-column:span 3;flex-direction:row}
+.wheel{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center}
+.wheel svg{width:100%;height:auto}
+.wheel .side{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px}
+.wheel .side h3{margin:0 0 .4em;color:var(--teal);font-weight:normal;font-size:26.3px}
+.wheel .side ol{margin:.3em 0 .6em;padding-left:1.3em}
+.wheel .side li{margin:.35em 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.three div{text-align:center;border-radius:8px;padding:9px 6px;font-size:17.1px;line-height:1.35;color:#fff}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.lv{border-radius:10px;padding:16px 18px;border:1px solid var(--line);background:var(--card)}
+.lv .h{font-size:24px;margin-bottom:.15em}
+.lv .m{font-size:16px;color:var(--ink2);letter-spacing:.08em}
+.lv p{margin:.5em 0 0;font-size:18.9px}
+footer{text-align:center;color:var(--ink2);font-size:16px;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:820px){
+ header.top h1{font-size:43.4px}
+ .sowhat,.wheel{grid-template-columns:1fr}
+ .grid,.levels{grid-template-columns:1fr}
+ .card.wide{grid-column:auto;flex-direction:column}
+ h2.band{font-size:30.9px}
+}
+
+.story{max-width:740px;margin:0 auto}
+.story p{text-align:justify;margin:.7em 0;font-size:21.7px;line-height:1.7}
+.story .pre{font-style:italic;color:var(--ink2);text-align:center;font-size:20px;margin:26px auto 10px;max-width:640px}
+.leg{margin:46px 0 10px;text-align:center;scroll-margin-top:60px}
+.leg .no{display:inline-block;font-size:16px;letter-spacing:.2em;color:var(--ochre)}
+.leg h2{font-weight:normal;color:var(--wine);font-size:35.4px;margin:.15em 0 .05em}
+.leg .pl{font-variant:small-caps;letter-spacing:.12em;color:var(--ink2);font-size:18.3px}
+.leg .orn{color:var(--ochre);margin-top:6px}
+.story p.first::first-letter{float:left;font-size:3.4em;line-height:.85;margin:.06em .1em 0 0;color:var(--wine)}
+.story .say{font-style:italic}
+.note{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--ochre);border-radius:8px;padding:12px 16px;margin:18px 0;font-size:20px;line-height:1.6}
+.keys{width:100%;border-collapse:collapse;font-size:18.9px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.keys th{background:var(--wine);color:#fff8ec;font-weight:normal;padding:9px 10px;text-align:left}
+.keys td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top}
+.keys td:first-child{white-space:nowrap;color:var(--ochre)}
+.keys a{color:var(--wine)}
+.keyintro{max-width:760px;margin:0 auto 16px;text-align:center}
+@media (max-width:640px){.leg,h2.band{scroll-margin-top:140px!important}.story p{font-size:20.6px;text-align:left}.leg h2{font-size:28.6px}.keys td:first-child{white-space:normal}}
+
+.tiernav{position:sticky;top:0;z-index:50;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;background:#5e2420;padding:7px 10px;font-size:17.1px}
+.tiernav a{color:#f8e6d8;text-decoration:none;padding:4px 12px;border-radius:16px;border:1px solid rgba(255,255,255,.25)}
+.tiernav a.on{background:#fff8ec;color:#7d2f2b}
+.card .ch a,.deep a,.lv .m a{color:inherit}
+a.lvlink{text-decoration:none;color:inherit;display:block}
+a.lvlink .lv:hover{box-shadow:0 3px 10px rgba(80,50,20,.18)}
+.more{display:block;text-align:right;font-size:16.6px;padding:0 14px 6px;color:var(--wine)}
+
+.tierbox{margin-top:20px}
+.tierbox .guide{font-size:19.4px;line-height:1.5;margin:0 0 14px;background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:12px 16px}
+.tierbox .guide .gt{display:block;font-weight:bold;color:#7d2f2b;margin-bottom:4px}
+.tierbox .guide b{color:#7d2f2b}
+a.btn3d{display:block;text-decoration:none;color:#fff8ec;text-align:center;margin:0 0 18px;padding:15px 16px 13px;border-radius:12px;
+ background:linear-gradient(180deg,#d04a40 0%,#ad3229 55%,#8e2620 100%);border:1px solid #6e1d18;
+ box-shadow:0 7px 0 #5e1c18,0 11px 18px rgba(60,20,15,.38),inset 0 2px 0 rgba(255,255,255,.35);
+ text-shadow:0 1px 1px rgba(0,0,0,.4);transition:transform .08s,box-shadow .08s;border-bottom:0}
+a.btn3d b{display:block;font-size:24px;letter-spacing:.03em;line-height:1.3}
+a.btn3d small{display:block;font-size:17.7px;opacity:.95;margin-top:2px}
+a.btn3d:hover{background:linear-gradient(180deg,#dc554a 0%,#b93a30 55%,#982b24 100%)}
+a.btn3d:active{transform:translateY(6px);box-shadow:0 1px 0 #5e1c18,0 3px 6px rgba(60,20,15,.3),inset 0 1px 0 rgba(255,255,255,.25)}
+a.btn3d.here{outline:4px solid #e0b43c;outline-offset:3px}
+.tierbox .guide{text-align:left}
+.sowhat{align-items:start!important}
+.kbadge.dark{background:#7d2f2b;color:#fff8ec;box-shadow:0 3px 0 #4a1a16}
+@media (max-width:640px){.kbadge{font-size:19.4px;padding:6px 14px}}
+.kbadge{display:inline-block;background:#f6d46b;color:#4a1a16;font-weight:bold;font-size:25.1px;letter-spacing:.08em;padding:7px 20px;border-radius:30px;box-shadow:0 3px 0 #b8902a;text-shadow:none;opacity:1!important}
+
+.toc-btn{position:fixed;top:58px;right:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:21.7px;letter-spacing:.06em;cursor:pointer;box-shadow:0 4px 14px rgba(150,20,20,.35)}
+.toc-btn:hover{background:#ef3434}
+.toc-btn .ic{font-size:1.35em;line-height:1}
+#drawer{position:fixed;top:0;right:0;height:100%;width:min(380px,88vw);background:#fffdf3;border-left:1px solid #e2d4a8;box-shadow:-6px 0 18px rgba(60,30,10,.15);transform:translateX(105%);transition:transform .28s ease;z-index:70;overflow-y:auto;padding:20px 22px 80px;font-size:19.4px}
+#drawer.open{transform:none}
+#drawer .dh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2d4a8;margin-bottom:10px}
+#drawer .dh b{font-weight:normal;color:#7d2f2b;font-size:1.25em}
+#drawer .x{border:0;background:none;font-size:1.7em;cursor:pointer;color:#6a5f4e}
+#drawer ol{margin:.3em 0;padding-left:0;list-style:none}#drawer li{margin:.4em 0}
+#drawer ol ol{padding-left:1.1em;font-size:.95em}
+#drawer a{color:#2f2a22;text-decoration:none;border-bottom:1px dotted #a3702a}
+#drawer .other{margin-top:16px;padding-top:10px;border-top:1px solid #e2d4a8;font-size:.95em}
+#drawer .other a{display:block;margin:.4em 0;border:0;color:#7d2f2b}
+#scrim{position:fixed;inset:0;background:rgba(40,25,10,.25);z-index:65;display:none}
+#scrim.open{display:block}
+@media (max-width:640px){.toc-btn{top:94px;right:10px;padding:8px 14px 8px 11px;font-size:17.1px}header.top{padding-top:62px!important}}
+h2.band{scroll-margin-top:60px}
+a.home3d{position:fixed;right:18px;bottom:22px;z-index:60;width:70px;height:70px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ text-decoration:none;color:#fff8ec;font-family:"Times New Roman",serif;font-size:14.9px;font-weight:bold;letter-spacing:.05em;line-height:1.1;
+ background:radial-gradient(circle at 35% 30%,#e0605a 0%,#b5352d 45%,#8a241f 100%);border:1px solid #5e1c18!important;
+ box-shadow:0 6px 0 #5e1c18,0 10px 18px rgba(60,20,15,.45),inset 0 2px 0 rgba(255,255,255,.4)!important;text-shadow:0 1px 1px rgba(0,0,0,.4);transition:transform .08s,box-shadow .08s;opacity:1!important}
+a.home3d .ic{font-size:29.7px;line-height:1;margin-bottom:2px}
+a.home3d:hover{background:radial-gradient(circle at 35% 30%,#ea6c65 0%,#c03d34 45%,#952a24 100%)}
+a.home3d:active{transform:translateY(5px);box-shadow:0 1px 0 #5e1c18,0 3px 6px rgba(60,20,15,.35)!important}
+@media (max-width:640px){a.home3d{width:60px;height:60px;right:12px;bottom:16px}}
+
+.chars{max-width:740px;margin:22px auto 6px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 20px;font-size:18.9px;line-height:1.5}
+.chars .ct{color:var(--wine);font-size:24px;margin-bottom:6px;font-variant:small-caps;letter-spacing:.06em}
+.chars .cr{padding:6px 0;border-top:1px dotted var(--line)}.chars .cr:first-of-type{border-top:0}
+.chars .ag{color:var(--ochre);font-size:16.6px}
+.tw{overflow-x:auto}
+
+.kbox{max-width:740px;margin:16px auto 24px;background:#eef5f3;border:1px solid #bcd6d1;border-left:6px solid var(--teal);border-radius:10px;padding:12px 18px 10px;font-size:19.4px;line-height:1.55;text-align:left}
+.kbox .kt{color:var(--teal);font-size:16px;letter-spacing:.14em;margin-bottom:2px}
+.kbox .kn{font-size:24px;color:#1f4f4b;margin-bottom:4px}
+.kbox p{margin:0;font-size:19.4px!important;line-height:1.55!important;text-align:left!important}
+.kbox p+p{margin-top:.65em!important}
+.kbox .kl{margin-top:8px;font-size:19.4px;line-height:1.7;text-align:right;font-weight:bold;color:var(--wine)}
+.kbox .kl a{color:var(--wine);font-weight:bold}
+.ktw{max-width:780px;margin:0 auto;overflow-x:auto}.ktab{width:100%;border-collapse:collapse;font-size:18.9px;line-height:1.5;background:#fffdf3}.ktab th{background:var(--wine,#7d2f2b);color:#fff;font-weight:bold;padding:8px 10px;text-align:left}.ktab td{padding:8px 10px;border-bottom:1px solid #e2d4a8;vertical-align:top;color:#352a20}.ktab td.c{text-align:center;width:44px}.ktab tbody tr:nth-child(even){background:#f7efcd}.ktab a{color:#7d2f2b;font-weight:bold}.ktab tr{scroll-margin-top:120px}@media (max-width:640px){.ktab{font-size:17.1px}.ktab th,.ktab td{padding:6px 7px}}
+.klist{max-width:740px;margin:0 auto;columns:2;column-gap:28px;font-size:18.9px}
+.klist li{margin:.25em 0;break-inside:avoid}
+.klist a{color:var(--wine)}
+
+.kbox{scroll-margin-top:70px}
+@media (max-width:640px){.klist{columns:1}.kbox{margin:14px 0 20px;scroll-margin-top:140px}}
+.guide2{max-width:740px;margin:22px auto 6px;background:#fffdf3;border:2px solid var(--ochre);border-radius:12px;padding:14px 20px 12px;font-size:19.4px;line-height:1.55;scroll-margin-top:70px}
+.guide2 .gt{color:var(--wine);font-size:25.1px;font-variant:small-caps;letter-spacing:.06em;margin-bottom:6px}
+.guide2 ol{margin:0;padding-left:1.3em}
+.guide2 li{margin:.45em 0}
+.guide2 .mk{display:inline-block;font-size:15.4px;letter-spacing:.06em;padding:1px 9px;border-radius:12px;color:#fff;white-space:nowrap;vertical-align:1px}
+.mk.kb{background:var(--teal)}.mk.bk{background:#2f6f6a;border-radius:50%;padding:1px 8px}.mk.hm{background:#b5352d}.mk.tc{background:#d62828}.mk.ch{background:#55663a}
+.mk.ln{background:none;color:var(--wine);text-decoration:underline;padding:0;font-size:18.3px;letter-spacing:0}
+.guide2 .tip{margin-top:8px;font-size:17.7px;color:var(--ink2);font-style:italic}
+@media (max-width:640px){.guide2{scroll-margin-top:140px;padding:12px 14px}}
+</style><style id="gon-trang">
+details.sodo-gap{margin:10px auto 26px;max-width:860px}
+details.sodo-gap>summary{list-style:none;cursor:pointer;text-align:center;font-weight:700;font-size:24px;color:var(--wine,#7a2a25);background:#fffaf0;border:2px solid var(--wine,#7a2a25);border-radius:12px;padding:12px 18px}
+details.sodo-gap>summary::-webkit-details-marker{display:none}
+details.sodo-gap[open]>summary{margin-bottom:14px}
+.guide2 p.gon{font-size:25.1px!important;line-height:1.65;margin:8px 0 0;font-style:normal;color:#1d6b62!important;font-weight:600}
+.guide2 p.gon b{color:#c0392b!important;font-weight:800}
+@media (max-width:640px){.guide2 p.gon{font-size:22.9px!important}}
+</style><style id="lang-sw">
+.langcover{padding:0 0 14px;text-align:left}
+.langsw{display:flex;gap:10px;justify-content:flex-start;align-items:center;flex-wrap:wrap}
+.langsw a{display:inline-block;min-width:118px;text-align:center;padding:10px 18px;border-radius:10px;background:#111;color:#fff!important;border:2px solid #fff;font:700 21.7px/1.2 Arial,"Helvetica Neue",Helvetica,sans-serif!important;letter-spacing:0!important;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.langsw a.on{background:#d32f2f}
+.langsw a:hover{filter:brightness(1.15)}
+.langcover img.bia{display:block;margin:16px auto 0;width:min(300px,78vw);height:auto;border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+@media (min-width:900px){header.lc-row{display:flex;align-items:flex-start;gap:40px;text-align:left;max-width:1180px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+header.lc-row>.langcover{flex:0 0 320px;padding:0}
+header.lc-row>.hdmain{flex:1;min-width:0;text-align:center}
+header.lc-row .langcover img.bia{width:320px;margin:18px 0 0}}
+@media (max-width:640px){.langsw a{min-width:104px;padding:9px 12px;font-size:19.4px!important}}
+</style><style id="chu-to-nguoi-lon">
+/* === Chữ to cho người đọc lớn tuổi: chữ chính 20–21px, chữ phụ ≥18px === */
+nav.tiernav a{font-size:20.6px!important}
+header.top .t,header.top .t i{font-size:20.6px!important}
+header.top .s{font-size:22.9px!important}
+header.top .kbadge{font-size:20.6px!important}
+footer,footer i,.foot{font-size:20.6px!important;line-height:1.6}
+/* Tầng 1 */
+.story p,.story li{font-size:22.9px!important;line-height:1.75}
+.story p.pre{font-size:22.9px!important}
+.leg .no{font-size:20.6px!important;letter-spacing:.06em}
+.leg .pl{font-size:20.6px!important}
+.chars .cr,.chars .cr b{font-size:20.6px!important;line-height:1.55}
+.chars .ag{font-size:20.6px!important}
+.guide2 li,.guide2 li b{font-size:21.7px!important;line-height:1.6}
+.guide2 .tip{font-size:20.6px!important}
+.mk{font-size:19.4px!important}
+aside.kbox .kt{font-size:20.6px!important}
+aside.kbox p{font-size:22.9px!important;line-height:1.7}
+table td,table th{font-size:21.7px!important}
+.lv p{font-size:20.6px!important} .lv .m{font-size:20.6px!important} .lv .h{font-size:22.9px!important}
+.other a{font-size:20.6px!important}
+#drawer li a,#drawer a{font-size:20.6px!important}
+#drawer h5{font-size:20.6px!important}
+h2.band span{font-size:20.6px!important}
+/* Tầng 2 */
+.sec p,.sowhat p{font-size:22.9px!important;line-height:1.65}
+.sec p.lead{font-size:24px!important}
+.bx{font-size:21.7px!important;line-height:1.6}
+.bx .t{font-size:20.6px!important}
+.deep,.deep a{font-size:20.6px!important}
+aside .q{font-size:21.7px!important} aside .q small,.quote small{font-size:20.6px!important;line-height:1.45}
+.toc li a,.toc a{font-size:20.6px!important}
+.three div{font-size:20.6px!important} .three small{font-size:19.4px!important}
+.wheel .side li,.wheel .side p{font-size:21.7px!important}
+/* Tầng 3 (trang đầy đủ) */
+.fab{font-size:20.6px!important}
+.step{font-size:21.7px!important} .step b{font-size:20.6px!important}
+.pair{font-size:21.7px!important} .pair small{font-size:20.6px!important}
+.ch-nav,.ch-nav a{font-size:21.7px!important} .ch-nav a small{font-size:20.6px!important}
+.ch-head .lbl,.part-head .lbl,.cover .tag,.pt-head .lbl{font-size:20.6px!important}
+.ch-head .ent{font-size:22.9px!important}
+#drawer li.sub a{font-size:20.6px!important}
+a.btn3d small{font-size:20.6px!important}
+.tierbox .guide{font-size:21.7px!important}
+/* Nút tròn */
+a.home3d,a.back3d{font-size:18.3px!important} a.back3d{font-size:17.1px!important}
+/* Hình minh họa */
+.figs a.fig{width:200px!important}
+.figs a.fig span{font-size:20.6px!important}
+.figs a.fig::after{font-size:19.4px!important}
+#lb p{font-size:24px!important}
+@media (max-width:640px){.wheel svg g text{font-size:19.4px!important}.wheel svg g text:nth-child(3n+2){font-size:22.9px!important}.wheel svg>text{font-size:21.7px!important}.story p,.sec p,.sowhat p{font-size:21.7px!important}aside.kbox p{font-size:21.7px!important}.figs a.fig{width:calc(50% - 6px)!important}}
+</style><style id="chu-to-nsc">small,footer,.chars .cr,.leg .pl{font-size:20.6px!important}.story p,p.story,.kbox p{font-size:24px!important}@media (max-width:640px){.story p,.kbox p{font-size:22.9px!important}}</style><style id="anh-tac-gia">
+.langcover img.bia{width:min(180px,48vw)!important}
+figure.tacgia{margin:16px auto 0;width:min(400px,92vw);text-align:center}
+figure.tacgia img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+figure.tacgia figcaption{font-size:16px!important;line-height:1.45;margin-top:7px;opacity:.85;font-style:normal;text-align:left}
+@media (min-width:900px){header.lc-row>.langcover{flex:0 0 400px!important}
+header.lc-row .langcover img.bia{width:190px!important;margin:18px auto 0!important;display:block}
+header.lc-row figure.tacgia{width:400px;margin:16px 0 0}}
+</style>
+<style id="hinh-css">
+.figs{display:flex;flex-wrap:wrap;gap:12px;margin:.3em 0 1.2em}
+.figs a.fig{display:block;width:200px;text-decoration:none;color:#6a5f4e;background:#fffdf3;border:1px solid #e2d4a8;border-radius:8px;padding:6px;box-shadow:0 2px 6px rgba(60,40,20,.12)}
+.figs a.fig img{display:block;width:100%;height:120px;object-fit:cover;border-radius:5px}
+.figs a.fig span{font-size:20.6px;line-height:1.35;margin-top:5px;font-style:italic;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.figs a.fig:hover,.figs a.fig:focus{border-color:#7d2f2b}
+.figs a.fig::after{content:"🔍 bấm để xem lớn";display:block;font-size:20.6px;color:#7d2f2b;margin-top:3px}
+#lb{position:fixed;inset:0;z-index:200;background:rgba(20,14,10,.88);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:94vw;max-height:76vh;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+#lb p{color:#fff8ec;font-size:24px;line-height:1.5;max-width:760px;text-align:center;margin:12px 0 0}
+#lb button{position:absolute;top:12px;right:16px;width:52px;height:52px;border-radius:50%;border:0;background:#7d2f2b;color:#fff;font-size:34.3px;cursor:pointer}
+@media (max-width:520px){.figs a.fig{width:calc(50% - 6px)}.figs a.fig img{height:100px}}
+</style><style id="tiernav-gon">@media (max-width:640px){nav.tiernav a{font-size:17px!important;padding:5px 10px!important}#ldback{font-size:14px!important;padding:8px 12px!important;letter-spacing:.02em!important;left:10px!important}.toc-btn{font-size:14px!important;padding:8px 12px!important;right:10px!important}}</style></head><body><style id="ldback-css">#ldback{position:fixed;top:14px;left:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#7a8a05;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:19px;letter-spacing:.06em;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 4px 14px rgba(70,80,0,.35)}#ldback:hover{background:#8fa10a}#ldback .ic{font-size:1.2em;line-height:1}@media print{#ldback{display:none}}</style><a id="ldback" href="../index.html"><span class="ic">←</span>TRỞ VỀ TỦ SÁCH</a><script>(function(){function f(){var a=document.getElementById("ldback"),t=document.getElementById("btnToc");if(!a)return;if(t){var s=getComputedStyle(t);if(s.display!=="none"){a.style.top=s.top;a.style.fontSize=s.fontSize;a.style.padding=s.padding;}}var g=document.querySelector(".langsw");if(g){g.style.marginTop="";var ar=a.getBoundingClientRect(),gr=g.getBoundingClientRect(),need=(parseFloat(a.style.top||14)+ar.height+10)-(gr.top+window.scrollY);if(need>0&&gr.left<ar.right){g.style.marginTop=(parseFloat(getComputedStyle(g).marginTop)||0)+need+"px";}}}window.addEventListener("load",function(){f();setTimeout(f,300);});window.addEventListener("resize",f);})();</script>
+<nav class="tiernav"><a href="tang1.html" class=on>Tầng 1 · Câu chuyện</a><a href="tang2.html">Tầng 2 · 30 phút</a><a href="index.html#b0">Tầng 3 · Bản đầy đủ</a></nav><header class="top lc-row" id="top"><div class="langcover"><div class="langsw"><a href="tang1.html" class="on">Tiếng Việt</a><a href="en-tang1.html">English</a></div><img class="bia" src="img/bia.jpg" alt="Bìa sách 人生只有一件事 (Nhân sinh chỉ có một việc), Kim Duy Thuần (金惟純)"><figure class="tacgia"><img src="img/tacgia.jpg" alt="Tác giả Kim Duy Thuần (金惟純)" loading="lazy"><figcaption>Tác giả Kim Duy Thuần (金惟純) trong buổi chia sẻ về cuốn sách <i>Nhân sinh chỉ có một việc</i>. Nguồn: 商周 (Thương Chu), bài 「人生最重要的事是什麼？《商業周刊》創辦人金惟純：人生只有一件事…」</figcaption></figure></div><!--/langcover--><div class="hdmain">
+  <div class="k"><span class="kbadge">CÂU CHUYỆN 40 PHÚT · TẦNG 1 / 3</span></div>
+  <h1>Một chiếc áo dài, mười hai cửa hiệu</h1>
+  <div class="s">Những ý tưởng của Kim Duy Thuần, kể qua tám đêm tháng Giêng ở phố cổ Hội An</div>
+  <div class="t">Câu chuyện hư cấu dựa trên <i>Nhân sinh chỉ có một việc</i> (人生只有一件事) · Kim Duy Thuần, 2021</div>
+</div><!--/hdmain--></header><div class="wrap"><div class="story"><p class="pre">Đây là một câu chuyện hư cấu. Truyện kể về tám đêm tháng Giêng của một ông chủ tiệm may ở phố cổ Hội An, và dọc đường, những ý tưởng lớn của Kim Duy Thuần lần lượt hiện ra. Bạn cũng sẽ được dạo một vòng Hội An: cao lầu, cơm gà, làng gốm, làng rau, bài chòi, đêm phố cổ thắp đèn lồng.</p><div class="guide2" id="cach-doc"><div class="gt">Cách đọc trang này</div><p class="gon"><b>Mẹo:</b> lần đầu, cứ đọc liền một mạch cho hết truyện, chỉ liếc qua các khung xanh. Đọc xong mới dùng bảng cuối trang để sang Tầng 2, Tầng 3 đào sâu từng ý.</p></div><div class="chars"><div class="ct">Nhân vật</div><div class="cr"><b>Ông Lộc (“Lộc Hai Tư”)</b> <span class="ag">62 tuổi</span><br>Chủ mười hai tiệm may đo trong phố cổ và một xưởng may ở Điện Bàn, nổi tiếng với khẩu hiệu “may xong trong 24 giờ”. Nói nhiều, lúc nào cũng đúng, ba chiếc điện thoại kêu suốt ngày. Câu cửa miệng: “Tôi nói rồi mà.”</div><div class="cr"><b>Bảo</b> <span class="ag">15 tuổi</span><br>Cháu nội ông Lộc, học vẽ. Đi đâu cũng kè kè cuốn sổ ký họa, vẽ lại mọi thứ mình thấy, kể cả những thứ người lớn không muốn ai thấy.</div><div class="cr"><b>Bà Tám Gốm</b> <span class="ag">86 tuổi</span><br>Mẹ ông Lộc, ở làng gốm Thanh Hà. Bảy mươi năm ngồi bàn xoay, nói ca dao nhiều hơn nói lý lẽ.</div><div class="cr"><b>Bà Ba Liên</b> <span class="ag">60 tuổi</span><br>Thợ cả cũ của ông Lộc, bị đuổi việc năm 2009. Nay có một tiệm nhỏ trên đường Trần Phú, chỉ may tay, mỗi tháng nhận vài chiếc áo.</div><div class="cr"><b>Hoài</b> <span class="ag">29 tuổi</span><br>Con gái ông Lộc, phiên dịch tiếng Nhật. Sắp cưới Tâm, một anh trồng rau ở làng Trà Quế.</div><div class="cr"><b>Thành</b> <span class="ag">41 tuổi</span><br>Chủ chuỗi tiệm may ở Đà Nẵng. Áo sơ mi luôn phẳng, giọng luôn ngọt, và luôn có mặt đúng lúc người khác gặp hạn.</div></div><div class="leg" id="mo-dau"><div class="no">MỞ ĐẦU · ĐÊM 14 THÁNG CHẠP</div><h2>Ngọn đèn không ai thắp</h2><div class="pl">Đường Nguyễn Thái Học · phố cổ Hội An</div><div class="orn">❦</div></div><p>Đêm 14 âm lịch, phố cổ Hội An tắt điện.</p><p>Đúng sáu giờ chiều, những bóng đèn tròn trên các mái hiên phụt tắt cùng một lúc, như có ai thổi một hơi rất dài qua cả thành phố. Rồi từng chiếc đèn lồng sáng lên: đỏ, vàng, xanh lá, tím, treo dưới những mái ngói âm dương rêu phủ, soi xuống mặt sông Hoài thành những vệt màu run rẩy. Trên sông, mấy cô bé bán hoa đăng chèo đò mời khách thả đèn cầu bình an, mỗi chiếc đèn giấy là một ngọn nến nhỏ trôi về phía cửa sông, mang theo một điều ước mà không ai đọc được.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h01.jpg" data-cap="Đêm phố cổ Hội An bên sông Hoài: đèn lồng dưới mái hiên, đèn hoa đăng trôi trên sông."><img src="img/h01_t.jpg" alt="Đêm phố cổ Hội An bên sông Hoài: đèn lồng dưới mái hiên, đèn hoa đăng trôi trên sông." loading="lazy"><span>Đêm phố cổ Hội An bên sông Hoài: đèn lồng dưới mái hiên, đèn hoa đăng trôi trên sông.</span></a></div><!--/figs--><p>Cả dãy nhà trên đường Nguyễn Thái Học, nhà nào cũng thắp. Chỉ có một ban công tối.</p><p>Đó là ban công nhà ông Lộc. Trên móc sắt vẫn treo một chiếc đèn lồng lụa đỏ, loại khung tre uốn hình quả bí, căng lụa Mã Châu, do chính tay vợ ông làm. Ba năm nay, kể từ ngày bà mất, không ai thắp nó. Ông Lộc nói thắp làm gì, đèn điện sáng hơn. Mà đèn điện thì đêm nay đã tắt.</p><p>Ở Hội An, ai cũng biết ông Lộc. Người ta gọi ông là “Lộc Hai Tư”, vì mười hai tiệm may của ông, tiệm nào cũng treo tấm bảng đồng khắc dòng chữ ba thứ tiếng: <i>May xong trong 24 giờ</i>. Khách sáng đến đo, tối ngày hôm sau đã mặc bộ vest mới đi ăn tối bên sông. Ông có ba chiếc điện thoại, một cho tiệm, một cho xưởng ở Điện Bàn, một cho “những việc quan trọng”, và chiếc thứ ba kêu nhiều nhất.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h08.jpg" data-cap="Những tiệm may dọc phố cổ Hội An."><img src="img/h08_t.jpg" alt="Những tiệm may dọc phố cổ Hội An." loading="lazy"><span>Những tiệm may dọc phố cổ Hội An.</span></a></div><!--/figs--><p>Tối đó, nó kêu bảy lần trong mười phút.</p><p>Lần thứ nhất là anh quản lý tiệm số 3: một ông khách người Úc vừa đăng một đoạn phim lên mạng. Trong phim, ông ta giơ hai cánh tay lên, và đường may ở nách bộ vest mua của tiệm Lộc toác ra như miệng con cá. Dòng chữ bên dưới: <i>“24 giờ. Và 24 giây để bung.”</i> Đến lần thứ bảy, đoạn phim đã có ba trăm nghìn lượt xem, và tiệm Lộc có thêm một trăm mười hai đánh giá một sao.</p><p>Ông Lộc đang chửi cái điện thoại thì con gái ông bước vào. Hoài hai mươi chín tuổi, làm phiên dịch tiếng Nhật cho các đoàn khách, nói năng nhỏ nhẹ như mẹ, nhưng cứng đầu như cha. Cô đặt trước mặt ông một tấm thiệp đỏ.</p><p><span class="say">“Đám cưới con định vào đêm 14 tháng Giêng, ba. Đêm phố cổ, cũng là đêm Nguyên Tiêu. Nhà anh Tâm đã coi ngày rồi.”</span></p><p><span class="say">“Tốt,”</span> ông Lộc nói, mắt vẫn dán vào màn hình. <span class="say">“Áo cưới ba lo. Tiệm số 1, vải lụa Nhật, ba thợ giỏi nhất, hai mươi bốn giờ là xong.”</span></p><p>Hoài im lặng một lúc. Rồi cô nói, rất rõ:</p><p><span class="say">“Con nhờ o Liên may rồi, ba.”</span></p><p>Ông Lộc ngẩng lên. Ở cái thành phố mà một tin đồn đi từ Chùa Cầu đến chợ nhanh hơn một chiếc xe đạp, ai cũng biết “o Liên” là ai. Bà Ba Liên, thợ cả của ông suốt mười hai năm, người bị ông đuổi việc năm 2009 trước mặt cả xưởng, giờ có một tiệm nhỏ trên đường Trần Phú, may tay, không treo bảng hiệu bằng đồng.</p><p><span class="say">“Con nói lại ba nghe coi.”</span></p><p><span class="say">“Con nói rồi mà, ba,”</span> Hoài đáp, rồi đứng dậy đi ra. Đến cửa, cô dừng lại. <span class="say">“Câu đó ba dạy con đó.”</span></p><p>Đêm ấy, bên sông Hoài, chòi bài chòi vẫn họp như mọi tối. Anh hiệu gõ mõ, rút một con bài trong ống tre, hát kéo dài giọng Quảng. Ông Lộc ngồi trong chòi số 4, cầm ba lá bài trong tay, như mọi đêm từ hồi vợ mất. Ông không nghe anh hiệu hát gì. Ông đang đếm: còn ba mươi đêm.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h02.jpg" data-cap="Hội bài chòi bên sông Hoài: anh hiệu hát giữa sân, người chơi ngồi trong các chòi tre."><img src="img/h02_t.jpg" alt="Hội bài chòi bên sông Hoài: anh hiệu hát giữa sân, người chơi ngồi trong các chòi tre." loading="lazy"><span>Hội bài chòi bên sông Hoài: anh hiệu hát giữa sân, người chơi ngồi trong các chòi tre.</span></a></div><!--/figs--><p><i>Đêm 14 tháng Chạp. Ông Lộc không trúng con nào.</i></p><div class="leg" id="chang-1"><div class="no">ĐÊM MÙNG 7 THÁNG GIÊNG · CÒN BẢY ĐÊM</div><h2>Mười bảy vạch bút chì</h2><div class="pl">Tiệm may số 1 · đường Lê Lợi</div><div class="orn">❦</div></div><p>Ra Tết, Bảo được ba mẹ gửi từ Đà Nẵng vào ở với ông nội một tuần, “cho ông có người nói chuyện”. Thằng bé mười lăm tuổi, gầy, tóc dựng như cây chổi đót, đi đâu cũng kè kè một cuốn sổ ký họa bìa vải. Thầy dạy vẽ bảo nó: muốn vẽ cho giống thì phải nhìn lâu hơn người khác. Nó tin lời thầy đến mức người lớn thấy khó chịu.</p><p>Sáng mùng 7, ông nội dẫn nó đi ăn cao lầu ở một quán quen gần chợ. Ông nói như giảng bài: <span class="say">“Sợi cao lầu phải ngâm gạo với nước tro củi đem từ Cù Lao Chàm vô, nhào với nước giếng Bá Lễ, không thì không ra cái màu vàng ni, không ra cái dai ni. Người ta nói hồi xưa người Nhật đem qua, có người nói người Hoa. Ông nói con nghe, là của Hội An. Hết.”</span> Bảo ăn tô cao lầu, nhai những miếng tóp giòn rụm, ngắm sợi mì vàng nhạt như màu nắng sớm, và vẽ ông nội đang gõ đũa xuống bàn.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h03.jpg" data-cap="Món cao lầu, đặc sản Hội An."><img src="img/h03_t.jpg" alt="Món cao lầu, đặc sản Hội An." loading="lazy"><span>Món cao lầu, đặc sản Hội An.</span></a></div><!--/figs--><p>Rồi cả ngày, nó theo ông đi khắp mười hai tiệm.</p><p>Ở tiệm nào, ông Lộc cũng làm đúng một việc: nói. Ông chỉ thợ cắt sai, ông chỉ nhân viên bán hàng cười chưa đủ tươi, ông chỉ anh quản lý trả lời khách người Úc chưa đủ khéo. Một cậu thợ trẻ rụt rè đề nghị may lại cho ông khách miễn phí và gửi kèm một lời xin lỗi. Ông Lộc phẩy tay: <span class="say">“Tôi nói rồi mà. Xin lỗi là nhận mình sai. Mình không sai. Ổng giơ tay kiểu đó, áo nào chịu nổi?”</span></p><p>Mỗi lần ông nói câu “Tôi nói rồi mà”, Bảo kẻ một vạch bút chì ở góc trang. Đến tối, góc trang có mười bảy vạch.</p><p>Tối đó, ở nhà, Bảo đưa ông xem những bức ký họa trong ngày. Bức nào vẽ ông cũng vậy: lông mày nhíu lại thành hình chữ V, ngón trỏ chĩa ra, miệng há. Người thợ đứng trước ông thì vẽ nhỏ xíu, vai rụt lại như con gà mắc mưa.</p><p><span class="say">“Vẽ sai,”</span> ông Lộc nói. <span class="say">“Ông đâu có dữ rứa. Ở hội may đo, ai cũng khen ông hiền, ông dễ chịu.”</span></p><p><span class="say">“Con vẽ đúng cái con thấy mà ông,”</span> Bảo nói, rồi lật đến góc trang có mười bảy vạch. <span class="say">“Còn đây là số lần ông nói ‘tôi nói rồi mà’. Từ sáng tới giờ.”</span></p><p>Ông Lộc định cãi, nhưng không biết bắt đầu từ đâu. Ông chưa bao giờ nghe chính mình nói câu ấy. Không một lần nào.</p><aside class="kbox" id="k1"><div class="kt">KHÁI NIỆM 1</div><div class="kn">Cái tôi vô hình</div><p>Kim Duy Thuần cho rằng điều nguy hiểm nhất trong mỗi người là điều mình <b>không nhìn thấy</b>: những thói quen, câu nói quen miệng, nét mặt mà ai cũng thấy, trừ mình. Ông gọi việc tập nhìn ra chúng là <b>giác sát</b>, nghĩa là tỉnh biết và quan sát chính mình ngay khi sự việc đang diễn ra.</p><p>Ông Lộc tin mình hiền vì ở hội may đo ai cũng khen ông hiền. Nhưng mười bảy vạch bút chì của Bảo và những bức ký họa có lông mày chữ V cho thấy một con người khác, con người mà ông chưa từng gặp. Cái tôi vô hình không xấu xa; nó chỉ nguy hiểm vì mình không thấy nó, nên không sửa được.</p></aside><p>Bà Tám Gốm, mẹ ông Lộc, từ Thanh Hà lên ăn giỗ sớm, đang ngồi nhai trầu ở góc nhà. Bà tám mươi sáu tuổi, răng còn đủ để nhai trầu và đủ để cười người khác. Bà nhổ bã trầu vào cái ống nhổ bằng đồng, rồi nói một câu bà thường nói:</p><p><span class="say">“Soi gương thấy mặt mình nhọ, đừng có đi lau cái gương, con.”</span></p><p><span class="say">“Mạ nói chi rứa?”</span></p><p><span class="say">“Tau nói: ngoài hội người ta thấy mi hai tiếng một tuần, lúc mi đẹp nhứt. Con Hoài thấy mi hai mươi bốn tiếng một ngày. Thằng Bảo mới thấy mi có một ngày mà đã vẽ ra được. Mi tin ai?”</span></p><aside class="kbox" id="k2"><div class="kt">KHÁI NIỆM 2</div><div class="kn">Người thân mới là tấm gương thật</div><p>Trong sách, tác giả kể rằng người ngoài gặp ta thường có mục đích, nên chỉ thấy cái phong thái ta muốn cho thấy; còn người thân sống cùng ta mới thấy <b>con người thật</b>. Vì vậy, góp ý của người nhà, dù khó nghe, thường là tấm gương trung thực nhất.</p><p>Bà Tám nói đúng điều đó bằng một câu ca dao rất Quảng: thấy mặt nhọ thì lau mặt, đừng lau gương. Người trong hội may đo thấy ông Lộc lúc ông đẹp nhất; con gái ông và đứa cháu mười lăm tuổi thấy ông lúc ông thật nhất. Muốn biết mình là ai, hãy hỏi người phải sống cùng mình.</p></aside><p>Đêm mùng 7, ông Lộc vẫn ra chòi bài chòi. Anh hiệu rút con bài đầu tiên, gõ mõ, hát:</p><p><i>“Đi đâu mang sách đi hoài / Cử nhơn không đậu, tú tài cũng không…”</i> Rồi kéo dài giọng: <i>“Là con Nhứt Trò!”</i></p><p>Cả bãi cười ồ. Ông Lộc không cười. Ông đang nghĩ đến tấm bảng đồng trước cửa tiệm, và lần đầu tiên thấy nó giống một cuốn sách mang đi khắp nơi mà chưa thi đậu kỳ nào.</p><p><i>Đêm mùng 7. Anh hiệu kêu con Nhứt Trò. Ông Lộc không trúng.</i></p><div class="leg" id="chang-2"><div class="no">NGÀY MÙNG 8 · CÒN SÁU ĐÊM</div><h2>Hai người trên Chùa Cầu</h2><div class="pl">Chùa Cầu · Hội quán Phúc Kiến</div><div class="orn">❦</div></div><p>Chuyện xảy ra lúc bốn giờ chiều, trên Chùa Cầu.</p><p>Cây cầu gỗ có mái ngói ấy đã đứng bắc qua con lạch nhỏ ở đầu phố Trần Phú gần bốn trăm năm, từ thời thương nhân Nhật Bản còn buôn bán ở Hội An. Hai đầu cầu có hai đôi tượng thú bằng gỗ, một đầu là khỉ, một đầu là chó, mà người Hội An thích kể cho khách nghe rằng cầu khởi công năm Thân, làm xong năm Tuất. Cầu vừa trùng tu xong, ngói mới, cột gỗ được thay những chỗ mục, và khách du lịch lại đứng xếp hàng chụp ảnh như trước.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h04.jpg" data-cap="Chùa Cầu, Hội An: nhìn từ bên ngoài."><img src="img/h04_t.jpg" alt="Chùa Cầu, Hội An: nhìn từ bên ngoài." loading="lazy"><span>Chùa Cầu, Hội An: nhìn từ bên ngoài.</span></a><a class="fig" href="img/h05.jpg" data-cap="Chùa Cầu, Hội An: lối đi bên trong cầu."><img src="img/h05_t.jpg" alt="Chùa Cầu, Hội An: lối đi bên trong cầu." loading="lazy"><span>Chùa Cầu, Hội An: lối đi bên trong cầu.</span></a><a class="fig" href="img/h06.jpg" data-cap="Chùa Cầu, Hội An: gian thờ giữa cầu."><img src="img/h06_t.jpg" alt="Chùa Cầu, Hội An: gian thờ giữa cầu." loading="lazy"><span>Chùa Cầu, Hội An: gian thờ giữa cầu.</span></a></div><!--/figs--><p>Ông Lộc đi ngang, trên đường từ tiệm số 2 sang tiệm số 5, thì thấy con gái mình đứng giữa cầu, cười nói vui vẻ với một người đàn ông mặc sơ mi trắng phẳng như tờ giấy mới in. Người đàn ông đó là Thành, chủ chuỗi tiệm may ở Đà Nẵng, người đã ba lần ngỏ ý mua lại tiệm của ông, và ba lần bị ông đuổi về.</p><p>Chỉ trong khoảng thời gian đi hết mười bước chân, đầu ông Lộc đã dựng xong một bộ phim hoàn chỉnh. Con Hoài nhờ con Liên may áo cưới là có lý do. Thằng Thành đứng sau giật dây. Hai đứa bắt tay nhau. Tin ông khách người Úc là do thằng Thành tung lên. Con gái ông bán đứng cha nó cho đối thủ. Cả Hội An sẽ cười ông. Đến bước thứ mười một, mặt ông đỏ như cái đèn lồng.</p><p>Ông bước thẳng tới, chưa kịp mở miệng thì một đoàn khách Nhật tràn lên cầu, ríu rít như bầy chim sẻ. Hoài quay sang họ, nói một tràng tiếng Nhật, chỉ tay về phía Hội quán Phúc Kiến. Hóa ra Thành đang dẫn một đoàn khách Nhật đi đặt may đồng phục, thiếu người phiên dịch, và trả tiền thuê Hoài một buổi chiều. Hết. Không có bộ phim nào cả.</p><p>Thành nhìn thấy ông, cười rất tươi: <span class="say">“Chào chú Lộc. Nghe nói tiệm chú gặp chuyện trên mạng. Bên con có dịch vụ xử lý đánh giá xấu, nhanh lắm, chú cần thì cứ alo.”</span></p><p>Ông Lộc không trả lời. Ông đứng trên cầu rất lâu, nhìn xuống dòng nước dưới chân, nơi mấy con cá nhỏ bơi lờ đờ quanh chân cột. Ông vừa giận xong, vừa tha thứ xong, vừa soạn xong một bài mắng con gái, cho một chuyện không hề xảy ra.</p><aside class="kbox" id="k3"><div class="kt">KHÁI NIỆM 3</div><div class="kn">Ý niệm là gốc của họa phúc</div><p>Tác giả nhận xét rằng việc con người lặp lại nhiều nhất trong đời không phải là ăn hay ngủ, mà là <b>nghĩ</b>. Một <b>ý niệm</b> vừa khởi lên có thể kéo theo cả một chuỗi: diễn giải, cảm xúc, phán xét, dựng nên một con người không có thật, rồi làm rạn nứt một mối quan hệ có thật.</p><p>Ông Lộc đi mười bước chân trên Chùa Cầu mà đã đi hết chuỗi ấy: thấy con gái đứng với đối thủ, nghĩ con phản cha, giận, định mắng, trong khi sự thật chỉ là một buổi phiên dịch. Bài học không phải là đừng bao giờ nghĩ, mà là <b>thấy ý nghĩ của mình trước khi nó kịp kéo mình đi</b>.</p></aside><p>Tối đó, ông kể chuyện cho Bảo nghe, như kể chuyện một người khác. Thằng bé lật sổ, vẽ một chuỗi vòng tròn nối nhau bằng mũi tên: <i>thấy → đoán → giận → mắng → hối hận</i>. Rồi nó gạch chéo bốn vòng sau, chỉ chừa lại vòng đầu tiên.</p><p><span class="say">“Ông chỉ cần dừng ở đây là được,”</span> nó nói. <span class="say">“Thấy thì cứ thấy. Đừng đoán vội.”</span></p><p><span class="say">“Con nói dễ hỉ,”</span> ông Lộc làu bàu. <span class="say">“Cái đầu người ta nó chạy trước cái chân.”</span></p><p><span class="say">“Dạ. Nên mới cần cái thắng,”</span> Bảo nói, rồi vẽ thêm một cái thắng xe đạp bên cạnh vòng tròn đầu tiên, trông rất buồn cười.</p><aside class="kbox" id="k4"><div class="kt">KHÁI NIỆM 4</div><div class="kn">Vọng tưởng: ý nghĩ vô ích bị nắm chặt</div><p>Trong sách, tác giả giải thích rằng <b>vọng tưởng</b> không có nghĩa là ý nghĩ sai, mà là ý nghĩ <b>vô ích</b> bị ta nắm chặt rồi gắn vào thể diện và cảm xúc. Chính cái nắm chặt ấy, chứ không phải bản thân ý nghĩ, mới sinh ra khổ.</p><p>Ý nghĩ “con gái phản mình” chỉ tồn tại mười bước chân, nhưng nếu ông Lộc nắm lấy nó, ông sẽ mắng con trước mặt khách Nhật và mất thêm một khoảng cách với con. Cái thắng xe đạp mà Bảo vẽ là hình ảnh rất đúng: người tỉnh không phải là người không có ý nghĩ, mà là người biết thắng lại trước khi ý nghĩ kịp phóng đi.</p></aside><p>Đêm mùng 8, anh hiệu bài chòi hát giọng khàn khàn vì gió bấc:</p><p><i>“Nửa đêm gà gáy le te / Muốn đi rón rén đụng nghe cái ầm… Là con Ông Ầm!”</i></p><p>Ông Lộc bật cười, lần đầu tiên trong tuần. Ông vừa suýt đụng cái ầm trên Chùa Cầu.</p><p><i>Đêm mùng 8. Anh hiệu kêu con Ông Ầm. Ông Lộc không trúng.</i></p><div class="leg" id="chang-3"><div class="no">NGÀY MÙNG 9 · CÒN NĂM ĐÊM</div><h2>Ba cái việc trên bàn xoay</h2><div class="pl">Làng gốm Thanh Hà · bờ sông Thu Bồn</div><div class="orn">❦</div></div><p>Sáng mùng 9, ông Lộc thức dậy với ba trăm hai mươi đánh giá một sao, một tin nhắn của công ty du lịch lớn nhất Đà Nẵng báo “tạm ngưng hợp tác để rà soát”, và một tin nhắn của Thành: <i>“Chú Lộc ơi, đề nghị mua lại vẫn còn hiệu lực. Giá thì giờ phải tính lại chút xíu.”</i></p><p>Ông ném điện thoại lên giường, rồi nhặt lên, rồi ném lần nữa. Bà Tám nhìn con trai, nhổ bã trầu, và nói: <span class="say">“Về Thanh Hà với tau một bữa. Nặn đất cho bớt nóng.”</span></p><p>Làng gốm Thanh Hà nằm bên bờ sông Thu Bồn, cách phố cổ chừng ba cây số về phía tây. Năm trăm năm nay, người làng nhào đất sét đỏ của bãi sông, nặn trên bàn xoay, nung trong những cái lò bầu xây bằng gạch. Gạch lát nền những ngôi nhà cổ ở Hội An, ngói âm dương trên mái phố, phần nhiều từ làng này mà ra. Bây giờ khách du lịch đến đây để ngồi bàn xoay thử nặn một cái chén méo, và mua những chiếc còi gốm hình mười hai con giáp, thổi lên kêu te te như gà con.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h07.jpg" data-cap="Làng gốm Thanh Hà, Hội An."><img src="img/h07_t.jpg" alt="Làng gốm Thanh Hà, Hội An." loading="lazy"><span>Làng gốm Thanh Hà, Hội An.</span></a></div><!--/figs--><p>Bà Tám ngồi xuống bàn xoay, gót chân đạp đều, đôi bàn tay nhăn nheo ôm lấy cục đất. Cục đất mọc lên thành một cái bình, thành miệng mỏng dần, đều như có thước kẻ. Bảo ngồi bên vẽ lia lịa. Ông Lộc ngồi trên bậc thềm, điện thoại trong tay, lướt từng đánh giá một sao, đọc to lên rồi cãi lại từng câu.</p><p><span class="say">“‘Phục vụ thiếu chuyên nghiệp.’ Thiếu chỗ mô? ‘Đường may cẩu thả.’ Người ta may ba trăm bộ mỗi tuần, lỗi một bộ là chuyện thường. ‘Không bao giờ quay lại.’ Thì thôi, đừng quay lại!”</span></p><p>Bà Tám dừng chân. Cái bàn xoay chậm dần rồi đứng hẳn.</p><p><span class="say">“Thằng Lộc. Lại đây.”</span></p><p>Ông đi lại, ngồi xuống bên mẹ như hồi mười tuổi. Bà chỉ vào cái bình vừa nặn.</p><p><span class="say">“Cái bình ni có ba cái việc. Đất nhồi kỹ hay dở, tay nặn đều hay méo, đó là việc của tau. Đem vô lò, lửa lên đều hay lửa bùng, trời mưa hay trời nắng, bình nứt hay không nứt, đó là việc của trời. Mai đem ra chợ, người ta chọn cái bình ni hay chê cái bình ni, đó là việc của người ta. Bảy mươi năm tau chỉ lo cái việc thứ nhứt. Còn mi, từ sáng tới chừ, mi ngồi cãi với cái việc thứ ba.”</span></p><p><span class="say">“Mà mạ, cái việc thứ ba nó làm con mất mối du lịch.”</span></p><p><span class="say">“Thì mi nhồi đất lại cho kỹ. Mi đi cãi với người mua, đất của mi có kỹ hơn được miếng nào không?”</span></p><aside class="kbox" id="k5"><div class="kt">KHÁI NIỆM 5</div><div class="kn">Ba loại việc: của mình, của người, của Trời</div><p>Tác giả viết rằng trên đời chỉ có ba loại việc: <b>việc của mình</b>, <b>việc của người khác</b> và <b>việc của Trời</b>. Nhiều người sống đảo ngược: rất nghiêm túc với việc của người và của Trời, lại xuề xòa với chính việc của mình.</p><p>Bà Tám chia một cái bình gốm làm ba: nhồi đất và nặn là việc của tay mình; lửa lò, mưa nắng là việc của trời; khách chọn hay chê là việc của người. Ông Lộc mất cả buổi sáng cãi với ba trăm đánh giá một sao, tức là cãi với việc của người, trong khi đường may bung, việc duy nhất ông làm chủ được, thì chưa ai sửa.</p></aside><p>Ông Lộc không trả lời. Nhưng trên đường về, ông tắt chiếc điện thoại thứ ba lần đầu tiên sau nhiều năm.</p><p>Bảo ngồi sau xe, cầm chiếc còi gốm hình con gà bà cố vừa cho, thổi te te suốt quãng đường dọc bờ sông. Ông nội nó gắt mấy lần, rồi thôi, rồi đến khúc quanh gần phố thì tự nhiên ông huýt sáo theo.</p><p>Đêm mùng 9, anh hiệu hát:</p><p><i>“Lội suối trèo non / Tìm con chim nhỏ / Về treo trước ngõ / Nó gáy cúc cu… Là con Chín Cu!”</i></p><p>Bảo thổi một tiếng còi gà, cả chòi bên cạnh quay sang cười. Ông Lộc nhìn ba lá bài trong tay. Không có con Chín Cu.</p><p><i>Đêm mùng 9. Anh hiệu kêu con Chín Cu. Ông Lộc không trúng.</i></p><div class="leg" id="chang-4"><div class="no">NGÀY MÙNG 10 · CÒN BỐN ĐÊM</div><h2>Đường may ở nách áo</h2><div class="pl">Một homestay ở Cẩm Thanh · tiệm may số 1</div><div class="orn">❦</div></div><p>Ông khách người Úc tên là Graham, sáu mươi tám tuổi, cựu giáo viên dạy hóa, đang ở một homestay giữa rừng dừa nước Cẩm Thanh. Ông Lộc tìm được ông ta nhờ Hoài gọi điện hỏi khắp các homestay quen. Cô không nói gì nhiều với cha, chỉ đưa địa chỉ, rồi nói thêm một câu: <span class="say">“Ba đi một mình nghe ba. Đừng dẫn luật sư.”</span></p><p>Ông Lộc đã định dẫn luật sư thật. Ông đã soạn sẵn trong đầu mười lý do vì sao bộ vest bung không phải lỗi của tiệm: khách giơ tay quá mạnh, khách tăng cân sau khi đo, khách giặt máy, vải Ý nhập về đợt này không tốt. Cả mười lý do đều có một phần sự thật.</p><p>Nhưng khi Graham trải bộ vest ra trên chiếc bàn tre dưới tán dừa, ông Lộc cúi xuống nhìn đường may ở nách áo, và mười lý do ấy rơi rụng như lá khô.</p><p>Đường may thưa, mũi chỉ dài gấp đôi bình thường. Không có lót nách. Đây không phải lỗi của vải. Đây là cái lỗi của một xưởng may phải xong ba trăm bộ trong một đêm. Đây là lỗi của tấm bảng đồng <i>“24 giờ”</i>.</p><p>Ông đứng im rất lâu. Rồi ông làm một việc mà ba mươi năm làm ông chủ ông chưa làm: ông nhìn thẳng vào nó. Ông nói, tiếng Anh lơ lớ: <span class="say">“Ông nói đúng. Lỗi đường may. Tôi xin lấy về sửa.”</span></p><p>Graham ngạc nhiên đến mức suýt đánh rơi ly nước dừa. <span class="say">“Ông là người đầu tiên ở tiệm ông không cãi tôi.”</span></p><p>Ông Lộc mang bộ vest về tiệm số 1. Nhưng đến tiệm, ông mới thấy một vấn đề: ba thợ giỏi nhất đang chạy bốn mươi đơn hàng gấp. Không ai rảnh. Anh quản lý đề nghị gửi bộ vest xuống xưởng Điện Bàn, “hai mươi bốn giờ là xong”. Ông Lộc nhìn anh ta, rồi nhìn tấm bảng đồng trước cửa, rồi nói một câu khiến cả tiệm ngừng tay: <span class="say">“Để tôi may.”</span></p><p>Đã mười lăm năm ông không cầm kim. Đêm ấy, ông ngồi một mình trong tiệm, dưới cái đèn bàn, tháo từng mũi chỉ thưa, cắt lót nách, khâu lại bằng tay. Hai giờ đầu, ông làm như người bị phạt: tay khâu, miệng lẩm bẩm, đầu nghĩ đến những đơn hàng đang chờ, những đánh giá một sao, những lời đề nghị của thằng Thành. Kim đâm vào ngón tay ba lần. Mũi khâu méo.</p><aside class="kbox" id="k6"><div class="kt">KHÁI NIỆM 6</div><div class="kn">Đối diện, chấp nhận, xử lý, buông bỏ</div><p>Tác giả dẫn bốn bước của Pháp sư Thánh Nghiêm: <b>đối diện</b> sự việc, <b>chấp nhận</b> nó, <b>xử lý</b> nó, rồi mới <b>buông bỏ</b> nó. Bốn bước có thứ tự không đảo được; ai nhảy cóc thì rơi vào cảnh “nửa treo lơ lửng”: không chịu nhận mà cũng không làm gì được, chỉ còn than phiền.</p><p>Ông Lộc đã ba ngày đứng lơ lửng: cãi đánh giá, nghi con gái, định dẫn luật sư. Chỉ khi cúi xuống nhìn thẳng đường may ở nách áo và nói “ông nói đúng”, ông mới đi được bước thứ nhất và bước thứ nhì. Bước thứ ba là đêm ngồi khâu lại bằng tay. Còn buông cái gì, thì ông chưa biết.</p></aside><p>Khoảng nửa đêm, cửa tiệm kẹt mở. Bà Tám bước vào, tay cầm một hộp cơm gà, loại cơm gà Hội An nấu bằng nước luộc gà cho hạt cơm vàng ươm, ăn với gà xé trộn hành tây và rau răm. Bà đặt hộp cơm lên bàn, nhìn những mũi khâu méo của con trai, rồi lắc đầu.</p><p><span class="say">“Hồi nhỏ mi may cái túi vải cho tau đựng trầu, mũi kim đều như hạt gạo. Tại hồi đó mi muốn may. Chừ mi may như người ta bắt mi đi gánh nước. Áo nó biết hết đó con.”</span></p><p><span class="say">“Con đâu có muốn ngồi đây, mạ. Con có mười hai cái tiệm phải lo.”</span></p><p><span class="say">“Thì đứng dậy đi về. Còn đã ngồi thì ngồi cho đàng hoàng. Ngồi nửa người ở đây, nửa người ở mười hai cái tiệm, thì không cái chỗ nào ra hồn.”</span></p><p>Ông Lộc ăn hộp cơm gà. Rồi ông ngồi lại, tắt hết ba chiếc điện thoại, và may tiếp. Lần này, ông nghĩ đến ông thầy giáo dạy hóa sáu mươi tám tuổi đã để dành tiền ba năm để sang Việt Nam, đã chọn tiệm của ông giữa mấy trăm tiệm khác, đã đứng trước gương trong tiệm mà cười như đứa trẻ được áo mới. Mũi kim bắt đầu đều lại. Đến bốn giờ sáng, ông xong, và ông ngạc nhiên vì mình mệt mà không thấy nặng.</p><aside class="kbox" id="k7"><div class="kt">KHÁI NIỆM 7</div><div class="kn">Từ “miễn cưỡng” đến “sẵn lòng”</div><p>Tác giả phát hiện rằng đằng sau mỗi cơn mệt mỏi, cáu kỉnh thường có một sự <b>miễn cưỡng</b>, tức là làm mà lòng không muốn. Khi đã bắt được nó và đổi sang <b>sẵn lòng</b>, tức tự nguyện từ bên trong, thì cùng một việc mà sức nặng khác hẳn.</p><p>Hai giờ đầu, ông Lộc khâu “như người bị phạt”: kim đâm vào tay, mũi méo, đầu ở mười hai cái tiệm. Ông chỉ khâu đều khi nghĩ tới con người cụ thể sẽ mặc chiếc áo ấy. Sẵn lòng không đến từ việc ép mình cố hơn, mà từ việc <b>tìm ra ý nghĩa của việc mình đang làm cho một người cụ thể</b>.</p></aside><p>Đêm mùng 10, ông không kịp ra chòi bài chòi. Bảo đi một mình, cầm ba lá bài của ông nội. Anh hiệu hát:</p><p><i>“Chân đi lèng quèng / Là ông chân gãy… Là con Tứ Cẳng!”</i></p><p>Bảo dò bài. Không trúng. Nó về kể lại, và ông nội nó, mắt đỏ vì thức trắng, cười khục khục: <span class="say">“Đúng rồi. Ông đi lèng quèng cả tuần ni.”</span></p><p><i>Đêm mùng 10. Anh hiệu kêu con Tứ Cẳng. Ông Lộc không trúng.</i></p><div class="leg" id="chang-5"><div class="no">NGÀY 11 · CÒN BA ĐÊM</div><h2>Cây kim không chịu xỏ</h2><div class="pl">Tiệm may nhỏ · đường Trần Phú</div><div class="orn">❦</div></div><p>Ông Lộc đứng trước tiệm của bà Ba Liên đúng mười phút mới dám bước vào.</p><p>Tiệm nằm trong một ngôi nhà ống cổ trên đường Trần Phú, mặt tiền hẹp, sâu hun hút, giữa nhà có một khoảng giếng trời đầy nắng. Không có bảng hiệu bằng đồng, chỉ có một tấm gỗ nhỏ viết tay: <i>“May tay. Mỗi tháng nhận năm áo.”</i> Trên giá treo một chiếc áo dài đỏ may dở, thân áo đã ráp, cổ áo còn ghim kim. Ông nhìn là biết: áo cưới của con gái mình.</p><p>Bà Liên ngồi bên khung cửa, đeo kính lão, đang đơm khuy. Sáu mươi tuổi, tóc bạc gần hết, lưng vẫn thẳng như hồi còn đứng đầu xưởng của ông. Bà ngẩng lên, nhìn ông một lúc lâu, rồi cúi xuống làm tiếp, như thể người vừa bước vào chỉ là một cơn gió.</p><p><span class="say">“Tôi tới coi cái áo của con Hoài,”</span> ông Lộc nói. <span class="say">“Cổ áo kiểu ni hơi cao. Con Hoài cổ ngắn, mặc vô sẽ…”</span></p><p><span class="say">“Anh Lộc,”</span> bà Liên ngắt lời, không ngẩng lên. <span class="say">“Anh có biết xỏ kim không?”</span></p><p>Bà đưa cho ông một cây kim may tay và một cuộn chỉ đỏ. Ông cầm lấy, cười khẩy. Ông từng là thợ cắt giỏi nhất phố Lê Lợi.</p><p>Ông nheo mắt, đưa đầu chỉ vào lỗ kim. Điện thoại thứ nhất kêu. Ông trượt. Điện thoại thứ nhì kêu. Ông trượt. Ông nghiến răng, liếm đầu chỉ, thử lần nữa, thì chiếc điện thoại thứ ba, cái chiếc ông đã bật lại từ sáng, rung lên trong túi áo như một con ve sầu. Ông trượt lần thứ ba. Sợi chỉ cong như râu tôm.</p><p>Bà Liên vẫn không ngẩng lên. <span class="say">“Anh để ba cái điện thoại úp xuống bàn coi.”</span></p><p>Ông úp. Thở ra. Nhìn lỗ kim. Lần này, ông chỉ nhìn lỗ kim. Sợi chỉ đỏ trượt qua, nhẹ như một sợi tóc.</p><p><span class="say">“Hồi tôi còn ở xưởng anh,”</span> bà Liên nói, <span class="say">“tôi thấy anh làm được mười việc một lúc. Ai cũng khen anh giỏi. Mà tôi thấy anh không làm xong việc nào cho trọn. Anh bận, anh Lộc. Bận tới nỗi cái người đứng trước mặt anh, anh cũng không thấy.”</span></p><p>Bà lấy một mẩu phấn may, vạch lên mặt bàn gỗ một chữ Hán, nét rất thẳng. Bà kể hồi trẻ học may với một ông thầy người Hoa ở hội quán Triều Châu, ông dạy bà chữ này đầu tiên: chữ <i>mang</i> (忙), nghĩa là bận. <span class="say">“Thầy nói bên ni là bộ tâm, bên tê là chữ vong, là mất. Bận là cái tâm mình không có mặt ở đây.”</span></p><aside class="kbox" id="k8"><div class="kt">KHÁI NIỆM 8</div><div class="kn">Dụng tâm: “bận” là tâm vắng mặt</div><p><b>Dụng tâm</b> là đặt trọn lòng mình vào việc đang làm và người đang ở trước mặt. Tác giả chỉ ra rằng chữ “bận” trong tiếng Hán (忙) ghép từ bộ “tâm” và chữ “vong” (mất): <b>bận là tâm vắng mặt</b>. Vì vậy, đối lập với bận không phải là nhàn, mà là sống trọn trong hiện tại.</p><p>Ông Lộc xỏ trượt ba lần không phải vì mắt kém, mà vì ba chiếc điện thoại kéo tâm ông đi ba nơi. Úp điện thoại xuống, chỉ nhìn lỗ kim, sợi chỉ đi qua nhẹ như sợi tóc. Một đời người, theo tác giả, có ích hay không không tùy việc gì xảy ra, mà tùy mình có mặt trong việc ấy hay không.</p></aside><p>Ông Lộc ngồi đó gần hai tiếng, nhìn bà Liên đơm khuy cho chiếc áo cưới. Bà đơm mỗi chiếc khuy bằng mười hai mũi chỉ, không hơn không kém, mắt không rời khỏi tay. Giữa chừng, bà kể rằng con Hoài hay ghé, từ hồi còn học cấp ba, ngồi đúng chỗ ông đang ngồi, đọc sách. Ông không biết điều đó. Mười mấy năm, ông không biết con gái mình hay ngồi ở đâu.</p><p>Khi ông đứng dậy về, bà Liên nói một câu, nhỏ đến mức ông không chắc mình nghe đúng: <span class="say">“Chị Hoa dặn tôi may cái áo ni từ hồi chị còn nằm viện, anh Lộc.”</span></p><p>Hoa là tên vợ ông.</p><p>Đêm 11, ông ra chòi bài chòi muộn. Anh hiệu đã hát đến con bài thứ 5:</p><p><i>“Ai làm thượng hạ bất thông / Bàng quang bể thủng sớm trông tối ngày… Là con Nhì Bí!”</i></p><p>Cả bãi cười rần. Ông Lộc không nghe. Ông đang nghĩ: trên dưới không thông. Vợ ông đã dặn bà Liên một chuyện mà không dặn ông.</p><p><i>Đêm 11. Anh hiệu kêu con Nhì Bí. Ông Lộc không trúng.</i></p><div class="leg" id="chang-6"><div class="no">NGÀY 12 · CÒN HAI ĐÊM</div><h2>Một lô áo, hai câu chuyện</h2><div class="pl">Làng rau Trà Quế</div><div class="orn">❦</div></div><p>Làng rau Trà Quế nằm giữa hai con sông, cách phố cổ chừng ba cây số về phía bắc. Người làng trồng rau thơm theo kiểu ông bà để lại: không phân hóa học, chỉ bón bằng rong vớt từ đầm Trà Quế, phơi khô rồi ủ. Vì vậy rau ở đây có cái mùi riêng mà các quán cao lầu, mì Quảng trong phố nhất định phải có: húng lủi, tía tô, kinh giới, ngò gai, và loại húng quế lá nhỏ thơm đến mức đứng cách ba luống vẫn ngửi thấy.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h09.jpg" data-cap="Làng rau Trà Quế nằm giữa hai con sông, cách phố cổ chừng ba cây số về phía bắc."><img src="img/h09_t.jpg" alt="Làng rau Trà Quế nằm giữa hai con sông, cách phố cổ chừng ba cây số về phía bắc." loading="lazy"><span>Làng rau Trà Quế nằm giữa hai con sông, cách phố cổ chừng ba cây số về phía bắc.</span></a></div><!--/figs--><p>Tâm, chàng rể tương lai, đang cúi gánh hai thùng nước tưới bằng đôi gáo dài. Hoài ngồi trên bờ ruộng, đợi cha. Cô chọn chỗ này để nói chuyện, vì ở đây ông Lộc không có tiệm nào, không có điện thoại nào phải trả lời, và không có ai để thắng.</p><p><span class="say">“Ba hỏi o Liên về chuyện năm 2009 chưa?”</span> cô hỏi.</p><p>Ông Lộc kể. Năm đó, một công ty du lịch Nhật đặt một trăm hai mươi bộ áo dài cho một đoàn khách nữ, giao trong ba ngày. Bà Liên, khi ấy là thợ cả, nói ba ngày không kịp may tay, xin năm ngày. Ông không chịu: ba ngày là ba ngày. Bà Liên vẫn cứng đầu, nói thà mất đơn còn hơn giao áo xấu. Đến ngày giao, ba mươi bộ bị bung đường tà. Công ty Nhật cắt hợp đồng. Cả Hội An xôn xao. Và ông, trước mặt cả xưởng, đã nói lỗi là ở thợ cả, rồi cho bà nghỉ việc.</p><p><span class="say">“Ba nói vậy cũng đúng mà,”</span> ông kết thúc. <span class="say">“O Liên là thợ cả. Áo bung thì thợ cả chịu. Luật là luật.”</span></p><p>Hoài lặng im một lúc. Rồi cô kể lại cùng câu chuyện ấy, theo lời bà Liên, mà mẹ cô đã kể cho cô nghe trong những ngày cuối ở bệnh viện.</p><p>Hôm đó, bà Liên đã thức hai đêm, may tay được chín mươi bộ. Ba mươi bộ còn lại, ông Lộc không chờ. Ông tự cắt, tự ráp bằng máy, may tà một đường thẳng cho nhanh, rồi đóng gói chung với chín mươi bộ của bà. Ba mươi bộ bung chính là ba mươi bộ ấy. Bà Liên biết. Cả xưởng biết. Nhưng không ai dám nói, vì ông là ông chủ, và ông đã nói trước. Bà Liên đi, không cãi một lời. Mẹ cô, bà Hoa, cũng biết. Bà không nói được với chồng, vì chồng bà không bao giờ nghe. Nên suốt mười lăm năm, cho đến tháng cuối cùng trước khi mất, tháng nào bà cũng lặng lẽ mang tiền đến trả một nửa tiền thuê nhà cho tiệm nhỏ trên đường Trần Phú. Trước khi mất, bà dặn con gái: <span class="say">“Áo cưới con, nhờ o Liên may. Coi như má trả cho xong.”</span></p><p>Ông Lộc ngồi trên bờ ruộng, giữa mùi húng quế ngai ngái và mùi rong ủ hăng hắc. Ông không nói được gì. Cả hai câu chuyện đều có thật. Trong câu chuyện của ông, ông là người giữ luật. Trong câu chuyện của bà Liên, ông là người đã đổ lên đầu người khác cái lỗi của chính mình. Ông đã kể câu chuyện thứ nhất cho chính ông nghe suốt mười tám năm, đến mức tin là thật.</p><aside class="kbox" id="k9"><div class="kt">KHÁI NIỆM 9</div><div class="kn">Hổ thẹn khác với cảm giác tội lỗi</div><p>Tác giả phân biệt hai cảm giác rất dễ nhầm khi ta nhận ra mình sai. <b>Cảm giác tội lỗi</b> khiến ta muốn trốn, muốn bào chữa, càng nghĩ càng nặng. <b>Hổ thẹn</b> khiến ta muốn đối diện và sửa, và lạ thay lại thấy nhẹ đi. Cùng bắt đầu từ chữ “mình sai”, chỗ rẽ nằm ở chỗ quay mặt đi hay quay mặt lại.</p><p>Mười tám năm, ông Lộc mang một cảm giác tội lỗi không tên: ông né đường Trần Phú, né nhắc tên bà Liên, và kể đi kể lại câu chuyện “luật là luật” cho đến khi tin là thật. Nghe hai phía của cùng một lô áo trên bờ ruộng Trà Quế là lần đầu ông quay mặt lại. Đó là khởi đầu của hổ thẹn, thứ mà tác giả gọi là báu vật.</p></aside><p>Chiều hôm đó, ông về nhà, leo lên ban công, đứng rất lâu trước chiếc đèn lụa đỏ của vợ. Bảo theo sau, không hỏi gì, chỉ ngồi bệt xuống sàn và vẽ ông nội đứng quay lưng. Lần đầu tiên trong tuần, bức ký họa không có lông mày chữ V.</p><p>Đêm 12, ông không ra chòi bài chòi. Ông ngồi trên ban công, cầm cây kéo đồng của cha ông để lại, cây kéo mà ông vẫn dùng để cắt dải lụa khai trương mỗi khi mở thêm một tiệm mới. Mười hai lần.</p><p><i>Đêm 12. Ông Lộc không ra chòi. Không ai biết anh hiệu kêu con gì.</i></p><div class="leg" id="chang-7"><div class="no">ĐÊM 13 · CÒN MỘT ĐÊM</div><h2>Lửa trong kiệt</h2><div class="pl">Một kiệt nhỏ sau đường Trần Phú</div><div class="orn">❦</div></div><p>Lửa bắt đầu lúc mười giờ đêm, từ cái kho vải của ông Lộc.</p><p>Cái kho nằm sâu trong một kiệt nhỏ sau đường Trần Phú, kiệt là cách người Quảng gọi con hẻm. Ba năm nay, vì tiệm nhiều mà mặt bằng trong phố thì đắt, ông cho chất vải ở đây: hàng trăm cây vải, chồng lên đến tận mái, chắn luôn lối đi sau nhà. Người phường đã nhắc hai lần. Ông nói: <span class="say">“Tôi nói rồi mà, vải chớ có phải xăng đâu mà cháy.”</span> Đêm 13, nhà bên cạnh thắp nhang cúng rằm, một cây nhang đổ, một tàn lửa bay qua khe vách gỗ.</p><p>Ở phố cổ Hội An, nhà nào cũng là gỗ: cột gỗ lim, vách gỗ, kèo gỗ, mái ngói đặt trên những rui mè đã khô suốt hai trăm năm. Một đám cháy ở đây không phải chuyện của một nhà, mà là chuyện của cả dãy phố. Và cái kiệt ấy, ngay sát vách, là tiệm may tay của bà Ba Liên.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h10.jpg" data-cap="Ngoại thất một ngôi nhà tiêu biểu ở phố cổ Hội An."><img src="img/h10_t.jpg" alt="Ngoại thất một ngôi nhà tiêu biểu ở phố cổ Hội An." loading="lazy"><span>Ngoại thất một ngôi nhà tiêu biểu ở phố cổ Hội An.</span></a><a class="fig" href="img/h11.jpg" data-cap="Nội thất một ngôi nhà tiêu biểu ở phố cổ Hội An."><img src="img/h11_t.jpg" alt="Nội thất một ngôi nhà tiêu biểu ở phố cổ Hội An." loading="lazy"><span>Nội thất một ngôi nhà tiêu biểu ở phố cổ Hội An.</span></a></div><!--/figs--><p>Bảo là người thấy đầu tiên, vì nó đang ngồi vẽ đèn lồng ở đầu kiệt. Nó chạy về gọi ông nội. Khi ông Lộc tới, khói đã đặc như sương sông Hoài buổi sớm. Xe chữa cháy không vào được kiệt, vì kiệt quá hẹp, lại bị chính những cây vải của ông chắn ngang. Hàng xóm đã xếp thành một hàng dài từ bến sông vào, chuyền tay nhau từng xô nước, đàn ông, đàn bà, mấy ông khách Tây ở homestay gần đó, cả mấy anh chèo đò hoa đăng.</p><p>Anh quản lý kho chạy tới, mặt tái mét: <span class="say">“Chú Lộc! Mình phá cửa sau, lôi vải ra còn kịp, cả trăm triệu đó chú!”</span></p><p>Cùng lúc ấy, ông nghe tiếng bà Liên trong làn khói, đang cố kéo chiếc máy may cũ ra cửa. Chiếc áo cưới màu đỏ vẫn treo trên giá, giữa giếng trời, ngay bên vách gỗ đang bén lửa.</p><p>Ông Lộc đứng giữa kiệt. Bên trái là kho vải của ông. Bên phải là tiệm của bà Liên. Chỉ đủ người, đủ thời gian cho một bên.</p><p>Ông chạy sang bên phải.</p><p>Ông kéo chiếc máy may ra cửa, đẩy bà Liên ra theo, rồi lao vào giếng trời, gỡ chiếc áo cưới khỏi giá, cuộn vào trong áo khoác của mình. Khi ông bước ra, tà áo khoác của ông đã bén lửa. Bảo dập lửa bằng chính cuốn sổ ký họa của nó, đập liên hồi như đập ruồi, đến khi trang giấy cháy xém.</p><p>Rồi ông làm một việc mà cả xóm nhớ mãi. Ông quay ra, đứng giữa hàng người chuyền nước, đứng trước mặt đội chữa cháy vừa phá được một lối vào, trước mặt Thành cũng vừa chạy tới, áo sơ mi trắng lần đầu dính khói, và nói thật to:</p><p><span class="say">“Kho vải là của tôi. Phường nhắc hai lần, tôi không dọn. Lỗi là ở tôi. Ai thiệt hại chi, tôi đền.”</span></p><aside class="kbox" id="k10"><div class="kt">KHÁI NIỆM 10</div><div class="kn">“Tất cả là lỗi của tôi”</div><p>Tác giả kể rằng công ty của ông thoát khỏi bảy năm thua lỗ nhờ một ý niệm: <b>“Hóa ra, tất cả là lỗi của tôi.”</b> Ông gọi đó là một quy luật tự nhiên, không phải đòi hỏi đạo đức: nhận lỗi bao nhiêu thì gánh vác được bấy nhiêu; người dám nhận phần lỗi lớn cũng là người nắm được phần sửa lớn.</p><p>Ông Lộc có đủ lý do để đổ lỗi: cây nhang nhà bên, tàn lửa, gió bấc. Nhưng chính kho vải chất sai chỗ đã chắn đường xe chữa cháy. Đứng giữa kiệt nói “lỗi là ở tôi” trước mặt cả xóm, ông không thành người yếu, mà thành người duy nhất có quyền sửa. Ngay sau đó, như tác giả quan sát, <b>nhận lỗi có tính lây lan</b>: mọi người không còn tìm người để trách nữa, mà quay sang tìm cách cứu.</p></aside><p>Một khoảng im lặng. Rồi người đàn ông nhà bên, chủ cây nhang, cúi đầu nói nhỏ: <span class="say">“Cây nhang nhà tôi đổ, ông Lộc. Tôi cũng có lỗi.”</span> Anh quản lý kho nói: <span class="say">“Con biết kiệt bị chắn mà không báo chú.”</span> Rồi không ai nói thêm. Người ta quay lại chuyền nước.</p><p>Gần nửa đêm, lửa tắt. Kho vải cháy rụi. Vách tiệm bà Liên xém đen một mảng, nhưng mái còn, cột còn, giếng trời còn. Chiếc áo cưới, cuộn trong áo khoác ám khói của ông Lộc, chỉ cháy một vệt nhỏ ở gấu, to bằng đồng xu.</p><p>Bà Liên cầm chiếc áo, nhìn vệt cháy, rồi nhìn ông. Ông Lộc nói ba câu, mỗi câu một hơi thở, như người mới học nói:</p><p><span class="say">“Liên, anh xin lỗi. Năm 2009, ba mươi bộ đó là của anh. Cảm ơn em đã may cái áo ni cho con anh.”</span></p><p>Bà Liên khóc. Không ai trong kiệt nhìn thấy, vì mặt ai cũng đen nhẻm khói.</p><aside class="kbox" id="k11"><div class="kt">KHÁI NIỆM 11</div><div class="kn">Ba câu thần chú khi gặp nghịch cảnh</div><p>Tác giả cho rằng nghịch cảnh nhỏ dạy ta thêm kiến thức, còn nghịch cảnh lớn chỉ vượt qua được bằng cách chuyển hóa tâm. Ba tấm lòng làm được điều đó là <b>hổ thẹn, từ bi, biết ơn</b>; nói thành lời là ba câu: <b>“Tôi xin lỗi. Tôi thương bạn. Cảm ơn bạn.”</b></p><p>Mười tám năm xa cách không gỡ được bằng lý lẽ hay tiền bạc. Nó được gỡ bằng ba câu ông Lộc nói trong con kiệt ám khói: xin lỗi về ba mươi bộ áo, thương qua việc liều mình cứu chiếc áo cưới, cảm ơn vì bà Liên đã may nó. Tác giả dặn: nói ba câu này, đừng tỏ ra thông minh, hãy chịu thật thà.</p></aside><p>Đêm 13, chòi bài chòi bên sông Hoài nghỉ sớm, vì anh hiệu và cả đám lính lệ đều đang đứng trong hàng chuyền nước.</p><p><i>Đêm 13. Không ai kêu con bài nào. Cả xóm thức tới sáng.</i></p><div class="leg" id="chang-8"><div class="no">SÁNG 14 THÁNG GIÊNG · ĐÊM CUỐI</div><h2>Mười hai lá bài của Bảo</h2><div class="pl">Nhà ông Lộc · đường Nguyễn Thái Học</div><div class="orn">❦</div></div><p>Sáng 14, Thành ngồi trong phòng khách nhà ông Lộc, uống một tách trà sen, áo sơ mi trắng đã được thay bằng một chiếc khác trắng hơn.</p><p><span class="say">“Chú Lộc, con nói thật,”</span> Thành nói. <span class="say">“Kho vải mất, đối tác du lịch ngưng, mấy trăm đánh giá xấu. Chú gồng không nổi mười hai tiệm đâu. Con mua hết, giá ni.”</span> Anh ta đẩy tờ giấy qua. Con số chỉ bằng một nửa giá cách đây một tháng.</p><p>Ông Lộc nhìn tờ giấy rất lâu. Rồi ông làm một việc mà Thành không ngờ: ông lấy bút gạch đi chữ “mười hai”, viết lên trên chữ “tám”.</p><p><span class="say">“Tôi bán tám tiệm,”</span> ông nói. <span class="say">“Giá phải chăng, không phải giá ni. Tám tiệm đó có thợ giỏi, cậu nhận luôn thợ, giữ lương cho họ. Tôi giữ bốn tiệm. Bỏ tấm bảng đồng ‘24 giờ’. Từ tháng sau, may đo ba ngày, may tay phần cổ, phần nách, phần tà.”</span></p><p>Thành nhíu mày: <span class="say">“Chú bỏ đúng cái làm nên tên tuổi chú?”</span></p><p><span class="say">“Ừ,”</span> ông Lộc nói. <span class="say">“Hồi trước tôi tự chấm mình tám mươi điểm. Giờ tôi chấm ba mươi. Mà nói thiệt, tôi thấy nhẹ người.”</span></p><p>Thành ngồi im một lúc, rồi cười, lần đầu tiên không có vẻ ngọt: <span class="say">“Chú Lộc, con ở trong nghề mười lăm năm, chưa thấy ai bán tiệm mà mặt tươi như chú.”</span> Hai người bắt tay. Giá cuối cùng nằm đâu đó ở giữa, như mọi giá cả ở chợ Hội An.</p><aside class="kbox" id="k12"><div class="kt">KHÁI NIỆM 12</div><div class="kn">Phép trừ: tự chấm điểm giảm về 0</div><p>Tác giả dẫn câu của Lão Tử: <b>“Theo việc học thì mỗi ngày thêm, theo Đạo thì mỗi ngày bớt.”</b> Để thành công ở đời, người ta ra sức cộng; nhưng để sống tốt, phải biết <b>trừ</b>. Ông còn cảnh báo rằng thành công cũng có thể là mẹ của thất bại, nên đôi khi chính thành công cũng phải được đưa về số 0.</p><p>Tấm bảng đồng “24 giờ” từng làm nên tên tuổi ông Lộc, rồi chính nó làm bung đường may ở nách áo Graham và ba mươi tà áo năm 2009. Bán tám tiệm, bỏ khẩu hiệu, tự hạ mình từ tám mươi xuống ba mươi điểm, ông không thua mà nhẹ đi. Điểm thấp, nhưng đường trước mặt rộng ra.</p></aside><p>Trưa hôm đó, cả nhà họp bàn việc đám cưới tối nay. Bà Tám, Hoài, Tâm, bà Liên (lần đầu tiên bước vào nhà ông Lộc sau mười tám năm), anh quản lý tiệm số 1, và Bảo. Theo thói quen, mọi người chờ ông Lộc nói. Ông vẫn luôn nói trước, nói nhiều, nói đến hết.</p><p>Lần này, ông chỉ nói một câu: <span class="say">“Mọi người nói trước đi. Tôi nói sau cùng.”</span></p><p>Im lặng. Ngượng ngập. Rồi Tâm, chàng trai trồng rau ít nói, lên tiếng: anh muốn mâm cỗ có món gỏi rau Trà Quế của chính làng anh. Anh quản lý đề nghị dùng bốn tiệm còn lại để may miễn phí lại cho tất cả những khách có đường may lỗi trong năm qua. Bà Liên nói vệt cháy ở gấu áo cưới không cần vá: bà sẽ thêu đè lên đó một bông sen nhỏ. Hoài muốn ba thắp lại cái đèn của mẹ. Những ý ấy, ông Lộc chưa từng nghe, vì trước giờ ông chưa bao giờ chừa chỗ cho chúng.</p><aside class="kbox" id="k13"><div class="kt">KHÁI NIỆM 13</div><div class="kn">Không gian và trạng thái</div><p>Tác giả viết rằng thiếu thời gian là kết quả; thiếu <b>không gian</b> mới là nguyên nhân. Người phản ứng nhanh, giỏi nói, nhiều ý kiến, ở vị trí cao rất dễ chiếm hết chỗ của người khác, khiến những người quanh mình trở nên thụ động. Ông còn nhắc rằng kết quả phụ thuộc vào <b>trạng thái</b> của mình nhiều hơn vào sự việc.</p><p>Một câu “tôi nói sau cùng” của ông Lộc mở ra bốn ý mà mười lăm năm ông chưa nghe: món gỏi rau Trà Quế, việc may lại cho khách cũ, bông sen thêu đè vệt cháy, chiếc đèn của vợ. Những người quanh ông không hề thiếu ý; họ chỉ thiếu chỗ để nói.</p></aside><p>Khi mọi người về hết, Bảo trải lên bàn mười hai tấm bìa cứng cắt từ cuốn sổ ký họa cháy xém của nó, mỗi tấm to bằng một lá bài chòi. Trên mỗi tấm, nó vẽ một hình và viết một dòng:</p><p>Mười bảy vạch bút chì: <i>thấy cái mình không thấy</i>. Cái gương và vết nhọ: <i>hỏi người sống cùng mình</i>. Cái thắng xe đạp: <i>thấy ý nghĩ, đừng để nó kéo đi</i>. Cái bình gốm ba phần: <i>việc của tay, của trời, của người</i>. Đường may ở nách áo: <i>nhìn thẳng vào nó</i>. Hộp cơm gà lúc nửa đêm: <i>làm cho một người cụ thể</i>. Cây kim xỏ chỉ đỏ: <i>úp điện thoại xuống</i>. Bờ ruộng rau: <i>một chuyện có hai phía</i>. Con kiệt ám khói: <i>lỗi là ở tôi</i>. Ba câu nói: <i>xin lỗi, thương, cảm ơn</i>. Tấm bảng đồng gạch chéo: <i>bớt đi thì nhẹ</i>. Cái ghế trống: <i>nói sau cùng</i>.</p><p><span class="say">“Bộ bài chòi của ông,”</span> Bảo nói. <span class="say">“Mười hai lá. Tối nay ông cầm đi chơi.”</span></p><p>Ông Lộc xếp mười hai lá bài thành một vòng tròn trên bàn. Rồi ông ngồi nhìn rất lâu, như nhìn một tấm bản đồ của chính mình.</p><p>Buổi chiều, ông leo lên ban công, tháo chiếc đèn lụa đỏ của vợ xuống, lau từng nan tre, thay cây nến mới. Hoài đứng ở cửa, không nói gì.</p><p><span class="say">“Đèn của má, ba,”</span> cô nói khẽ. <span class="say">“Ba thắp đi.”</span></p><p><span class="say">“Ừ,”</span> ông nói. <span class="say">“Mà hồi trước ba nói thắp làm chi, đèn điện sáng hơn. Ba nói sai rồi, con hỉ.”</span></p><p>Hoài cười. Đó là lần đầu tiên cô nghe ba mình nói câu “ba nói sai”.</p><aside class="kbox" id="k14"><div class="kt">KHÁI NIỆM 14</div><div class="kn">Hạnh phúc là một quyết định</div><p>Tác giả viết rằng đời có quá nhiều điều không như ý, nhưng vui hay không thì <b>mình mới là người có tiếng nói cuối cùng</b>. Ông gọi niềm vui không đòi điều kiện là <b>pháp hỷ</b>, và nhận xét rằng quyết định hạnh phúc thì đơn giản, còn giữ được quyết định ấy thì phải tập cả đời.</p><p>Ngày 14 tháng Giêng, ông Lộc mất một kho vải, tám cửa tiệm và tấm bảng đồng làm nên tên tuổi. Nếu chờ cho đủ điều kiện mới vui, ông sẽ không bao giờ vui nổi trong đám cưới con gái. Ông chọn vui: lau chiếc đèn của vợ, thay cây nến mới, và nói câu “ba nói sai”. Đó là một quyết định, không phải một phần thưởng.</p></aside><p><i>Sáng 14. Mười hai lá bài nằm trên bàn. Ông Lộc chưa biết tối nay anh hiệu sẽ kêu con gì.</i></p><div class="leg" id="ket"><div class="no">PHẦN KẾT · ĐÊM 14 THÁNG GIÊNG</div><h2>Con Bát Bồng</h2><div class="pl">Phố cổ Hội An · bờ sông Hoài</div><div class="orn">❦</div></div><p>Đêm 14 tháng Giêng, phố cổ Hội An tắt điện.</p><p>Đúng sáu giờ, những bóng đèn tròn phụt tắt cùng một lúc. Rồi từng chiếc đèn lồng sáng lên dưới mái ngói âm dương. Đêm nay là đêm Nguyên Tiêu, các hội quán Phúc Kiến, Quảng Đông, Triều Châu mở cửa, khói hương bay qua những bức hoành phi sơn son thếp vàng, đội lân của phường gõ trống rộn ràng dọc đường Nguyễn Thái Học. Trên sông Hoài, hàng trăm chiếc hoa đăng trôi lững lờ, mỗi ngọn nến là một điều ước không ai đọc được.</p><p>Cả dãy nhà trên đường Nguyễn Thái Học, nhà nào cũng thắp. Lần này, không ban công nào tối.</p><p>Trên ban công nhà ông Lộc, chiếc đèn lụa đỏ của bà Hoa sáng lên, hơi nghiêng vì một nan tre đã cong sau ba năm cất trong kho. Ông Lộc không sửa nó. Ông nói để vậy, cho nó giống ông.</p><p>Hoài mặc chiếc áo dài đỏ của bà Liên. Ở gấu áo, chỗ vệt cháy to bằng đồng xu, có một bông sen nhỏ thêu chỉ vàng. Chỉ những ai đứng thật gần mới thấy, và chỉ những ai biết chuyện mới hiểu. Tâm mặc một bộ áo dài the xanh, may ở tiệm số 1, may trong ba ngày, cổ áo khâu tay. Trước giờ rước dâu, ông Lộc dùng cây kéo đồng của cha mình cắt sợi chỉ thừa cuối cùng ở gấu áo cưới của con gái, rồi trao cây kéo cho bà Liên. <span class="say">“Em giữ giùm anh. Từ tháng sau, tiệm số 1 cần một thợ cả.”</span> Bà Liên không nhận lời ngay. Bà nói phải nghĩ đã. Ông Lộc gật đầu. Ông đã học được cách chờ.</p><p>Mâm cỗ có gỏi rau Trà Quế, có cao lầu, có bánh bao bánh vạc, có cơm gà. Graham, ông thầy giáo dạy hóa người Úc, cũng tới, mặc chính bộ vest ông Lộc khâu lại, và suốt buổi cứ giơ tay lên cao cho mọi người xem đường may ở nách không bung. Ông ta đã gỡ đoạn phim cũ, đăng một đoạn mới, lượt xem chưa bằng một phần mười đoạn trước. Không sao. Bốn tiệm còn lại vẫn còn những ngày vắng khách. Ông Lộc vẫn nóng tính: suốt buổi tiệc, ông nhíu lông mày chữ V hai lần với anh phục vụ bưng nhầm mâm. Bảo kẻ hai vạch bút chì. Rồi thôi.</p><div class="figs" data-hinh="1"><a class="fig" href="img/h12.jpg" data-cap="Mâm cỗ tiêu biểu ở Hội An: có gỏi rau Trà Quế, có cao lầu, có bánh bao bánh vạc, có cơm gà."><img src="img/h12_t.jpg" alt="Mâm cỗ tiêu biểu ở Hội An: có gỏi rau Trà Quế, có cao lầu, có bánh bao bánh vạc, có cơm gà." loading="lazy"><span>Mâm cỗ tiêu biểu ở Hội An: có gỏi rau Trà Quế, có cao lầu, có bánh bao bánh vạc, có cơm gà.</span></a></div><!--/figs--><p>Khuya, khi khách đã về, ông Lộc dắt cháu ra chòi bài chòi bên sông Hoài. Bà Tám đi theo, chống gậy, nói muốn nghe hát cho đã tai trước khi về Thanh Hà.</p><p>Ông ngồi trong chòi số 4, như mọi đêm. Nhưng lần này, ông không cầm ba lá bài. Ông đưa cả ba lá cho Bảo.</p><p><span class="say">“Ông không chơi hả ông?”</span></p><p><span class="say">“Ông chơi rồi,”</span> ông Lộc nói. <span class="say">“Sáu mươi hai năm. Giờ ông ngồi nghe hát thôi.”</span></p><p>Bà Tám ngồi bên, móc trong túi áo ra chiếc còi gốm hình con gà, đưa cho con trai. Ông Lộc nhìn nó, nhớ lại năm bảy tuổi, ông chạy chân đất từ Thanh Hà lên phố cổ, tay cầm đúng một chiếc còi như thế, thổi te te suốt dọc bờ sông, và nghĩ rằng sông Hoài là con sông đẹp nhất thế giới, phố cổ là cái phố đẹp nhất thế giới, chỉ vậy thôi, không cần ai đánh giá năm sao. Rồi ông lớn lên, mở tiệm, đếm tiền, đếm khách, đếm sao, và có những năm ông đi qua sông Hoài mà không thấy nó. Đêm nay, ông thấy lại. Vẫn con sông đó. Vẫn cái phố đó. Nhưng bây giờ ông biết vì sao nó đẹp.</p><p>Ông đưa chiếc còi lên môi, thổi một tiếng. Te te. Chòi bên cạnh quay sang cười. Ông cười theo, như một thằng bé bảy tuổi.</p><aside class="kbox" id="k15"><div class="kt">KHÁI NIỆM 15</div><div class="kn">Như trẻ thơ, trở về tuổi thơ</div><p>Tác giả viết rằng bài học lớn nhất của đời người là nỗ lực để có danh dự, địa vị, của cải, rồi có thể <b>buông xuống bất cứ lúc nào để sống như một đứa trẻ</b>. Ông mượn câu của một thiền sư đời Tống: chưa tu thấy núi là núi, tu rồi thấy núi không phải núi, ngộ rồi lại thấy núi là núi, nhưng ở một tầng cao hơn.</p><p>Năm bảy tuổi, cậu bé Lộc thấy sông Hoài là sông Hoài. Lớn lên, giữa mười hai cửa hiệu và ba chiếc điện thoại, ông đi qua con sông mà không thấy nó. Đêm Nguyên Tiêu, thổi chiếc còi gốm Thanh Hà, ông lại thấy con sông ấy, nhưng lần này ông biết vì sao nó đẹp. Trở về không phải là thụt lùi, mà là <b>trở lại chỗ cũ ở một tầng cao hơn</b>, và cũng là câu trả lời của cả cuốn sách: <b>nhân sinh chỉ có một việc, là học sống cho tốt</b>.</p></aside><p>Anh hiệu gõ mõ, rút con bài cuối cùng của đêm, hát kéo dài giọng Quảng:</p><p><i>“Chầu rày đã có trăng non / Để anh lên xuống có con em bồng… Là con Bát Bồng!”</i></p><p>Bảo nhìn ba lá bài trong tay, rồi hét lên. Lính lệ chạy tới, cắm lá cờ thứ ba vào chòi số 4. Cả bãi vỗ tay. Thằng bé ôm phần thưởng, một chiếc đèn lồng nhỏ bằng lụa đỏ, chạy về khoe ông nội.</p><p>Ông Lộc không nhìn chiếc đèn. Ông đang nhìn lên ban công nhà mình bên kia sông, nơi chiếc đèn của vợ vẫn sáng, hơi nghiêng, giữa cả một dãy phố thắp đèn.</p><p><i>Đêm 14 tháng Giêng. Anh hiệu kêu con Bát Bồng. Ông Lộc không cầm bài. Chòi số 4 trúng.</i></p></div><h2 class="band" id="s-doc">ĐỌC TIẾP · TÌM HIỂU THÊM<span>Ba tầng đọc, tùy thời gian của bạn</span></h2><div class="rule"></div>
+<p class="keyintro">Bạn vừa gặp 15 khái niệm trong truyện, đủ mười hai ý trụ cột của cuốn sách. Bấm tên khái niệm để quay lại đúng khung trong truyện, hoặc bấm đường dẫn ở cột Tầng 2, Tầng 3 để đọc kỹ hơn:</p>
+<div class="ktw"><table class="ktab"><thead><tr><th>STT</th><th>Khái niệm</th><th>Tầng 2 · Tóm tắt</th><th>Tầng 3 · Bản đầy đủ</th></tr></thead><tbody><tr id="kr1"><td class="c">1</td><td><a href="#k1">Cái tôi vô hình</a></td><td><a href="tang2.html#s2-1">Tóm tắt ý 1</a></td><td><a href="index.html#b1">Bài 1</a></td></tr><tr id="kr2"><td class="c">2</td><td><a href="#k2">Người thân mới là tấm gương thật</a></td><td><a href="tang2.html#s2-1">Tóm tắt ý 1</a></td><td><a href="index.html#b1">Bài 1</a></td></tr><tr id="kr3"><td class="c">3</td><td><a href="#k3">Ý niệm là gốc của họa phúc</a></td><td><a href="tang2.html#s2-2">Tóm tắt ý 2</a></td><td><a href="index.html#b2">Bài 2</a></td></tr><tr id="kr4"><td class="c">4</td><td><a href="#k4">Vọng tưởng: ý nghĩ vô ích bị nắm chặt</a></td><td><a href="tang2.html#s2-2">Tóm tắt ý 2</a></td><td><a href="index.html#b2">Bài 2</a></td></tr><tr id="kr5"><td class="c">5</td><td><a href="#k5">Ba loại việc: của mình, của người, của Trời</a></td><td><a href="tang2.html#s2-3">Tóm tắt ý 3</a></td><td><a href="index.html#b3">Bài 3</a></td></tr><tr id="kr6"><td class="c">6</td><td><a href="#k6">Đối diện, chấp nhận, xử lý, buông bỏ</a></td><td><a href="tang2.html#s2-4">Tóm tắt ý 4</a></td><td><a href="index.html#b4">Bài 4</a></td></tr><tr id="kr7"><td class="c">7</td><td><a href="#k7">Từ “miễn cưỡng” đến “sẵn lòng”</a></td><td><a href="tang2.html#s2-5">Tóm tắt ý 5</a></td><td><a href="index.html#b5">Bài 5</a></td></tr><tr id="kr8"><td class="c">8</td><td><a href="#k8">Dụng tâm: “bận” là tâm vắng mặt</a></td><td><a href="tang2.html#s2-6">Tóm tắt ý 6</a></td><td><a href="index.html#b6">Bài 6</a></td></tr><tr id="kr9"><td class="c">9</td><td><a href="#k9">Hổ thẹn khác với cảm giác tội lỗi</a></td><td><a href="tang2.html#s2-7">Tóm tắt ý 7</a></td><td><a href="index.html#b7">Bài 7</a></td></tr><tr id="kr10"><td class="c">10</td><td><a href="#k10">“Tất cả là lỗi của tôi”</a></td><td><a href="tang2.html#s2-10">Tóm tắt ý 10</a></td><td><a href="index.html#b10">Bài 10</a></td></tr><tr id="kr11"><td class="c">11</td><td><a href="#k11">Ba câu thần chú khi gặp nghịch cảnh</a></td><td><a href="tang2.html#s2-7">Tóm tắt ý 7</a></td><td><a href="index.html#b7">Bài 7</a></td></tr><tr id="kr12"><td class="c">12</td><td><a href="#k12">Phép trừ: tự chấm điểm giảm về 0</a></td><td><a href="tang2.html#s2-9">Tóm tắt ý 9</a></td><td><a href="index.html#b9">Bài 9</a></td></tr><tr id="kr13"><td class="c">13</td><td><a href="#k13">Không gian và trạng thái</a></td><td><a href="tang2.html#s2-11">Tóm tắt ý 11</a></td><td><a href="index.html#b11">Bài 11</a></td></tr><tr id="kr14"><td class="c">14</td><td><a href="#k14">Hạnh phúc là một quyết định</a></td><td><a href="tang2.html#s2-8">Tóm tắt ý 8</a></td><td><a href="index.html#b8">Bài 8</a></td></tr><tr id="kr15"><td class="c">15</td><td><a href="#k15">Như trẻ thơ, trở về tuổi thơ</a></td><td><a href="tang2.html#s2-12">Tóm tắt ý 12</a></td><td><a href="index.html#b12">Bài 12</a>, <a href="index.html#b0">Bài mở đầu</a></td></tr></tbody></table></div><div style="height:18px"></div>
+<div class="levels">
+  <a class="lvlink" href="tang1.html#top"><div class="lv" style="border-top:4px solid var(--wine);background:#f2dfdb"><div class="h">Tầng 1 · Câu chuyện</div><div class="m">40 PHÚT · TRANG NÀY</div><p>Một chiếc áo dài, mười hai cửa hiệu: tám đêm tháng Giêng ở phố cổ Hội An, mười hai ý trụ cột của cả cuốn sách.</p></div></a>
+  <a class="lvlink" href="tang2.html#top"><div class="lv" style="border-top:4px solid var(--ochre)"><div class="h">Tầng 2 · Bản tóm tắt</div><div class="m">30 PHÚT</div><p>Mỗi ý trụ cột một trang: giải thích, ví dụ, câu đáng nhớ, đọc tỉnh táo.</p></div></a>
+  <a class="lvlink" href="index.html#b0"><div class="lv" style="border-top:4px solid var(--moss)"><div class="h">Tầng 3 · Bản đầy đủ</div><div class="m">14 BÀI TIỂU LUẬN</div><p>Mỗi bài là một tiểu luận đọc chừng 8 phút, gồm ba phần: ý chính, tác giả nói gì và đọc tỉnh táo.</p></div></a>
+</div>
+<footer>Câu chuyện, các nhân vật, tiệm may và mọi sự việc trong truyện đều là hư cấu của người biên soạn, dựng lên để minh họa ý tưởng của Kim Duy Thuần; không có trong sách gốc. Các chi tiết có thật: đêm phố cổ Hội An vào ngày 14 âm lịch hằng tháng (tắt điện, thắp đèn lồng, thả hoa đăng trên sông Hoài) và Tết Nguyên Tiêu ở Hội An quanh ngày 14–16 tháng Giêng; hát bài chòi hằng đêm bên sông Hoài và các câu hát con bài Nhứt Trò, Ông Ầm, Chín Cu, Tứ Cẳng, Nhì Bí, Bát Bồng; Chùa Cầu với đôi tượng khỉ và chó, mới được trùng tu; sợi cao lầu ngâm nước tro củi Cù Lao Chàm và nước giếng Bá Lễ; làng gốm Thanh Hà và còi gốm hình con giáp; làng rau Trà Quế bón rong; rừng dừa Cẩm Thanh; cơm gà Hội An; lụa Mã Châu; các hội quán Phúc Kiến, Quảng Đông, Triều Châu; nghề may đo lấy nhanh trong ngày của Hội An; cách gọi hẻm là “kiệt” của người Quảng. Bốn bước “đối diện, chấp nhận, xử lý, buông bỏ” là của Pháp sư Thánh Nghiêm; lời giải thích chữ “bận” (忙 = tâm + vong) và các ý tưởng trong khung khái niệm lấy từ sách của Kim Duy Thuần.</footer>
+</div><button type="button" class="toc-btn" id="btnToc" title="Mở mục lục"><span class="ic">☰</span>MỤC LỤC</button>
+<div id="scrim"></div>
+<aside id="drawer" aria-label="Mục lục"><div class="dh"><b>Mục lục</b><button type="button" class="x" id="btnClose" aria-label="Đóng">×</button></div>
+<ol><li><a href="#cach-doc">Cách đọc trang này</a></li><li><a href="#mo-dau">Mở đầu: Ngọn đèn không ai thắp <small>(Đường Nguyễn Thái Học)</small></a></li><li><a href="#chang-1">Đêm mùng 7 tháng giêng: Mười bảy vạch bút chì <small>(Tiệm may số 1)</small></a></li><li><a href="#chang-2">Ngày mùng 8: Hai người trên Chùa Cầu <small>(Chùa Cầu)</small></a></li><li><a href="#chang-3">Ngày mùng 9: Ba cái việc trên bàn xoay <small>(Làng gốm Thanh Hà)</small></a></li><li><a href="#chang-4">Ngày mùng 10: Đường may ở nách áo <small>(Một homestay ở Cẩm Thanh)</small></a></li><li><a href="#chang-5">Ngày 11: Cây kim không chịu xỏ <small>(Tiệm may nhỏ)</small></a></li><li><a href="#chang-6">Ngày 12: Một lô áo, hai câu chuyện <small>(Làng rau Trà Quế)</small></a></li><li><a href="#chang-7">Đêm 13: Lửa trong kiệt <small>(Một kiệt nhỏ sau đường Trần Phú)</small></a></li><li><a href="#chang-8">Sáng 14 tháng giêng: Mười hai lá bài của Bảo <small>(Nhà ông Lộc)</small></a></li><li><a href="#ket">Phần kết: Con Bát Bồng <small>(Phố cổ Hội An)</small></a></li><li><a href="#s-doc">Danh sách khái niệm · Đọc tiếp</a></li></ol><div class="other"><a href="tang2.html#top">→ Tầng 2 · Bản tóm tắt (30 phút đọc)</a><a href="index.html#b0">→ Tầng 3 · Bản đầy đủ</a><a href="index.html#chon-tang">→ Về chỗ chọn ba tầng</a></div></aside><script>(function(){var d=document.getElementById('drawer'),s=document.getElementById('scrim');
+function o(){d.classList.add('open');s.classList.add('open');}function c(){d.classList.remove('open');s.classList.remove('open');}
+document.getElementById('btnToc').addEventListener('click',o);document.getElementById('btnClose').addEventListener('click',c);s.addEventListener('click',c);
+d.addEventListener('click',function(e){if(e.target.closest('a'))c();});document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});})();</script><a class="home3d" href="index.html#chon-tang" title="Về trang chính của sách"><span class="ic">⌂</span>HOME</a><script>
+(function(){
+  try{ if('scrollRestoration' in history) history.scrollRestoration='manual'; }catch(e){}
+  var fromHome=false;
+  try{ fromHome=sessionStorage.getItem('kwHome')==='1'; sessionStorage.removeItem('kwHome'); }catch(e){}
+  function top(){ window.scrollTo(0,0); }
+  if(location.hash==='#chon-tang' && !fromHome){
+    try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){}
+    top(); window.addEventListener('load',top);
+  } else if(!location.hash){
+    top(); window.addEventListener('load',top);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a.home3d, a[href$="#chon-tang"]');
+    if(a){ try{ sessionStorage.setItem('kwHome','1'); }catch(err){} }
+  },true);
+})();
+</script><script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.kbox .kl a');if(!a)return;var b=a.closest('.kbox');try{sessionStorage.setItem('kwBack','tang1.html#'+b.id);}catch(err){}},true);</script><script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.ktab a');if(!a)return;var r=a.closest('tr');try{sessionStorage.setItem('kwBack','tang1.html#'+r.id);}catch(err){}},true);</script><!--SUA-BEGIN-->
+<style id="sua-style">
+#suabar{position:fixed;left:14px;bottom:18px;z-index:9999;display:flex;flex-direction:column;gap:8px;font-family:"Times New Roman",serif}
+#suabar button{font:bold 18.3px "Times New Roman",serif;letter-spacing:.04em;padding:11px 16px;border-radius:24px;border:1px solid #2b4f4c;cursor:pointer;color:#fff;background:#2f6f6a;box-shadow:0 4px 0 #1e4744,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.img{background:#55663a;border-color:#3a4727;box-shadow:0 4px 0 #3a4727,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.del{background:#6a5f4e;border-color:#4a4134;box-shadow:0 4px 0 #4a4134,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.save{background:#a3702a;border-color:#6e4a18;box-shadow:0 4px 0 #6e4a18,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.off{background:#7d2f2b;border-color:#5e1c18;box-shadow:0 4px 0 #5e1c18,0 6px 12px rgba(0,0,0,.25)}
+#suabar .note{background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:8px 12px;font-size:17.1px;max-width:260px;line-height:1.4;color:#2f2a22;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+body.sua-on [data-sid]:hover{outline:2px dashed #a3702a;outline-offset:2px}
+body.sua-on [data-sid]:focus-within{outline:2px solid #2f6f6a}
+body.sua-on .sua-changed{background:#fff3c4}
+#suafmt{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:9999;display:none;flex-wrap:wrap;align-items:center;gap:6px;max-width:min(760px,calc(100vw - 340px));background:#fffdf3;border:1px solid #e2d4a8;border-radius:14px;padding:8px 10px;box-shadow:0 4px 16px rgba(0,0,0,.2);font:17.1px "Times New Roman",serif;color:#2f2a22}
+#suafmt .lb{font-weight:bold;margin-right:2px}
+#suafmt button{font:bold 18.3px "Times New Roman",serif;min-width:34px;height:34px;padding:0 8px;border:1px solid #cdbf94;border-radius:8px;background:#fff;color:#2f2a22;cursor:pointer}
+#suafmt button:hover{background:#f6ecd0}
+#suafmt select{font:17.1px "Times New Roman",serif;height:34px;border:1px solid #cdbf94;border-radius:8px;background:#fff;padding:0 4px}
+#suafmt .sw{width:26px;min-width:26px;height:26px;padding:0;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #bbb}
+#suafmt .sep{width:1px;height:26px;background:#e2d4a8;margin:0 2px}
+@media (max-width:900px){#suafmt{top:56px;bottom:auto;max-width:calc(100vw - 20px)}}
+@media print{#suabar,#suafmt{display:none}}
+</style>
+<script id="sua-script">
+(function(){
+  var local = location.protocol === 'file:' || /[?&]sua=1/.test(location.search);
+  if (!local) return;
+  var BL = 'h1,h2,h3,h4,h5,h6,p,li,td,th,figcaption,blockquote,dt,dd,div';
+  function leaves(){
+    return [].filter.call(document.body.querySelectorAll(BL), function(e){
+      return !e.closest('#suabar,#suafmt,script,style,svg,noscript') && !e.querySelector(BL) && (e.textContent.trim() || e.querySelector('img'));
+    });
+  }
+  var P = {};
+  var seq = 0, orig = {}, editing = false, dirty = false;
+  function clean(h){ return h.replace(/\s(data-sid|contenteditable|spellcheck)="[^"]*"/g, '').replace(/\s?class="sua-changed"/g, ''); }
+  function init(){
+    var dataEl = document.getElementById('sua-data');
+    try { if (dataEl) P = JSON.parse(dataEl.textContent); } catch(err) {}
+    var L = leaves();
+    L.forEach(function(e){ var s = +e.getAttribute('data-sid'); if (s > seq) seq = s; });
+    Object.keys(P).forEach(function(s){ if (+s > seq) seq = +s; });
+    L.forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (!s || orig[s]) { seq++; s = String(seq); e.setAttribute('data-sid', s); }
+      orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+    });
+  }
+  function collect(){
+    var seen = {}, prev = null, n = 0;
+    leaves().forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (s && !seen[s] && orig[s]) {
+        seen[s] = 1;
+        if (e.innerHTML !== orig[s].html) {
+          var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+          p.after = clean(e.innerHTML);
+        }
+        prev = s;
+      } else {
+        seq++; s = String(seq); e.setAttribute('data-sid', s);
+        var cl = (e.className || '').replace('sua-changed', '').trim();
+        P[s] = { before: null, tag: e.tagName.toLowerCase(), anchor: prev, after: clean(e.innerHTML) };
+        if (cl) P[s].cls = cl;
+        if (prev) P[s].anchorText = (P[prev] && P[prev].before != null) ? P[prev].before : (orig[prev] ? orig[prev].text : null);
+        if (e.getAttribute('style')) P[s].style = e.getAttribute('style');
+        orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+        seen[s] = 1; prev = s;
+      }
+    });
+    Object.keys(orig).forEach(function(s){
+      if (seen[s]) return;
+      if (P[s] && P[s].before === null) { delete P[s]; return; }
+      var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+      p.deleted = true;
+    });
+    Object.keys(P).forEach(function(s){ n++; });
+    return n;
+  }
+  function save(){
+    var n = collect();
+    var root = document.documentElement.cloneNode(true);
+    var bar = root.querySelector('#suabar'); if (bar) bar.remove(); var fm = root.querySelector('#suafmt'); if (fm) fm.remove();
+    var b = root.querySelector('body'); b.removeAttribute('contenteditable'); b.classList.remove('sua-on');
+    [].forEach.call(root.querySelectorAll('.sua-changed'), function(e){ e.classList.remove('sua-changed'); if (!e.className) e.removeAttribute('class'); });
+    var old = root.querySelector('#sua-data'); if (old) old.remove();
+    var d = document.createElement('script'); d.type = 'application/json'; d.id = 'sua-data';
+    d.textContent = JSON.stringify(P).replace(/</g, '\\u003c');
+    root.querySelector('body').appendChild(d);
+    var html = '<!DOCTYPE html>\n' + root.outerHTML;
+    var name = (location.pathname.split('/').pop() || 'trang.html').replace(/(-DA-SUA)?\.html?$/i, '') + '-DA-SUA.html';
+    var blob = new Blob([html], { type: 'text/html' });
+    function fallback(){
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      dirty = false;
+      note('Đã lưu tệp <b>' + name + '</b> (' + n + ' chỗ sửa) vào thư mục <b>Downloads (Tải về)</b>. Bấm Ctrl+J để xem. Gửi tệp này vào chat cho Claude.');
+    }
+    if (window.showSaveFilePicker) {
+      window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Trang HTML', accept: { 'text/html': ['.html'] } }] })
+        .then(function(h){ return h.createWritable().then(function(w){ return w.write(blob).then(function(){ return w.close(); }); }).then(function(){
+          dirty = false;
+          note('Đã lưu tệp <b>' + h.name + '</b> (' + n + ' chỗ sửa) vào đúng thư mục bạn vừa chọn. Gửi tệp này vào chat cho Claude.');
+        }); })
+        .catch(function(err){ if (err && err.name === 'AbortError') { note('Bạn đã bấm Hủy, chưa lưu. Bấm <b>💾 LƯU</b> lại khi sẵn sàng.'); } else { fallback(); } });
+    } else { fallback(); }
+  }
+  var bar, btnEdit, btnSave, btnImg, btnDel, fileIn, noteEl, lastRange = null;
+  document.addEventListener('selectionchange', function(){
+    if (!editing) return;
+    var sel = window.getSelection();
+    if (sel && sel.rangeCount && !(sel.anchorNode && sel.anchorNode.parentElement && sel.anchorNode.parentElement.closest('#suabar,#suafmt'))) lastRange = sel.getRangeAt(0).cloneRange();
+  });
+  function curLeaf(){
+    var n = lastRange && lastRange.startContainer; if (!n) return null;
+    var el = n.nodeType === 1 ? n : n.parentElement;
+    return el && el.closest('[data-sid]');
+  }
+  function removeBox(){
+    var n = lastRange && lastRange.startContainer;
+    var el = n && (n.nodeType === 1 ? n : n.parentElement);
+    if (!el || el.closest('#suabar,#suafmt')) { note('Hãy bấm vào khung hoặc đoạn muốn xóa trước, rồi bấm <b>🗑 XÓA KHUNG</b>.'); return; }
+    function desc(x){ var t = (x.innerText || x.textContent || '').replace(/\s+/g, ' ').trim(); return x.querySelector('img') && !t ? 'hình này' : (t ? '«' + t.slice(0, 60) + (t.length > 60 ? '…' : '') + '»' : 'khung trống này'); }
+    var outer = el.closest('aside, figure, blockquote, .sua-img, .kbox, .callout, .tip, .chars, .guide2');
+    var inner = el.closest('li, p, h1, h2, h3, h4, h5, h6, td, [data-sid]');
+    var box = null;
+    if (outer && outer !== document.body) {
+      if (window.confirm('Xóa CẢ KHUNG ' + desc(outer) + '?')) box = outer;
+      else if (inner && inner !== outer && outer.contains(inner) && window.confirm('Chỉ xóa ĐOẠN ' + desc(inner) + '?')) box = inner;
+      else return;
+    } else if (inner && inner !== document.body) {
+      if (!window.confirm('Xóa ' + desc(inner) + '?')) return;
+      box = inner;
+    } else { note('Không tìm thấy khung để xóa ở chỗ này.'); return; }
+    box.parentNode.removeChild(box);
+    dirty = true; lastRange = null;
+    note('Đã xóa. Muốn lấy lại: bấm Ctrl+Z ngay, hoặc mở lại tệp trước khi lưu. Xong bấm <b>💾 LƯU</b>.');
+  }
+  function insertImage(file){
+    var leaf = curLeaf();
+    if (!leaf) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi chèn hình lại.'); return; }
+    var rd = new FileReader();
+    rd.onload = function(){
+      var im = new Image();
+      im.onload = function(){
+        var W = Math.min(1100, im.naturalWidth), H = Math.round(im.naturalHeight * W / im.naturalWidth);
+        var c = document.createElement('canvas'); c.width = W; c.height = H;
+        var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(im, 0, 0, W, H);
+        var url = c.toDataURL('image/jpeg', 0.82);
+        var cap = window.prompt('Chú thích dưới hình (có thể để trống):', '') || '';
+        var p = document.createElement('p'); p.className = 'sua-img';
+        p.setAttribute('style', 'text-align:center;margin:1.2em 0');
+        p.innerHTML = '<img src="' + url + '" alt="' + cap.replace(/"/g, '&quot;') + '" style="max-width:100%;height:auto;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.18)">' + (cap ? '<br><i style="font-size:.9em;color:#6a5f4e">' + cap.replace(/</g, '&lt;') + '</i>' : '');
+        leaf.parentNode.insertBefore(p, leaf.nextSibling);
+        p.classList.add('sua-changed'); dirty = true;
+        note('Đã chèn hình bên dưới đoạn bạn chọn. Muốn bỏ hình: bấm vào hình rồi nhấn Delete. Xong bấm <b>💾 LƯU</b>.');
+      };
+      im.src = rd.result;
+    };
+    rd.readAsDataURL(file);
+  }
+
+  var fmt;
+  function restore(){
+    if (!lastRange) return false;
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(lastRange); return true;
+  }
+  function cmd(name, val, css){
+    if (!restore()) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi trước, rồi mới chọn màu, cỡ chữ hay kiểu chữ.'); return; }
+    if (lastRange.collapsed && name !== 'removeFormat') { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi (kéo chuột qua chữ), rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, css !== false);
+    document.execCommand(name, false, val);
+    dirty = true;
+    var sel = window.getSelection(); if (sel.rangeCount) lastRange = sel.getRangeAt(0).cloneRange();
+  }
+  function setSize(px){
+    if (!restore() || lastRange.collapsed) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi cỡ, rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, false);
+    document.execCommand('fontSize', false, '7');
+    [].forEach.call(document.querySelectorAll('font[size="7"]'), function(f){
+      var sp = document.createElement('span'); sp.style.fontSize = px + 'px'; sp.style.lineHeight = '1.5';
+      while (f.firstChild) sp.appendChild(f.firstChild);
+      f.parentNode.replaceChild(sp, f);
+    });
+    dirty = true;
+  }
+  function buildFmt(){
+    fmt = document.createElement('div'); fmt.id = 'suafmt'; fmt.setAttribute('contenteditable', 'false');
+    function btn(label, title, fn, cls, bg){
+      var b = document.createElement('button'); b.type = 'button'; b.innerHTML = label; b.title = title; if (cls) b.className = cls; if (bg) b.style.background = bg;
+      b.onmousedown = function(e){ e.preventDefault(); }; b.onclick = fn; fmt.appendChild(b); return b;
+    }
+    function sel(title, opts, fn){
+      var x = document.createElement('select'); x.title = title;
+      opts.forEach(function(o){ var op = document.createElement('option'); op.value = o[0]; op.textContent = o[1]; x.appendChild(op); });
+      x.onchange = function(){ if (x.value) fn(x.value); x.selectedIndex = 0; }; fmt.appendChild(x); return x;
+    }
+    function sep(){ var d = document.createElement('span'); d.className = 'sep'; fmt.appendChild(d); }
+    var lb = document.createElement('span'); lb.className = 'lb'; lb.textContent = 'Chữ:'; fmt.appendChild(lb);
+    btn('<b>B</b>', 'In đậm (Ctrl+B)', function(){ cmd('bold', null, false); });
+    btn('<i>I</i>', 'In nghiêng (Ctrl+I)', function(){ cmd('italic', null, false); });
+    btn('<u>U</u>', 'Gạch dưới (Ctrl+U)', function(){ cmd('underline', null, false); });
+    sep();
+    sel('Cỡ chữ', [['', 'Cỡ chữ'], ['15', 'Nhỏ (15)'], ['17', 'Hơi nhỏ (17)'], ['19', 'Vừa (19)'], ['22', 'To (22)'], ['26', 'Rất to (26)'], ['32', 'Tiêu đề (32)']], function(v){ setSize(v); });
+    sel('Kiểu chữ', [['', 'Kiểu chữ'], ['Times New Roman', 'Times New Roman'], ['Arial', 'Arial'], ['Tahoma', 'Tahoma'], ['Verdana', 'Verdana'], ['Georgia', 'Georgia'], ['Segoe UI', 'Segoe UI']], function(v){ cmd('fontName', v); });
+    sep();
+    var lb2 = document.createElement('span'); lb2.className = 'lb'; lb2.textContent = 'Màu:'; fmt.appendChild(lb2);
+    [['#2f2a22', 'Đen'], ['#7d2f2b', 'Đỏ rượu'], ['#c0392b', 'Đỏ tươi'], ['#a3702a', 'Vàng đất'], ['#55663a', 'Xanh rêu'], ['#2f6f6a', 'Xanh ngọc'], ['#2c5d8a', 'Xanh dương'], ['#5b3f63', 'Tím mận']].forEach(function(c){
+      btn('', 'Chữ màu ' + c[1], function(){ cmd('foreColor', c[0]); }, 'sw', c[0]);
+    });
+    sep();
+    btn('<span style="background:#fff1a8;padding:0 4px">Tô vàng</span>', 'Tô nền vàng cho chữ', function(){ cmd('hiliteColor', '#fff1a8'); });
+    btn('Xóa định dạng', 'Bỏ màu, cỡ, kiểu chữ của đoạn đang bôi đen', function(){ cmd('removeFormat', null, false); });
+    document.body.appendChild(fmt);
+  }
+  function note(h){ noteEl.innerHTML = h; noteEl.style.display = h ? 'block' : 'none'; }
+  function toggle(){
+    editing = !editing;
+    document.body.contentEditable = editing ? 'true' : 'false';
+    document.body.spellcheck = false;
+    document.body.classList.toggle('sua-on', editing);
+    bar.setAttribute('contenteditable', 'false');
+    btnEdit.textContent = editing ? '✓ XONG SỬA' : '✎ SỬA';
+    btnEdit.className = editing ? 'off' : '';
+    btnSave.style.display = editing || dirty ? 'block' : 'none';
+    btnImg.style.display = editing ? 'block' : 'none';
+    btnDel.style.display = editing ? 'block' : 'none';
+    if (fmt) fmt.style.display = editing ? 'flex' : 'none';
+    note(editing ? 'Bấm vào chữ bất kỳ để sửa, như sửa Word. Ctrl+Z để hoàn tác. Đổi màu, cỡ, kiểu chữ: <b>bôi đen</b> chữ rồi chọn trên thanh <b>Chữ / Màu</b>. Thêm hình: bấm vào đoạn văn rồi bấm <b>🖼 CHÈN HÌNH</b>. Xóa một khung hay đoạn (kể cả khung trống): bấm vào nó rồi bấm <b>🗑 XÓA KHUNG</b> (hoặc dán hình bằng Ctrl+V). Xong bấm <b>💾 LƯU</b>.' : '');
+  }
+  function build(){
+    bar = document.createElement('div'); bar.id = 'suabar'; bar.setAttribute('contenteditable', 'false');
+    noteEl = document.createElement('div'); noteEl.className = 'note'; noteEl.style.display = 'none';
+    btnEdit = document.createElement('button'); btnEdit.textContent = '✎ SỬA'; btnEdit.onclick = toggle;
+    btnSave = document.createElement('button'); btnSave.className = 'save'; btnSave.textContent = '💾 LƯU'; btnSave.style.display = 'none'; btnSave.onclick = save;
+    fileIn = document.createElement('input'); fileIn.type = 'file'; fileIn.accept = 'image/*'; fileIn.style.display = 'none';
+    fileIn.onchange = function(){ if (fileIn.files[0]) insertImage(fileIn.files[0]); fileIn.value = ''; };
+    btnImg = document.createElement('button'); btnImg.className = 'img'; btnImg.textContent = '🖼 CHÈN HÌNH'; btnImg.style.display = 'none';
+    btnImg.onmousedown = function(e){ e.preventDefault(); };
+    btnImg.onclick = function(){ if (!curLeaf()) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi bấm 🖼 CHÈN HÌNH.'); return; } fileIn.click(); };
+    btnDel = document.createElement('button'); btnDel.className = 'del'; btnDel.textContent = '🗑 XÓA KHUNG'; btnDel.style.display = 'none';
+    btnDel.onmousedown = function(e){ e.preventDefault(); }; btnDel.onclick = removeBox;
+    bar.appendChild(noteEl); bar.appendChild(btnDel); bar.appendChild(btnImg); bar.appendChild(btnSave); bar.appendChild(btnEdit); bar.appendChild(fileIn);
+    document.body.appendChild(bar);
+  }
+  document.addEventListener('click', function(e){
+    if (!editing) return;
+    var a = e.target.closest && e.target.closest('a');
+    if (a && !a.closest('#suabar,#suafmt')) { e.preventDefault(); }
+  }, true);
+  document.addEventListener('input', function(e){
+    if (!editing) return;
+    dirty = true;
+    var el = e.target.nodeType === 1 ? e.target : e.target.parentElement;
+    var sel = window.getSelection(); var n = sel && sel.anchorNode;
+    var leaf = n && (n.nodeType === 1 ? n : n.parentElement); leaf = leaf && leaf.closest('[data-sid]');
+    if (leaf) leaf.classList.add('sua-changed');
+  }, true);
+  document.addEventListener('paste', function(e){
+    if (!editing) return;
+    e.preventDefault();
+    var cd = e.clipboardData || window.clipboardData;
+    var items = cd && cd.items ? [].slice.call(cd.items) : [];
+    var imgItem = items.filter(function(it){ return it.kind === 'file' && /^image\//.test(it.type); })[0];
+    if (imgItem) { insertImage(imgItem.getAsFile()); return; }
+    var t = cd.getData('text/plain');
+    document.execCommand('insertText', false, t);
+  }, true);
+  document.addEventListener('drop', function(e){
+    if (!editing) return;
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    e.preventDefault();
+    if (f && /^image\//.test(f.type)) {
+      var r = document.caretRangeFromPoint && document.caretRangeFromPoint(e.clientX, e.clientY);
+      if (r) lastRange = r;
+      insertImage(f);
+    }
+  }, true);
+  document.addEventListener('dragover', function(e){ if (editing) e.preventDefault(); }, true);
+  window.addEventListener('beforeunload', function(e){ if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+  function start(){ init(); build(); buildFmt(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!--SUA-END-->
+<script id="lang-sw-js">(function(){function f(){var n=document.querySelector('nav.tiernav'),b=document.getElementById('btnToc');if(!n||!b)return;b.style.top=(n.getBoundingClientRect().height+8)+'px';}window.addEventListener('load',f);window.addEventListener('resize',f);f();})();</script><div id="lb" role="dialog" aria-label="Hình lớn"><button type="button" aria-label="Đóng">×</button><img alt=""><div><p></p></div></div>
+<script id="hinh-js">(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img'),cp=lb.querySelector('p');
+function close(){lb.classList.remove('on');im.src='';}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.fig');if(a){e.preventDefault();im.src=a.getAttribute('href');im.alt=a.dataset.cap;cp.textContent=a.dataset.cap;lb.classList.add('on');return;}
+if(lb.classList.contains('on')&&!e.target.closest('#lb img'))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();</script></body></html>

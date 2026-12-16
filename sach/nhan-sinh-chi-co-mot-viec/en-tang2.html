@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="form-github" content="24px"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The Only Thing in Life · Level 2 · A 30-minute read</title><style>
+:root{--paper:#fdf8e1;--card:#fffdf3;--ink:#2f2a22;--ink2:#6a5f4e;--line:#e2d4a8;--wine:#7d2f2b;--moss:#55663a;--ochre:#a3702a;--stone:#3f5a6b;--plum:#5b3f63;--rose:#9b3d55;--brown:#6b4f2a;--teal:#2f6f6a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:20.6px/1.65 "Times New Roman",Times,serif;overflow-x:clip}
+a{color:var(--wine)}
+.wrap{max-width:1150px;margin:0 auto;padding:0 20px}
+nav.tiernav{position:sticky;top:0;z-index:50;background:#5e2420;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:8px 10px}
+nav.tiernav a{color:#fff8ec;text-decoration:none;border:1px solid rgba(255,248,236,.5);border-radius:20px;padding:5px 14px;font-size:17.7px}
+nav.tiernav a.on{background:#fff8ec;color:var(--wine);font-weight:bold}
+header.top{background:var(--wine);color:#fff8ec;text-align:center;padding:34px 20px 30px}
+.kbadge{display:inline-block;background:#f6d46b;color:#4a1a16;font-weight:bold;font-size:25.1px;letter-spacing:.04em;border-radius:30px;padding:6px 22px;box-shadow:0 3px 0 #b8902a}
+header.top h1{font-size:59.4px;line-height:1.08;margin:.35em 0 .1em;font-weight:normal}
+header.top .sub{font-style:italic;font-size:24px;opacity:.92}
+header.top .src{font-size:17.7px;opacity:.8;margin-top:10px}
+h2.sec-h{font-size:30.9px;color:var(--wine);margin:46px 0 16px;padding-bottom:6px;border-bottom:2px solid var(--line);scroll-margin-top:70px}
+.sowhat{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:start;margin-top:30px}
+.sowhat ul{padding-left:1.1em}.sowhat li{margin:.35em 0}
+.quote{border-left:5px solid var(--ochre);background:var(--card);padding:16px 20px;font-style:italic;font-size:24px;border-radius:0 10px 10px 0}
+.quote small{display:block;font-style:normal;font-size:17.1px;color:var(--ink2);margin-top:8px}
+.parth{display:flex;align-items:baseline;gap:12px;margin:26px 0 12px;font-size:24px;font-weight:bold;scroll-margin-top:70px}
+.parth span{font-weight:normal;font-style:italic;font-size:19.4px;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:70px}
+.card .bar{color:#fff8ec;padding:9px 14px;font-size:21.1px;line-height:1.3;display:flex;gap:10px;align-items:baseline}
+.card .bar b{font-size:27.4px}
+.card svg{display:block;width:100%;max-width:300px;height:auto;margin:6px auto 0}
+.card .in{padding:4px 16px 14px;display:flex;flex-direction:column;flex:1}
+.core{font-style:italic;font-size:21.1px;margin:.4em 0}
+.card ul{padding-left:1.05em;margin:.3em 0;font-size:18.9px}.card li{margin:.25em 0}
+.ap{background:#f6eed2;border-radius:8px;padding:8px 12px;font-size:18.3px;margin:.5em 0}
+.ap b{color:var(--moss)}
+.deep{font-size:17.7px;color:var(--ink2);margin-top:auto;padding-top:8px}
+.more{font-size:18.3px;margin-top:4px}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:320px minmax(0,1fr);align-items:center}.card.wide .bar{grid-column:1/-1}
+.vong{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center}
+.vong svg{width:100%;height:auto;display:block}
+.howbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.howbox h3{margin:0 0 8px;color:var(--wine);font-size:22.9px}
+.howbox p{margin:.5em 0;font-size:19.4px}
+.lvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+a.lv{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+a.lv b{display:block;color:var(--wine);font-size:21.7px}
+a.lv.on{outline:3px solid #e0b43c}
+footer{text-align:center;color:var(--ink2);font-size:17.1px;padding:40px 20px 110px}
+/* tầng 2 */
+.toc2{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 22px;margin-top:28px}
+.toc2 ol{list-style:none;padding-left:0;margin:.3em 0;columns:2;column-gap:28px}.toc2 li{margin:.2em 0;break-inside:avoid}
+.toc2 ol ol{columns:1;padding-left:1.1em;font-size:18.3px}
+section.sec{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:26px;border-top:1px solid var(--line);padding:22px 0;scroll-margin-top:60px}
+section.sec .sh{grid-column:1/-1;display:flex;gap:12px;align-items:baseline;font-size:28.6px;line-height:1.25}
+section.sec .sh .no{color:#fff8ec;border-radius:8px;padding:2px 10px;font-size:22.9px}
+section.sec .sh .pt{font-size:17.1px;color:var(--ink2);font-style:italic}
+section.sec aside svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+section.sec aside .memo{margin-top:12px;font-style:italic;font-size:19.4px;border-left:4px solid var(--ochre);padding:4px 12px}
+section.sec aside .memo small{display:block;font-style:normal;font-size:16.6px;color:var(--ink2);margin-top:4px}
+.ex{background:#eef1e4;border-left:4px solid var(--moss);padding:10px 14px;border-radius:0 8px 8px 0;margin:.8em 0;font-size:19.4px}
+.ex b,.crit b{display:block;font-size:17.1px;letter-spacing:.05em}
+.ex b{color:var(--moss)}
+.crit{background:#f6e3e0;border-left:4px solid var(--wine);padding:10px 14px;border-radius:0 8px 8px 0;margin:.8em 0;font-size:19.4px}
+.crit b{color:var(--wine)}
+/* điều hướng */
+a.back3d{position:fixed;right:18px;bottom:104px;z-index:61;width:70px;height:70px;border-radius:50%;display:none;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;font-size:14.3px;font-weight:bold;letter-spacing:.04em;line-height:1.1;text-align:center;background:radial-gradient(circle at 35% 30%,#4fa39b 0%,#2f6f6a 50%,#1f4f4b 100%);border:1px solid #173b38;box-shadow:0 6px 0 #173b38,0 10px 18px rgba(20,50,45,.45),inset 0 2px 0 rgba(255,255,255,.4);text-shadow:0 1px 1px rgba(0,0,0,.4)}
+a.back3d.show{display:flex}a.back3d .ic{font-size:27.4px;line-height:1;margin-bottom:2px}a.back3d:active{transform:translateY(5px);box-shadow:0 1px 0 #173b38}
+@media (max-width:640px){a.back3d{width:60px;height:60px;right:12px;bottom:88px;font-size:12.6px}}
+
+a.home3d{position:fixed;right:18px;bottom:22px;z-index:60;width:70px;height:70px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff8ec;font-size:14.9px;font-weight:bold;letter-spacing:.05em;background:radial-gradient(circle at 35% 30%,#e0605a 0%,#b5352d 45%,#8a241f 100%);border:1px solid #5e1c18;box-shadow:0 6px 0 #5e1c18,0 10px 18px rgba(60,20,15,.45),inset 0 2px 0 rgba(255,255,255,.4);text-shadow:0 1px 1px rgba(0,0,0,.4)}
+a.home3d .ic{font-size:29.7px;line-height:1}
+a.home3d:active{transform:translateY(5px);box-shadow:0 1px 0 #5e1c18}
+.toc-btn{position:fixed;top:58px;right:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-size:21.7px;letter-spacing:.06em;cursor:pointer;box-shadow:0 4px 14px rgba(150,20,20,.35);font-family:inherit}
+#drawer{position:fixed;top:0;right:0;height:100%;width:min(380px,88vw);background:#fffdf3;border-left:1px solid #e2d4a8;transform:translateX(105%);transition:transform .28s;z-index:70;overflow-y:auto;padding:20px 22px 80px}
+#drawer.open{transform:none}#drawer ol{list-style:none;padding-left:0}#drawer ol ol{padding-left:1.1em;font-size:18.3px}#drawer li{margin:.3em 0}
+#drawer .dh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:8px}
+#drawer .x{background:none;border:0;font-size:34.3px;cursor:pointer;color:var(--ink2)}
+#drawer .ext{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+#scrim{position:fixed;inset:0;background:rgba(40,25,10,.25);z-index:65;display:none}#scrim.open{display:block}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vong{grid-template-columns:1fr}}
+@media (max-width:640px){
+ .toc-btn{top:56px;right:10px;font-size:17.1px;padding:9px 16px 9px 14px}header.top{padding-top:62px}a.home3d{width:60px;height:60px;right:12px;bottom:16px}
+ .kbadge{font-size:19.4px}nav.tiernav{gap:5px;padding:7px 6px}nav.tiernav a{font-size:14.3px;padding:4px 7px}.card.wide{grid-template-columns:1fr}header.top h1{font-size:41.1px}
+ .grid,.lvs,.sowhat{grid-template-columns:1fr}.toc2 ol{columns:1}
+ section.sec{grid-template-columns:1fr}section.sec aside{order:0}section.sec .body{order:1}
+ section.sec aside svg{max-width:300px;display:block;margin:0 auto}
+ h2.sec-h{font-size:26.3px}
+}
+</style><style id="lang-sw">
+.langcover{padding:0 0 14px;text-align:left}
+.langsw{display:flex;gap:10px;justify-content:flex-start;align-items:center;flex-wrap:wrap}
+.langsw a{display:inline-block;min-width:118px;text-align:center;padding:10px 18px;border-radius:10px;background:#111;color:#fff!important;border:2px solid #fff;font:700 21.7px/1.2 Arial,"Helvetica Neue",Helvetica,sans-serif!important;letter-spacing:0!important;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.langsw a.on{background:#d32f2f}
+.langsw a:hover{filter:brightness(1.15)}
+.langcover img.bia{display:block;margin:16px auto 0;width:min(300px,78vw);height:auto;border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+@media (min-width:900px){header.lc-row{display:flex;align-items:flex-start;gap:40px;text-align:left;max-width:1180px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+header.lc-row>.langcover{flex:0 0 320px;padding:0}
+header.lc-row>.hdmain{flex:1;min-width:0;text-align:center}
+header.lc-row .langcover img.bia{width:320px;margin:18px 0 0}}
+@media (max-width:640px){.langsw a{min-width:104px;padding:9px 12px;font-size:19.4px!important}}
+</style><style id="gon-trang">
+details.sodo-gap{margin:10px auto 26px;max-width:860px}
+details.sodo-gap>summary{list-style:none;cursor:pointer;text-align:center;font-weight:700;font-size:24px;color:var(--wine,#7a2a25);background:#fffaf0;border:2px solid var(--wine,#7a2a25);border-radius:12px;padding:12px 18px}
+details.sodo-gap>summary::-webkit-details-marker{display:none}
+details.sodo-gap[open]>summary{margin-bottom:14px}
+.guide2 p.gon{font-size:25.1px!important;line-height:1.65;margin:8px 0 0;font-style:normal;color:#1d6b62!important;font-weight:600}
+.guide2 p.gon b{color:#c0392b!important;font-weight:800}
+@media (max-width:640px){.guide2 p.gon{font-size:22.9px!important}}
+</style><style id="chu-to-nguoi-lon">
+/* === Chữ to cho người đọc lớn tuổi: chữ chính 20–21px, chữ phụ ≥18px === */
+nav.tiernav a{font-size:20.6px!important}
+header.top .t,header.top .t i{font-size:20.6px!important}
+header.top .s{font-size:22.9px!important}
+header.top .kbadge{font-size:20.6px!important}
+footer,footer i,.foot{font-size:20.6px!important;line-height:1.6}
+/* Tầng 1 */
+.story p,.story li{font-size:22.9px!important;line-height:1.75}
+.story p.pre{font-size:22.9px!important}
+.leg .no{font-size:20.6px!important;letter-spacing:.06em}
+.leg .pl{font-size:20.6px!important}
+.chars .cr,.chars .cr b{font-size:20.6px!important;line-height:1.55}
+.chars .ag{font-size:20.6px!important}
+.guide2 li,.guide2 li b{font-size:21.7px!important;line-height:1.6}
+.guide2 .tip{font-size:20.6px!important}
+.mk{font-size:19.4px!important}
+aside.kbox .kt{font-size:20.6px!important}
+aside.kbox p{font-size:22.9px!important;line-height:1.7}
+table td,table th{font-size:21.7px!important}
+.lv p{font-size:20.6px!important} .lv .m{font-size:20.6px!important} .lv .h{font-size:22.9px!important}
+.other a{font-size:20.6px!important}
+#drawer li a,#drawer a{font-size:20.6px!important}
+#drawer h5{font-size:20.6px!important}
+h2.band span{font-size:20.6px!important}
+/* Tầng 2 */
+.sec p,.sowhat p{font-size:22.9px!important;line-height:1.65}
+.sec p.lead{font-size:24px!important}
+.bx{font-size:21.7px!important;line-height:1.6}
+.bx .t{font-size:20.6px!important}
+.deep,.deep a{font-size:20.6px!important}
+aside .q{font-size:21.7px!important} aside .q small,.quote small{font-size:20.6px!important;line-height:1.45}
+.toc li a,.toc a{font-size:20.6px!important}
+.three div{font-size:20.6px!important} .three small{font-size:19.4px!important}
+.wheel .side li,.wheel .side p{font-size:21.7px!important}
+/* Tầng 3 (trang đầy đủ) */
+.fab{font-size:20.6px!important}
+.step{font-size:21.7px!important} .step b{font-size:20.6px!important}
+.pair{font-size:21.7px!important} .pair small{font-size:20.6px!important}
+.ch-nav,.ch-nav a{font-size:21.7px!important} .ch-nav a small{font-size:20.6px!important}
+.ch-head .lbl,.part-head .lbl,.cover .tag,.pt-head .lbl{font-size:20.6px!important}
+.ch-head .ent{font-size:22.9px!important}
+#drawer li.sub a{font-size:20.6px!important}
+a.btn3d small{font-size:20.6px!important}
+.tierbox .guide{font-size:21.7px!important}
+/* Nút tròn */
+a.home3d,a.back3d{font-size:18.3px!important} a.back3d{font-size:17.1px!important}
+/* Hình minh họa */
+.figs a.fig{width:200px!important}
+.figs a.fig span{font-size:20.6px!important}
+.figs a.fig::after{font-size:19.4px!important}
+#lb p{font-size:24px!important}
+@media (max-width:640px){.wheel svg g text{font-size:19.4px!important}.wheel svg g text:nth-child(3n+2){font-size:22.9px!important}.wheel svg>text{font-size:21.7px!important}.story p,.sec p,.sowhat p{font-size:21.7px!important}aside.kbox p{font-size:21.7px!important}.figs a.fig{width:calc(50% - 6px)!important}}
+</style><style id="chu-to-nsc">p.body,.body p,.sowhat p{font-size:24px!important;line-height:1.7}
+.ex,.crit,.memo,.ap,.howbox p,.deep,.body .ex,.body .crit,.body .ap{font-size:21.7px!important;line-height:1.65}
+small,.memo small,.src,b.crit,b.ex,.lv,.lv b,#drawer a{font-size:20.6px!important}
+@media (max-width:640px){p.body,.body p{font-size:22.9px!important}}.crit b,.ex b,b.crit,b.ex,.parth span{font-size:20.6px!important}</style><style id="anh-tac-gia">
+.langcover img.bia{width:min(180px,48vw)!important}
+figure.tacgia{margin:16px auto 0;width:min(400px,92vw);text-align:center}
+figure.tacgia img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+figure.tacgia figcaption{font-size:16px!important;line-height:1.45;margin-top:7px;opacity:.85;font-style:normal;text-align:left}
+@media (min-width:900px){header.lc-row>.langcover{flex:0 0 400px!important}
+header.lc-row .langcover img.bia{width:190px!important;margin:18px auto 0!important;display:block}
+header.lc-row figure.tacgia{width:400px;margin:16px 0 0}}
+</style>
+<style id="tiernav-gon">@media (max-width:640px){nav.tiernav a{font-size:17px!important;padding:5px 10px!important}#ldback{font-size:14px!important;padding:8px 12px!important;letter-spacing:.02em!important;left:10px!important}.toc-btn{font-size:14px!important;padding:8px 12px!important;right:10px!important}}</style></head><body><style id="ldback-css">#ldback{position:fixed;top:14px;left:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#7a8a05;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:19px;letter-spacing:.06em;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 4px 14px rgba(70,80,0,.35)}#ldback:hover{background:#8fa10a}#ldback .ic{font-size:1.2em;line-height:1}@media print{#ldback{display:none}}</style><a id="ldback" href="../index.html"><span class="ic">←</span>BACK TO BOOKSHELF</a><script>(function(){function f(){var a=document.getElementById("ldback"),t=document.getElementById("btnToc");if(!a)return;if(t){var s=getComputedStyle(t);if(s.display!=="none"){a.style.top=s.top;a.style.fontSize=s.fontSize;a.style.padding=s.padding;}}var g=document.querySelector(".langsw");if(g){g.style.marginTop="";var ar=a.getBoundingClientRect(),gr=g.getBoundingClientRect(),need=(parseFloat(a.style.top||14)+ar.height+10)-(gr.top+window.scrollY);if(need>0&&gr.left<ar.right){g.style.marginTop=(parseFloat(getComputedStyle(g).marginTop)||0)+need+"px";}}}window.addEventListener("load",function(){f();setTimeout(f,300);});window.addEventListener("resize",f);})();</script><nav class="tiernav"><a href="en-tang1.html">Level 1 · The Story</a><a class="on" href="en-tang2.html">Level 2 · 30 minutes</a><a href="en-index.html#b0">Level 3 · Full text</a></nav><header class="top lc-row" id="top"><div class="langcover"><div class="langsw"><a href="tang2.html">Tiếng Việt</a><a href="en-tang2.html" class="on">English</a></div><img class="bia" src="img/bia.jpg" alt="Book cover: 人生只有一件事 (The Only Thing in Life), Jin Weichun (金惟純)"><figure class="tacgia"><img src="img/tacgia.jpg" alt="Author Jin Weichun (金惟純)" loading="lazy"><figcaption>Author Jin Weichun (金惟純) speaking about <i>The Only Thing in Life</i>. Source: 商周 (Business Weekly), article 「人生最重要的事是什麼？《商業周刊》創辦人金惟純：人生只有一件事…」</figcaption></figure></div><!--/langcover--><div class="hdmain"><div class="kbadge">A 30-MINUTE READ · LEVEL 2 / 3</div>
+<h1>The Only Thing in Life</h1><div class="sub">Twelve core ideas, one page each</div>
+<div class="src">Summarised from the reading essays on Jin Weichun’s <i>人生只有一件事</i> (CITIC Press, 2021)</div></div><!--/hdmain--></header><main class="wrap"><h2 class="sec-h" id="s1">1. WHAT IS THIS BOOK FOR?</h2><div class="sowhat"><div><p style="margin-top:0">About twenty years ago, Jin Weichun stood at what the world calls the top. A journalist and founder of Taiwan’s leading business magazine, he had a settled home, many friends, and weekends of horse riding, paragliding and diving. Then, in the middle of it all, he found his heart empty, and asked himself a question you would think only a ten-year-old asks: <i>born a human being, what am I here for?</i> The question did not come when he was failing. It came just as he was winning, as if success had only cleared away the noise so that the question could be heard.</p><p>The answer he found after years of searching became the book’s title: there is only one thing in life, and that is <b>learning to live well</b>. Money, career, family, illness and old age are not other tasks standing beside it; they are only its exercises. The exercises differ from person to person and change with each stage of life; the exam is only one. And its measure is uncomfortably down to earth: do the people around us genuinely want to be with us, and want to be like us? Nobody answers that question in words, only by staying a little longer or finding an excuse to leave early.</p><p>The author does not write as a teacher who has graduated. Asked whether he has learned to live well, he replies: “Still learning.” The book is the ten-year diary of an old student, recounting the times he caught himself red-handed, and hiding none of them. The twelve ideas below follow the four stages of the road he walked: <b>Seeing</b> (seeing oneself), <b>Turning</b> (transforming the heart), <b>Subtracting</b> (doing the subtraction) and <b>Returning</b> (becoming like a child again).</p></div><div class="quote">“I came here to learn how to live.”<small>Jin Weichun’s idea, answering the question “what were we born human for?”</small></div></div><h2 class="sec-h" id="s2">2. TWELVE CORE IDEAS</h2><div class="parth" id="p1" style="color:#55663a">Part 1 · Seeing<span>seeing ourselves</span></div><section class="sec" id="s2-1"><div class="sh"><span class="no" style="background:#55663a">2.1</span><span>Awareness: the invisible self</span></div>
+<div class="body"><p class="core" style="color:#55663a">People don’t replace the mirror when they see a smudge on a face. Unless the smudge is on their own.</p><p>For many years, when the author disliked what he saw in the mirror, he wanted to change the mirror. Outside, everyone praised him as modest. At home, his wife and children often gave him feedback, and he concluded that his family did not understand him. Only much later did he agree to do a sum: outsiders saw him a few hours a week, when he was at his most polished; his family lived with him twenty-four hours a day, including when he was hungry, tired and sure he was right. Which mirror is truer needs no asking.</p><p>He calls the practice of seeing oneself as things happen <b>awareness</b> (覺察): being awake and observing. And he caught himself red-handed in the least likely places: arrogance hiding inside his very devotion to a mother who could not read; the phrase “I told you that long ago”, seemingly harmless, pouring cold water just as the other person wanted to change. His family knew the phrase by heart; only he had never heard it. In a meditative dance class he was the clumsiest of all, yet still thought others “what an idiot”, and he was glad that a three-second flash had opened a crack into the room he kept so well locked.</p><p>The invisible self is not wicked; it is dangerous only because we cannot see it. Psychology calls this the bias blind spot: everyone sees others’ biases, except their own (Pronin and colleagues, 2002). Seeing, the author says, is half the cure. The other half is to stop changing the mirror.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>Awareness is looking, not beating. Ruminating endlessly on one’s faults raises the risk of depression. And the family mirror can be warped too; listen to everything, but you need not accept everything.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b1">Essay 1</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><rect fill="#fffdf3" height="118" rx="38" stroke="#55663a" stroke-width="4" width="78" x="120" y="22"></rect><circle cx="62" cy="58" fill="#55663a" r="15"></circle><path d="M40 132 Q62 80 84 132Z" fill="#55663a"></path><circle cx="159" cy="62" fill="#55663a" opacity=".35" r="13"></circle><path d="M140 128 Q159 84 178 128Z" fill="#55663a" opacity=".35"></path><path d="M150 52 l18 22 M168 52 l-18 22" stroke="#7d2f2b" stroke-width="3"></path><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="160">family are the true mirror</text></svg><div class="memo">“When I didn’t like what I saw in the mirror, I wanted to change the mirror.”<small>Jin Weichun’s idea</small></div></aside></section><section class="sec" id="s2-2"><div class="sh"><span class="no" style="background:#55663a">2.2</span><span>Thoughts are the root of fortune and misfortune</span></div>
+<div class="body"><p class="core" style="color:#55663a">Each human life thinks more than ten billion times, and almost none of those thoughts is chosen.</p><p>The author does a sum on the back of a receipt: a human life sleeps about thirty thousand nights and eats about a hundred thousand meals, but thinks more than ten billion times. Each thought stirs a feeling, each feeling pushes out a word, each word plants a seed in a relationship. People spend months learning to drive and years learning a language, while the machine that runs ten billion times a life is left to run by itself.</p><p>He dissects a perfectly ordinary morning. Someone greets their partner and gets no reply. A thought slips in: “They don’t love me any more.” From there come nine steps down: interpretation, emotion, judgement, attributing imagined thoughts to the other, disconnection, shutting oneself in, and finally destructive words. By evening the two are at opposite ends of a cold war, while that morning the other person was merely busy looking for the car keys. The roles change constantly; the script never does.</p><p>For the author, deluded thinking is not so much wrong thinking as useless thinking: running about and taking us nowhere. The awake do not have fewer thoughts than the deluded; they simply hold their thoughts more lightly, like a cup of tea offered to a guest and set down if declined. He does not promise we will stop being swept away. He only says that noticing in time, “disaster is starting from this thought”, is already a blessing.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>Not every thought is delusion; calculating, anticipating and questioning are necessary. Nor should we press thoughts down: the more they are forbidden, the more they return. In prolonged anxiety or depression, negative thoughts may be a symptom that needs a doctor.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b2">Essay 2</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><circle cx="46" cy="96" fill="#55663a" r="24"></circle><path d="M22 150 Q46 104 70 150Z" fill="#55663a"></path><circle cx="84" cy="74" fill="#fffdf3" r="5" stroke="#55663a" stroke-width="2"></circle><circle cx="100" cy="58" fill="#fffdf3" r="8" stroke="#55663a" stroke-width="2"></circle><rect fill="#fffdf3" height="22" rx="11" stroke="#55663a" stroke-width="2" width="60" x="116" y="12"></rect><text fill="#55663a" font-size="11.5" font-weight="normal" text-anchor="middle" x="146" y="27">thought</text><rect fill="#fffdf3" height="22" rx="11" stroke="#55663a" stroke-width="2" width="60" x="174" y="42"></rect><text fill="#55663a" font-size="11.5" font-weight="normal" text-anchor="middle" x="204" y="57">interpret</text><rect fill="#fffdf3" height="22" rx="11" stroke="#55663a" stroke-width="2" width="60" x="116" y="72"></rect><text fill="#55663a" font-size="11.5" font-weight="normal" text-anchor="middle" x="146" y="87">emotion</text><rect fill="#fffdf3" height="22" rx="11" stroke="#55663a" stroke-width="2" width="60" x="174" y="102"></rect><text fill="#55663a" font-size="11.5" font-weight="normal" text-anchor="middle" x="204" y="117">judge</text><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="160">see the thought, don’t grip it</text></svg><div class="memo">“People are disturbed not by things, but by the views they take of them.”<small>Epictetus, Stoic philosopher, 1st century</small></div></aside></section><section class="sec" id="s2-3"><div class="sh"><span class="no" style="background:#55663a">2.3</span><span>Three kinds of business: mine, other people’s, Heaven’s</span></div>
+<div class="body"><p class="core" style="color:#55663a">Most of us are serious in the wrong place: anxious about other people’s and Heaven’s business, casual about our own.</p><p>Everyone has met the man in front of the television coaching the match: berating the coach, berating the referee, red-faced and banging the table, while the rice on his own stove burns. The author says he lived like that for many years, until he heard a line often attributed to Byron Katie: there are only three kinds of business in the world, mine, other people’s and Heaven’s.</p><p>Rain is Heaven’s business; whether to take an umbrella, whether to be cheerful or glum, is ours. How others live, what they choose, how they treat us is their business. Good people fish in this pond by mistake most often, because they fish with love: worrying about their children to the point of tying them down, doing others’ “homework” until those others can never stand on their own. Casting into the neighbour’s pond may catch no fish, but it certainly muddies their water.</p><p>Our own business is just one thing: how we treat others. It is the only pond worth fishing in for a lifetime, and the one people living upside down look at least. Taking it seriously starts with the word “admit”: if you are hot-tempered, admit you are hot-tempered, without adding “but”. The author traces most anxiety to two very human wishes: wanting others to think well of us, and wanting to control how things turn out. Both mean carrying other people’s ponds on our own shoulders.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>“Other people’s business” is no excuse for indifference: small children, elderly parents and people in danger need us to step in. And “Heaven’s business” is no excuse for giving up: rain belongs to Heaven, building the dyke belongs to us.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b3">Essay 3</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><path d="M14 70 h56 l-8 58 h-40z" fill="#55663a" opacity="1"></path><path d="M18 70 q24 -36 48 0" fill="none" opacity="1" stroke="#55663a" stroke-width="3"></path><text fill="#2f2a22" font-size="13" font-weight="bold" text-anchor="middle" x="42" y="146">mine</text><path d="M87 70 h56 l-8 58 h-40z" fill="#55663a" opacity="0.55"></path><path d="M91 70 q24 -36 48 0" fill="none" opacity="0.55" stroke="#55663a" stroke-width="3"></path><text fill="#2f2a22" font-size="13" font-weight="normal" text-anchor="middle" x="115" y="146">others’</text><path d="M160 70 h56 l-8 58 h-40z" fill="#55663a" opacity="0.3"></path><path d="M164 70 q24 -36 48 0" fill="none" opacity="0.3" stroke="#55663a" stroke-width="3"></path><text fill="#2f2a22" font-size="13" font-weight="normal" text-anchor="middle" x="188" y="146">Heaven’s</text><text fill="#fffdf3" font-size="22" font-weight="bold" text-anchor="middle" x="42" y="102">✓</text><text fill="#6a5f4e" font-size="13" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="24">whose business is this?</text></svg><div class="memo">“God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.”<small>The Serenity Prayer, associated with Reinhold Niebuhr</small></div></aside></section><div class="parth" id="p2" style="color:#a3702a">Part 2 · Turning<span>transforming the heart</span></div><section class="sec" id="s2-4"><div class="sh"><span class="no" style="background:#a3702a">2.4</span><span>Seeing, accepting, surrendering</span></div>
+<div class="body"><p class="core" style="color:#a3702a">Go with the current while arguing with the current, and a life remains a semi-finished product.</p><p>After reading Michael Singer’s <i>The Surrender Experiment</i>, the author felt ashamed. Singer let life lead him completely, while he himself, in his own words, was only a “semi-finished product”. His life looked very like Singer’s: he had never applied for a job, yet became in turn a reporter, writer, businessman and lecturer. But he lacked one piece in the middle: acceptance. He went with the current while thinking it should have turned another way.</p><p>From that he drew a three-step formula: <b>awareness, acceptance, surrender</b>. See clearly what is; stop arguing with it; then let life lead instead of the ego. The order cannot be reversed. Many people leap straight to “letting go”, waving a hand, “never mind”, without ever facing or dealing with anything. The author calls it false letting go, like someone who has never lifted the weight boasting that they have just put it down.</p><p>He tells of a son-in-law complaining to his father-in-law about his wife’s faults. The father-in-law nods: “You’re quite right. That’s exactly why she married you!” Life always fits us as a puzzle piece fits its gap. Not seeing that, we live in “it should have been”, hanging in mid-air. Real acceptance is like digging a foundation: daring to look the worst in the face; the deeper the foundation, the higher the house can rise.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>Surrender is not resignation. Accepting that something happened does not mean letting it continue; someone being abused needs to get out. And Singer’s story carries survivor bias: nobody writes books about those who went with the flow and sank.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b4">Essay 4</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><rect fill="#a3702a" height="12" opacity="0.4" width="52" x="14" y="128"></rect><text fill="#2f2a22" font-size="11.5" font-weight="normal" text-anchor="middle" x="40" y="122">face</text><rect fill="#a3702a" height="38" opacity="0.6000000000000001" width="52" x="66" y="102"></rect><text fill="#2f2a22" font-size="11.5" font-weight="normal" text-anchor="middle" x="92" y="96">accept</text><rect fill="#a3702a" height="64" opacity="0.8" width="52" x="118" y="76"></rect><text fill="#2f2a22" font-size="11.5" font-weight="normal" text-anchor="middle" x="144" y="70">deal with</text><rect fill="#a3702a" height="90" opacity="1.0" width="52" x="170" y="50"></rect><text fill="#2f2a22" font-size="11.5" font-weight="normal" text-anchor="middle" x="196" y="44">let go</text><text fill="#a3702a" font-size="22" font-weight="bold" text-anchor="middle" x="206" y="30">→</text><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="162">the order can’t be reversed</text></svg><div class="memo">“Face it, accept it, deal with it, let it go.”<small>Master Sheng Yen</small></div></aside></section><section class="sec" id="s2-5"><div class="sh"><span class="no" style="background:#a3702a">2.5</span><span>From “unwilling” to “willing”</span></div>
+<div class="body"><p class="core" style="color:#a3702a">Behind most unexplained tiredness lies an unwillingness in hiding.</p><p>Young Tom Sawyer is punished with whitewashing a fence on a fine Saturday. He makes out that it is a rare treat, and by afternoon the whole neighbourhood is queueing with apples and kites to trade for a turn. Mark Twain writes: work is whatever a body is obliged to do, and play is whatever a body is not obliged to do. The same fence; the difference lies in the heart of whoever holds the brush.</p><p>Jin Weichun once boasted that nobody could make him get up early. Then he became a volunteer, and the man nobody could get up early rose at first light, scrubbing toilets and mopping floors without feeling tired. The greatest lesson of those years was one word, <b>willing</b> (願意): doing something because the heart wants to, not because one is forced. And only there did he meet his own <b>unwillingness</b> face to face, something powerful people rarely have to see, since whatever they don’t want to do, someone else does.</p><p>He likens unwillingness to a guerrilla: hiding in the shadows, appearing as a restless mind, an exhausted body, irritation for no reason. But once called by its right name, it dissolves. He also found grand vows hollow as a drum, while willingness before each small task is the real pair of legs. What exhausts people is not doing a lot, but doing it because they “have to”.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>“Willingness” can be exploited: workplaces that demand unpaid overtime and call it devotion. And not every unwillingness should be stamped out; sometimes it is the alarm telling us we are being treated unjustly.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b5">Essay 5</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><path d="M115 132 C60 96 54 54 84 46 C100 42 112 52 115 62 C118 52 130 42 146 46 C176 54 170 96 115 132Z" fill="#a3702a"></path><text fill="#fffdf3" font-size="15" font-weight="bold" text-anchor="middle" x="115" y="92">willing</text><path d="M24 66 h34 M24 90 h28 M24 114 h34" opacity=".5" stroke="#a3702a" stroke-dasharray="4 4" stroke-width="3"></path><path d="M172 66 h34 M178 90 h28 M172 114 h34" opacity=".5" stroke="#a3702a" stroke-dasharray="4 4" stroke-width="3"></path><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="160">willingness earns willingness</text></svg><div class="memo">“Those who know it are not as good as those who love it; those who love it are not as good as those who delight in it.”<small>Confucius, Analects</small></div></aside></section><section class="sec" id="s2-6"><div class="sh"><span class="no" style="background:#a3702a">2.6</span><span>Wholehearted attention: the quality of living</span></div>
+<div class="body"><p class="core" style="color:#a3702a">In Chinese, the character for “busy” means the heart has left home.</p><p>A young person asked the author what had been most beneficial in his life. He sat in silence for a long while, then realised that every deepest memory and every greatest achievement, without exception, came from moments when he was <b>wholehearted</b> (用心): putting all of himself into the task at hand and the person in front of him. The years when he worked competently with his heart elsewhere passed like water through sand.</p><p>He points out that the character for “busy” (忙) combines the “heart” radical with the character for “lost”. Today people show off their busyness like a medal; whoever coined the character thousands of years ago saw it as an alarm. The opposite of busy is not idle, since someone scrolling on a phone all day can be “busy” in that sense too. The opposite of busy is being present.</p><p>His suggestion is simple: put the heart in one place, and that place is the original intention of what you are doing. We meet to reach the right decision, and at some point we are meeting to win the argument; we cook so the family can eat well, then cook just to get it done. The work still gets done; only the heart has gone. Fully present with the task at hand, however many tasks there are, one feels not busy, only full.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>Wholeheartedness is a quality of presence, not a number of working hours; working to exhaustion is not wholeheartedness. And a break in which the mind is allowed to drift can even help find better solutions.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b6">Essay 6</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><rect fill="#fffdf3" height="92" rx="12" stroke="#a3702a" stroke-width="3" width="170" x="30" y="34"></rect><text fill="#a3702a" font-size="58" font-weight="normal" text-anchor="middle" x="115" y="100">忙</text><text fill="#6a5f4e" font-size="13" font-weight="normal" text-anchor="middle" x="62" y="60">忄 heart</text><text fill="#6a5f4e" font-size="13" font-weight="normal" text-anchor="middle" x="170" y="60">亡 lost</text><text fill="#6a5f4e" font-size="13" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="152">busy = heart absent</text></svg><div class="memo">“When hungry, eat; when tired, sleep.”<small>A Zen master’s reply when asked how he practised</small></div></aside></section><section class="sec" id="s2-7"><div class="sh"><span class="no" style="background:#a3702a">2.7</span><span>Three mantras for hard times</span></div>
+<div class="body"><p class="core" style="color:#a3702a">When you fall, don’t rush to get up; pick up the treasure on the ground first, then stand.</p><p>Most of us fall and spring straight back up, brush off our trousers, look round to see who noticed, and carry on as if nothing happened. The treasure stays on the ground, and next time we fall in the same place. The author found that almost every breakthrough in his life came after a fall, and the more painful the fall, the bigger the breakthrough.</p><p>He distinguishes two sizes of adversity. With small adversity, method works: the machine breaks, so learn to fix it. Great adversity is like a tangled skein, money tied to people, people tied to family, and every method is helpless. Then the only way out is to transform the heart, through three doors: <b>remorse</b> (“I’m sorry”), <b>compassion</b> (“I love you”), <b>gratitude</b> (“Thank you”). The first two doors take us out of adversity; the third turns adversity into the place where we grow, and the person who made things hard for us into a “benefactor”.</p><p>Every three-year-old is taught these three phrases. Adults still know how to say them; they just mean them less and less: apologies come with “but”, love is awkward to say, thanks go to the delivery driver while the person at the same table is forgotten. The author’s advice is very down to earth: don’t try to be clever; be willing to be sincere.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>Someone who is abused does not need to “thank the lesson” and stay. Said without heart, the three phrases are mere slogans. And forcing oneself always to be grateful and cheerful denies very human emotions.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b7">Essay 7</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><rect fill="#a3702a" height="34" opacity="0.45" rx="17" width="148" x="20" y="22"></rect><path d="M40 56 l-6 10 l14 -10z" fill="#a3702a" opacity="0.45"></path><text fill="#fffdf3" font-size="14" font-weight="bold" text-anchor="middle" x="94" y="44">I’m sorry</text><rect fill="#a3702a" height="34" opacity="0.7" rx="17" width="148" x="42" y="66"></rect><path d="M62 100 l-6 10 l14 -10z" fill="#a3702a" opacity="0.7"></path><text fill="#fffdf3" font-size="14" font-weight="bold" text-anchor="middle" x="116" y="88">I love you</text><rect fill="#a3702a" height="34" opacity="0.95" rx="17" width="148" x="64" y="110"></rect><path d="M84 144 l-6 10 l14 -10z" fill="#a3702a" opacity="0.95"></path><text fill="#fffdf3" font-size="14" font-weight="bold" text-anchor="middle" x="138" y="132">Thank you</text><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="162">shame · compassion · gratitude</text></svg><div class="memo">“When you fall, don’t rush to get up; look at what treasure lies on the ground, pick it up, and then stand.”<small>A saying Jin Weichun likes to repeat</small></div></aside></section><section class="sec" id="s2-8"><div class="sh"><span class="no" style="background:#a3702a">2.8</span><span>Happiness is a decision</span></div>
+<div class="body"><p class="core" style="color:#a3702a">Worldly happiness always comes with an “if”; dharma joy needs no “if” at all.</p><p>A wealthy friend of the author declared at a party: “I never compromise.” Whatever did not suit him, he would not accept. And the world is full of things that don’t suit, so gradually this rich man came to circle only a few acquaintances and a few familiar restaurants. Money buys everything except a wider world. The author replied: cultivating the heart is nothing grand; it is just that whatever happens, I don’t let myself be unhappy.</p><p>He distinguishes two kinds of joy. Worldly happiness always stands behind an “if”: happy if I get a raise, if my child passes, if the client signs. When the condition is met we are happy for a while, then a new “if” springs up like a weed. <b>Dharma joy</b>, the joy that comes from within, needs no “if”. Finding the road of self-cultivation to that joy too slow, he took a shortcut: decide to be happy first, then let life follow the decision.</p><p>Deciding takes a second; keeping it takes a lifetime. His way of keeping it is two words: “hello, goodbye”. Whenever unhappy, ask what you are thinking, find the thought, and see it politely to the door like an uninvited guest, without sitting up talking with it until midnight.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>Depression is an illness, not a choice; those who are suffering are not at fault for being unable to be happy. And turning happiness into a target to hit makes people less happy.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b8">Essay 8</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><circle cx="115" cy="76" fill="#a3702a" r="30"></circle><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="153.0" x2="167.0" y1="76.0" y2="76.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="147.9" x2="160.0" y1="95.0" y2="102.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="134.0" x2="141.0" y1="108.9" y2="121.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="115.0" x2="115.0" y1="114.0" y2="128.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="96.0" x2="89.0" y1="108.9" y2="121.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="82.1" x2="70.0" y1="95.0" y2="102.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="77.0" x2="63.0" y1="76.0" y2="76.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="82.1" x2="70.0" y1="57.0" y2="50.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="96.0" x2="89.0" y1="43.1" y2="31.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="115.0" x2="115.0" y1="38.0" y2="24.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="134.0" x2="141.0" y1="43.1" y2="31.0"></line><line stroke="#a3702a" stroke-linecap="round" stroke-width="3" x1="147.9" x2="160.0" y1="57.0" y2="50.0"></line><path d="M103 80 q12 12 24 0" fill="none" stroke="#fffdf3" stroke-linecap="round" stroke-width="3"></path><circle cx="105" cy="68" fill="#fffdf3" r="3"></circle><circle cx="125" cy="68" fill="#fffdf3" r="3"></circle><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="152">“hello, goodbye” to painful thoughts</text></svg><div class="memo">“Everything can be taken from a man but one thing: the last of the human freedoms, to choose one’s attitude in any given set of circumstances.”<small>Viktor Frankl, Man’s Search for Meaning</small></div></aside></section><div class="parth" id="p3" style="color:#3f5a6b">Part 3 · Subtracting<span>doing the subtraction</span></div><section class="sec" id="s2-9"><div class="sh"><span class="no" style="background:#3f5a6b">2.9</span><span>Subtraction: scoring yourself down to zero</span></div>
+<div class="body"><p class="core" style="color:#3f5a6b">The more awake we become, the lower we score ourselves, and that low score opens a wide road.</p><p>The author says that when he concentrated on “adding”, he scored himself eighty. Now that he concentrates on subtracting a little each day, he gives himself only thirty, and finds it wonderful. A pupil who boasted that his marks had dropped from eight to three and called it wonderful would worry any parent. But eighty is the score of someone at the foot of a hill who thinks the summit is near; thirty is the score of someone who has climbed the hill and for the first time sees the whole range behind it.</p><p>He leans on chapter 48 of the <i>Tao Te Ching</i>: in pursuit of learning, every day something is added; in pursuit of the Way, every day something is dropped. Society teaches us addition from the age of five or six: more qualifications, skills, possessions. The path of living runs on subtraction: less arrogance, stubbornness, complacency. He borrows the red and blue oceans: making the most of strengths is swimming in a crowded red ocean; fixing weaknesses is the blue ocean, the real exercise of one’s life.</p><p>And he turns a proverb around: success is also the mother of failure. A friend of his had been the point guard of his school basketball team, and spent his life replaying the role of “the one with the ball, everyone runs after me” with every partner. Each time things took off, the partners left. Success at seventeen had become the mould for every failure at forty.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>Subtraction is not self-contempt; the low score comes from raising the standard, not from looking down on oneself. Using strengths still has value, and the author is aiming at faults of the heart, not at every missing skill.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b9">Essay 9</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><text fill="#c9b79a" font-size="46" font-weight="bold" text-anchor="middle" x="62" y="92">80</text><path d="M98 76 h34" stroke="#3f5a6b" stroke-linecap="round" stroke-width="6"></path><path d="M126 66 l10 10 l-10 10" fill="none" stroke="#3f5a6b" stroke-width="5"></path><text fill="#3f5a6b" font-size="46" font-weight="bold" text-anchor="middle" x="172" y="92">30</text><path d="M150 112 q22 -10 44 0" fill="none" stroke="#3f5a6b" stroke-width="2"></path><text fill="#6a5f4e" font-size="13" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="140">a little less each day</text><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="160">low score, wide road</text></svg><div class="memo">“In pursuit of learning, every day something is added; in pursuit of the Way, every day something is dropped.”<small>Laozi, Tao Te Ching, chapter 48</small></div></aside></section><section class="sec" id="s2-10"><div class="sh"><span class="no" style="background:#3f5a6b">2.10</span><span>“It’s all my fault”</span></div>
+<div class="body"><p class="core" style="color:#3f5a6b">Whoever sees their own share of the fault also holds the share of the fix.</p><p>The author was once “the worst manager” among the founders, and the company lost money seven years running. Then that same company became the benchmark for the whole industry for more than ten years. The turning point, he says, was a thought he only recently found words for: “It turns out it was all my fault.” Not the head admitting it, not the mouth admitting it, but admitting it to the bottom of the heart.</p><p>The line is easily heard as self-torment. He means something else: it is a key. Seeing the root in oneself gives rise to remorse; remorse makes us humble; we can carry as much as we own; the wider the circle of fault we accept, the larger the heart. Someone who blames the market can only wait for the market to change; someone who owns the fault has something to do the very next morning.</p><p>For leaders he offers a chain of questions. Staff don’t understand the company’s values, because I haven’t explained clearly; I haven’t explained clearly, because I don’t understand deeply; I don’t understand deeply, because I haven’t done enough. Slogans on the wall teach no one; one time the boss takes a loss to keep his word teaches the whole company. And in an organisation where the boss never admits fault, the staff very quickly learn one skill: hiding mistakes.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>This line is not for the victim; someone who is abused is not at fault for what others did. Taking all the blame can also become carrying the load for others, and many faults lie in systems rather than individuals.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b10">Essay 10</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><rect fill="#3f5a6b" height="24" opacity="0.3" rx="12" width="196" x="17.0" y="20"></rect><text fill="#2f2a22" font-size="12.5" font-weight="normal" text-anchor="middle" x="115" y="37">they don’t understand</text><rect fill="#3f5a6b" height="24" opacity="0.52" rx="12" width="170" x="30.0" y="50"></rect><text fill="#2f2a22" font-size="12.5" font-weight="normal" text-anchor="middle" x="115" y="67">I wasn’t clear</text><rect fill="#3f5a6b" height="24" opacity="0.74" rx="12" width="144" x="43.0" y="80"></rect><text fill="#fffdf3" font-size="12.5" font-weight="normal" text-anchor="middle" x="115" y="97">I don’t understand deeply</text><rect fill="#3f5a6b" height="24" opacity="0.96" rx="12" width="118" x="56.0" y="110"></rect><text fill="#fffdf3" font-size="12.5" font-weight="normal" text-anchor="middle" x="115" y="127">I haven’t done enough</text><circle cx="115" cy="148" fill="#7d2f2b" r="9"></circle><text fill="#7d2f2b" font-size="13" font-weight="bold" text-anchor="middle" x="150" y="152">me</text></svg><div class="memo">“When what you do does not succeed, turn back and seek the cause in yourself.”<small>Mencius</small></div></aside></section><section class="sec" id="s2-11"><div class="sh"><span class="no" style="background:#3f5a6b">2.11</span><span>Space and state of mind</span></div>
+<div class="body"><p class="core" style="color:#3f5a6b">Lack of time is the effect; lack of space is the cause.</p><p>A businessman complained to the author that talent was hard to find, impossible to keep, and those who stayed ran up to ask about everything. The author sat in on a meeting at his company: two hours, and basically only the owner spoke. Under a great tree with a wide canopy, every sapling is stunted, not because the saplings are weak, but because there is no sun.</p><p>The author admits he was once like that. He was proud that he “sees and understands, hears and knows, speaks and hits the mark”, and those were the years he was run off his feet while the people around him ran about like headless flies. The more capable he was, the more passive they became; the more passive they were, the more capable he had to be. He lists seven signs of someone hogging space: quick reactions, eloquence, many opinions, impatience, high standards, strong personality, high position. The irony is that all seven are praised qualities.</p><p>Space is needed in daily life and in tense moments too. The more expensive the house, the more it should be left empty; the more precious the holiday, the more it should be left at leisure. In the middle of anger, he learned to ask for “five minutes of silence”, like a coach calling a time-out. Because state decides results: with a calm heart even hard tasks get done; with a troubled heart even easy ones go wrong.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>In a crisis, the person in charge must speak clearly and decide fast; space without direction becomes chaos. And “leisure” is not shared out evenly; a five-minute pause is sometimes the most realistic gap.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b11">Essay 11</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><path d="M58 44 h114 l-12 86 a14 14 0 0 1 -14 12 h-62 a14 14 0 0 1 -14 -12z" fill="#fffdf3" stroke="#3f5a6b" stroke-width="4"></path><path d="M172 64 q30 4 22 30 q-6 18 -30 18" fill="none" stroke="#3f5a6b" stroke-width="4"></path><text fill="#3f5a6b" font-size="15" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="96">empty space</text><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="162">the empty space makes the bowl useful</text></svg><div class="memo">“Clay is shaped into a vessel; it is the empty space within that makes it useful.”<small>Laozi, Tao Te Ching, chapter 11</small></div></aside></section><div class="parth" id="p4" style="color:#9b3d55">Part 4 · Returning<span>becoming like a child again</span></div><section class="sec" id="s2-12"><div class="sh"><span class="no" style="background:#9b3d55">2.12</span><span>Like a child: returning to childhood</span></div>
+<div class="body"><p class="core" style="color:#9b3d55">Learning to live ends in returning to childhood, but at a higher level.</p><p>At five, the boy Jin Weichun was walking home from school in an oversized straw hat when it began to pour. Passers-by sheltered under the eaves, while he strolled on humming. Two people with umbrellas pointed at him and laughed. He thought: Heaven sent me down to earth, and Heaven sent these two to test me; they pretend not to know who I am, so I won’t expose them. And he walked on in the rain, secretly proud. More than fifty years later, he placed that memory at the end of the book, as the answer to the question on its first page.</p><p>He tells of a religious teacher in his nineties who, seriously ill in his final years, had to be cared for “like a child”. The experience stripped away all the honour and position built up over a lifetime, and helped him understand the Gospel: unless you become like little children, you will never enter the kingdom of heaven. The author draws the greatest lesson of life: strive to gain, then be able to let go at any moment. Whoever learns this need not wait for a sickbed.</p><p>The Song-dynasty Chan master Qingyuan Weixin said that before studying Chan he saw mountains as mountains; while studying, mountains were not mountains; on awakening, mountains were mountains again. The five-year-old and the awakened old man both see mountains as mountains. But the old man has gone all the way round. Returning is not going backwards; it is arriving at the old place on a higher level.</p>
+<div class="crit"><b>A CLEAR-EYED READING</b>“Like a child” is not childish or irresponsible. Not everyone had a peaceful childhood to return to; returning here means returning to qualities, not circumstances.</div>
+<div class="deep">Read in depth: <a href="en-index.html#b12">Essay 12</a> in the full text</div></div>
+<aside><svg aria-label="Illustration" role="img" viewbox="0 0 230 168"><path d="M6 118 L40 60 L74 118Z" fill="#9b3d55" opacity="1" stroke="#9b3d55" stroke-width="2"></path><text fill="#2f2a22" font-size="12" font-weight="normal" text-anchor="middle" x="40" y="138">mountains are mountains</text><path d="M81 118 L115 60 L149 118Z" fill="none" opacity="0.35" stroke="#9b3d55" stroke-dasharray="5 4" stroke-width="2"></path><text fill="#2f2a22" font-size="12" font-weight="normal" text-anchor="middle" x="115" y="138">not mountains</text><path d="M156 118 L190 50 L224 118Z" fill="#9b3d55" opacity="1" stroke="#9b3d55" stroke-width="2"></path><text fill="#2f2a22" font-size="12" font-weight="normal" text-anchor="middle" x="190" y="138">mountains again</text><path d="M78 36 q37 -22 74 0" fill="none" stroke="#9b3d55" stroke-width="2"></path><path d="M146 30 l7 6 l-9 3" fill="none" stroke="#9b3d55" stroke-width="2"></path><text fill="#6a5f4e" font-size="12" font-style="italic" font-weight="normal" text-anchor="middle" x="115" y="160">return on a higher level</text></svg><div class="memo">“In the beginner’s mind there are many possibilities, but in the expert’s there are few.”<small>Shunryu Suzuki, Zen Mind, Beginner’s Mind</small></div></aside></section><h2 class="sec-h" id="s3">3. THE FOUR-PART CIRCLE: SEEING · TURNING · SUBTRACTING · RETURNING</h2><div class="vong"><div><svg aria-label="The four-part circle" role="img" viewbox="0 0 640 470"><defs><marker id="ar" markerheight="8" markerwidth="8" orient="auto-start-reverse" refx="8" refy="5" viewbox="0 0 10 10"><path d="M0 0L10 5L0 10z" fill="#7d2f2b"></path></marker></defs><path d="M385.9 90.0 A162 162 0 0 1 468.0 172.1" fill="none" marker-end="url(#ar)" stroke="#7d2f2b" stroke-width="3"></path><path d="M468.0 303.9 A162 162 0 0 1 385.9 386.0" fill="none" marker-end="url(#ar)" stroke="#7d2f2b" stroke-width="3"></path><path d="M254.1 386.0 A162 162 0 0 1 172.0 303.9" fill="none" marker-end="url(#ar)" stroke="#7d2f2b" stroke-width="3"></path><path d="M172.0 172.1 A162 162 0 0 1 254.1 90.0" fill="none" marker-end="url(#ar)" stroke="#7d2f2b" stroke-dasharray="7 5" stroke-width="3"></path><circle cx="320" cy="238" fill="#7d2f2b" r="78"></circle><text fill="#fff8ec" font-size="20" font-weight="bold" text-anchor="middle" x="320" y="230">LEARNING TO</text><text fill="#fff8ec" font-size="20" font-weight="bold" text-anchor="middle" x="320" y="256">LIVE WELL</text><text fill="#f3dfc0" font-size="12.5" font-style="italic" font-weight="normal" text-anchor="middle" x="320" y="280">the one and only task</text><a href="#p1"><rect fill="#55663a" height="72" rx="14" width="164" x="238.0" y="40.0"></rect><text fill="#fff8ec" font-size="15" font-weight="bold" text-anchor="middle" x="320.0" y="66.0">PART 1 · SEEING</text><text fill="#fff8ec" font-size="12.5" font-style="italic" font-weight="normal" text-anchor="middle" x="320.0" y="85.0">seeing ourselves</text><text fill="#fff8ec" font-size="12" font-weight="normal" text-anchor="middle" x="320.0" y="103.0">ideas 1–3</text></a><a href="#p2"><rect fill="#a3702a" height="72" rx="14" width="164" x="400.0" y="202.0"></rect><text fill="#fff8ec" font-size="15" font-weight="bold" text-anchor="middle" x="482.0" y="228.0">PART 2 · TURNING</text><text fill="#fff8ec" font-size="12.5" font-style="italic" font-weight="normal" text-anchor="middle" x="482.0" y="247.0">transforming the heart</text><text fill="#fff8ec" font-size="12" font-weight="normal" text-anchor="middle" x="482.0" y="265.0">ideas 4–8</text></a><a href="#p3"><rect fill="#3f5a6b" height="72" rx="14" width="164" x="238.0" y="364.0"></rect><text fill="#fff8ec" font-size="15" font-weight="bold" text-anchor="middle" x="320.0" y="390.0">PART 3 · SUBTRACTING</text><text fill="#fff8ec" font-size="12.5" font-style="italic" font-weight="normal" text-anchor="middle" x="320.0" y="409.0">doing the subtraction</text><text fill="#fff8ec" font-size="12" font-weight="normal" text-anchor="middle" x="320.0" y="427.0">ideas 9–11</text></a><a href="#p4"><rect fill="#9b3d55" height="72" rx="14" width="164" x="76.0" y="202.0"></rect><text fill="#fff8ec" font-size="15" font-weight="bold" text-anchor="middle" x="158.0" y="228.00000000000003">PART 4 · RETURNING</text><text fill="#fff8ec" font-size="12.5" font-style="italic" font-weight="normal" text-anchor="middle" x="158.0" y="247.00000000000003">becoming like a child again</text><text fill="#fff8ec" font-size="12" font-weight="normal" text-anchor="middle" x="158.0" y="265.0">idea 12</text></a><text fill="#7d2f2b" font-size="13" font-style="italic" font-weight="normal" text-anchor="middle" x="150" y="440">↺ back to “Seeing” on a higher level</text></svg></div><div class="howbox"><h3>How to read the circle</h3><p><b>Go clockwise</b>, starting from Part 1 at the top: to change, you must first <i>see</i> yourself (ideas 1–3); only after seeing can you <i>turn</i> the heart (ideas 4–8); once the heart turns, you naturally know how to <i>subtract</i> (ideas 9–11); subtract all the way and you <i>return</i> to your original innocence (idea 12).</p><p><b>At the centre of the circle is “Learning to live well”</b>, the one task of a human life. The twelve ideas are simply twelve ways of practising it.</p><p><b>The arrow from “Returning” back to “Seeing”</b> does not close a flat circle but rises like a spiral staircase: someone who has “returned” begins a new round of seeing on a higher level. This is the main point of Essay 13 in the full text: opposites (adding and dropping, success and failure, picking up and setting down) do not exclude each other but turn into each other.</p></div></div><h2 class="sec-h" id="s4">4. READ ON · LEARN MORE</h2><div class="lvs"><a class="lv" href="en-tang1.html#top"><b>Level 1 · The Story · 40 minutes</b>Eight nights of the first lunar month in the old town of Hội An, meeting all twelve ideas of the book.</a><a class="lv on" href="en-tang2.html#top"><b>Level 2 · 30 minutes</b>One short page per idea: explanation, examples, a clear-eyed reading.</a><a class="lv" href="en-index.html#b0"><b>Level 3 · Full text</b>Fourteen essays, each in three parts, about 8 minutes to read.</a></div></main><footer>The Only Thing in Life · Level 2 / 3 · Edited with Claude</footer><button class="toc-btn" id="btnToc" type="button"><span>☰</span>CONTENTS</button>
+<div id="scrim"></div><aside aria-label="Contents" id="drawer"><div class="dh"><b>Contents</b><button aria-label="Close" class="x" id="btnClose" type="button">×</button></div>
+<ol><li><a href="#s1">1. What is this book for?</a></li><li><a href="#s2">2. Twelve core ideas</a><ol><li><a href="#s2-1">2.1 Awareness: the invisible self</a></li><li><a href="#s2-2">2.2 Thoughts are the root of fortune and misfortune</a></li><li><a href="#s2-3">2.3 Three kinds of business: mine, other people’s, Heaven’s</a></li><li><a href="#s2-4">2.4 Seeing, accepting, surrendering</a></li><li><a href="#s2-5">2.5 From “unwilling” to “willing”</a></li><li><a href="#s2-6">2.6 Wholehearted attention: the quality of living</a></li><li><a href="#s2-7">2.7 Three mantras for hard times</a></li><li><a href="#s2-8">2.8 Happiness is a decision</a></li><li><a href="#s2-9">2.9 Subtraction: scoring yourself down to zero</a></li><li><a href="#s2-10">2.10 “It’s all my fault”</a></li><li><a href="#s2-11">2.11 Space and state of mind</a></li><li><a href="#s2-12">2.12 Like a child: returning to childhood</a></li></ol></li><li><a href="#s3">3. The four-part circle</a></li><li><a href="#s4">4. Read on · learn more</a></li></ol><div class="ext"><ol><li><a href="en-tang1.html#top">Go to Level 1 · The Story</a></li><li><a href="en-index.html#b0">Go to Level 3 · Full text</a></li><li><a href="en-index.html#chon-tang">Back to choosing a level</a></li></ol></div></aside>
+<a class="back3d" href="en-tang1.html" id="kwBackBtn" title="Go back to where you were reading in Level 1"><span class="ic">↩</span>LEVEL 1</a><a class="home3d" href="en-index.html#chon-tang" title="Back to choosing a level"><span class="ic">⌂</span>HOME</a>
+<script>(function(){var b=document.getElementById('kwBackBtn');var u=null;try{u=sessionStorage.getItem('kwBack');}catch(e){}if(u&&location.pathname.indexOf('tang1')<0){b.href=u;b.classList.add('show');}b.addEventListener('click',function(){try{sessionStorage.removeItem('kwBack');}catch(e){}});})();</script><script>(function(){
+ var d=document.getElementById('drawer'),s=document.getElementById('scrim');
+ function o(){d.classList.add('open');s.classList.add('open');}
+ function c(){d.classList.remove('open');s.classList.remove('open');}
+ document.getElementById('btnToc').addEventListener('click',o);
+ document.getElementById('btnClose').addEventListener('click',c);
+ s.addEventListener('click',c);
+ d.addEventListener('click',function(e){if(e.target.closest('a'))c();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});
+})();</script><script>(function(){
+ try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+ var fromHome=false;try{fromHome=sessionStorage.getItem('kwHome')==='1';sessionStorage.removeItem('kwHome');}catch(e){}
+ function top(){window.scrollTo(0,0);}
+ if(location.hash==='#chon-tang'&&!fromHome){try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}top();window.addEventListener('load',top);}
+ else if(!location.hash){top();window.addEventListener('load',top);}
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.home3d, a[href$="#chon-tang"]');if(a){try{sessionStorage.setItem('kwHome','1');}catch(err){}}},true);
+})();</script><!--SUA-BEGIN-->
+<style id="sua-style">
+#suabar{position:fixed;left:14px;bottom:18px;z-index:9999;display:flex;flex-direction:column;gap:8px;font-family:"Times New Roman",serif}
+#suabar button{font:bold 18.3px "Times New Roman",serif;letter-spacing:.04em;padding:11px 16px;border-radius:24px;border:1px solid #2b4f4c;cursor:pointer;color:#fff;background:#2f6f6a;box-shadow:0 4px 0 #1e4744,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.img{background:#55663a;border-color:#3a4727;box-shadow:0 4px 0 #3a4727,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.del{background:#6a5f4e;border-color:#4a4134;box-shadow:0 4px 0 #4a4134,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.save{background:#a3702a;border-color:#6e4a18;box-shadow:0 4px 0 #6e4a18,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.off{background:#7d2f2b;border-color:#5e1c18;box-shadow:0 4px 0 #5e1c18,0 6px 12px rgba(0,0,0,.25)}
+#suabar .note{background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:8px 12px;font-size:17.1px;max-width:260px;line-height:1.4;color:#2f2a22;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+body.sua-on [data-sid]:hover{outline:2px dashed #a3702a;outline-offset:2px}
+body.sua-on [data-sid]:focus-within{outline:2px solid #2f6f6a}
+body.sua-on .sua-changed{background:#fff3c4}
+#suafmt{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:9999;display:none;flex-wrap:wrap;align-items:center;gap:6px;max-width:min(760px,calc(100vw - 340px));background:#fffdf3;border:1px solid #e2d4a8;border-radius:14px;padding:8px 10px;box-shadow:0 4px 16px rgba(0,0,0,.2);font:17.1px "Times New Roman",serif;color:#2f2a22}
+#suafmt .lb{font-weight:bold;margin-right:2px}
+#suafmt button{font:bold 18.3px "Times New Roman",serif;min-width:34px;height:34px;padding:0 8px;border:1px solid #cdbf94;border-radius:8px;background:#fff;color:#2f2a22;cursor:pointer}
+#suafmt button:hover{background:#f6ecd0}
+#suafmt select{font:17.1px "Times New Roman",serif;height:34px;border:1px solid #cdbf94;border-radius:8px;background:#fff;padding:0 4px}
+#suafmt .sw{width:26px;min-width:26px;height:26px;padding:0;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #bbb}
+#suafmt .sep{width:1px;height:26px;background:#e2d4a8;margin:0 2px}
+@media (max-width:900px){#suafmt{top:56px;bottom:auto;max-width:calc(100vw - 20px)}}
+@media print{#suabar,#suafmt{display:none}}
+</style>
+<script id="sua-script">
+(function(){
+  var local = location.protocol === 'file:' || /[?&]sua=1/.test(location.search);
+  if (!local) return;
+  var BL = 'h1,h2,h3,h4,h5,h6,p,li,td,th,figcaption,blockquote,dt,dd,div';
+  function leaves(){
+    return [].filter.call(document.body.querySelectorAll(BL), function(e){
+      return !e.closest('#suabar,#suafmt,script,style,svg,noscript') && !e.querySelector(BL) && (e.textContent.trim() || e.querySelector('img'));
+    });
+  }
+  var P = {};
+  var seq = 0, orig = {}, editing = false, dirty = false;
+  function clean(h){ return h.replace(/\s(data-sid|contenteditable|spellcheck)="[^"]*"/g, '').replace(/\s?class="sua-changed"/g, ''); }
+  function init(){
+    var dataEl = document.getElementById('sua-data');
+    try { if (dataEl) P = JSON.parse(dataEl.textContent); } catch(err) {}
+    var L = leaves();
+    L.forEach(function(e){ var s = +e.getAttribute('data-sid'); if (s > seq) seq = s; });
+    Object.keys(P).forEach(function(s){ if (+s > seq) seq = +s; });
+    L.forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (!s || orig[s]) { seq++; s = String(seq); e.setAttribute('data-sid', s); }
+      orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+    });
+  }
+  function collect(){
+    var seen = {}, prev = null, n = 0;
+    leaves().forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (s && !seen[s] && orig[s]) {
+        seen[s] = 1;
+        if (e.innerHTML !== orig[s].html) {
+          var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+          p.after = clean(e.innerHTML);
+        }
+        prev = s;
+      } else {
+        seq++; s = String(seq); e.setAttribute('data-sid', s);
+        var cl = (e.className || '').replace('sua-changed', '').trim();
+        P[s] = { before: null, tag: e.tagName.toLowerCase(), anchor: prev, after: clean(e.innerHTML) };
+        if (cl) P[s].cls = cl;
+        if (prev) P[s].anchorText = (P[prev] && P[prev].before != null) ? P[prev].before : (orig[prev] ? orig[prev].text : null);
+        if (e.getAttribute('style')) P[s].style = e.getAttribute('style');
+        orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+        seen[s] = 1; prev = s;
+      }
+    });
+    Object.keys(orig).forEach(function(s){
+      if (seen[s]) return;
+      if (P[s] && P[s].before === null) { delete P[s]; return; }
+      var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+      p.deleted = true;
+    });
+    Object.keys(P).forEach(function(s){ n++; });
+    return n;
+  }
+  function save(){
+    var n = collect();
+    var root = document.documentElement.cloneNode(true);
+    var bar = root.querySelector('#suabar'); if (bar) bar.remove(); var fm = root.querySelector('#suafmt'); if (fm) fm.remove();
+    var b = root.querySelector('body'); b.removeAttribute('contenteditable'); b.classList.remove('sua-on');
+    [].forEach.call(root.querySelectorAll('.sua-changed'), function(e){ e.classList.remove('sua-changed'); if (!e.className) e.removeAttribute('class'); });
+    var old = root.querySelector('#sua-data'); if (old) old.remove();
+    var d = document.createElement('script'); d.type = 'application/json'; d.id = 'sua-data';
+    d.textContent = JSON.stringify(P).replace(/</g, '\\u003c');
+    root.querySelector('body').appendChild(d);
+    var html = '<!DOCTYPE html>\n' + root.outerHTML;
+    var name = (location.pathname.split('/').pop() || 'trang.html').replace(/(-DA-SUA)?\.html?$/i, '') + '-DA-SUA.html';
+    var blob = new Blob([html], { type: 'text/html' });
+    function fallback(){
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      dirty = false;
+      note('Đã lưu tệp <b>' + name + '</b> (' + n + ' chỗ sửa) vào thư mục <b>Downloads (Tải về)</b>. Bấm Ctrl+J để xem. Gửi tệp này vào chat cho Claude.');
+    }
+    if (window.showSaveFilePicker) {
+      window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Trang HTML', accept: { 'text/html': ['.html'] } }] })
+        .then(function(h){ return h.createWritable().then(function(w){ return w.write(blob).then(function(){ return w.close(); }); }).then(function(){
+          dirty = false;
+          note('Đã lưu tệp <b>' + h.name + '</b> (' + n + ' chỗ sửa) vào đúng thư mục bạn vừa chọn. Gửi tệp này vào chat cho Claude.');
+        }); })
+        .catch(function(err){ if (err && err.name === 'AbortError') { note('Bạn đã bấm Hủy, chưa lưu. Bấm <b>💾 LƯU</b> lại khi sẵn sàng.'); } else { fallback(); } });
+    } else { fallback(); }
+  }
+  var bar, btnEdit, btnSave, btnImg, btnDel, fileIn, noteEl, lastRange = null;
+  document.addEventListener('selectionchange', function(){
+    if (!editing) return;
+    var sel = window.getSelection();
+    if (sel && sel.rangeCount && !(sel.anchorNode && sel.anchorNode.parentElement && sel.anchorNode.parentElement.closest('#suabar,#suafmt'))) lastRange = sel.getRangeAt(0).cloneRange();
+  });
+  function curLeaf(){
+    var n = lastRange && lastRange.startContainer; if (!n) return null;
+    var el = n.nodeType === 1 ? n : n.parentElement;
+    return el && el.closest('[data-sid]');
+  }
+  function removeBox(){
+    var n = lastRange && lastRange.startContainer;
+    var el = n && (n.nodeType === 1 ? n : n.parentElement);
+    if (!el || el.closest('#suabar,#suafmt')) { note('Hãy bấm vào khung hoặc đoạn muốn xóa trước, rồi bấm <b>🗑 XÓA KHUNG</b>.'); return; }
+    function desc(x){ var t = (x.innerText || x.textContent || '').replace(/\s+/g, ' ').trim(); return x.querySelector('img') && !t ? 'hình này' : (t ? '«' + t.slice(0, 60) + (t.length > 60 ? '…' : '') + '»' : 'khung trống này'); }
+    var outer = el.closest('aside, figure, blockquote, .sua-img, .kbox, .callout, .tip, .chars, .guide2');
+    var inner = el.closest('li, p, h1, h2, h3, h4, h5, h6, td, [data-sid]');
+    var box = null;
+    if (outer && outer !== document.body) {
+      if (window.confirm('Xóa CẢ KHUNG ' + desc(outer) + '?')) box = outer;
+      else if (inner && inner !== outer && outer.contains(inner) && window.confirm('Chỉ xóa ĐOẠN ' + desc(inner) + '?')) box = inner;
+      else return;
+    } else if (inner && inner !== document.body) {
+      if (!window.confirm('Xóa ' + desc(inner) + '?')) return;
+      box = inner;
+    } else { note('Không tìm thấy khung để xóa ở chỗ này.'); return; }
+    box.parentNode.removeChild(box);
+    dirty = true; lastRange = null;
+    note('Đã xóa. Muốn lấy lại: bấm Ctrl+Z ngay, hoặc mở lại tệp trước khi lưu. Xong bấm <b>💾 LƯU</b>.');
+  }
+  function insertImage(file){
+    var leaf = curLeaf();
+    if (!leaf) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi chèn hình lại.'); return; }
+    var rd = new FileReader();
+    rd.onload = function(){
+      var im = new Image();
+      im.onload = function(){
+        var W = Math.min(1100, im.naturalWidth), H = Math.round(im.naturalHeight * W / im.naturalWidth);
+        var c = document.createElement('canvas'); c.width = W; c.height = H;
+        var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(im, 0, 0, W, H);
+        var url = c.toDataURL('image/jpeg', 0.82);
+        var cap = window.prompt('Chú thích dưới hình (có thể để trống):', '') || '';
+        var p = document.createElement('p'); p.className = 'sua-img';
+        p.setAttribute('style', 'text-align:center;margin:1.2em 0');
+        p.innerHTML = '<img src="' + url + '" alt="' + cap.replace(/"/g, '&quot;') + '" style="max-width:100%;height:auto;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.18)">' + (cap ? '<br><i style="font-size:.9em;color:#6a5f4e">' + cap.replace(/</g, '&lt;') + '</i>' : '');
+        leaf.parentNode.insertBefore(p, leaf.nextSibling);
+        p.classList.add('sua-changed'); dirty = true;
+        note('Đã chèn hình bên dưới đoạn bạn chọn. Muốn bỏ hình: bấm vào hình rồi nhấn Delete. Xong bấm <b>💾 LƯU</b>.');
+      };
+      im.src = rd.result;
+    };
+    rd.readAsDataURL(file);
+  }
+
+  var fmt;
+  function restore(){
+    if (!lastRange) return false;
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(lastRange); return true;
+  }
+  function cmd(name, val, css){
+    if (!restore()) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi trước, rồi mới chọn màu, cỡ chữ hay kiểu chữ.'); return; }
+    if (lastRange.collapsed && name !== 'removeFormat') { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi (kéo chuột qua chữ), rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, css !== false);
+    document.execCommand(name, false, val);
+    dirty = true;
+    var sel = window.getSelection(); if (sel.rangeCount) lastRange = sel.getRangeAt(0).cloneRange();
+  }
+  function setSize(px){
+    if (!restore() || lastRange.collapsed) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi cỡ, rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, false);
+    document.execCommand('fontSize', false, '7');
+    [].forEach.call(document.querySelectorAll('font[size="7"]'), function(f){
+      var sp = document.createElement('span'); sp.style.fontSize = px + 'px'; sp.style.lineHeight = '1.5';
+      while (f.firstChild) sp.appendChild(f.firstChild);
+      f.parentNode.replaceChild(sp, f);
+    });
+    dirty = true;
+  }
+  function buildFmt(){
+    fmt = document.createElement('div'); fmt.id = 'suafmt'; fmt.setAttribute('contenteditable', 'false');
+    function btn(label, title, fn, cls, bg){
+      var b = document.createElement('button'); b.type = 'button'; b.innerHTML = label; b.title = title; if (cls) b.className = cls; if (bg) b.style.background = bg;
+      b.onmousedown = function(e){ e.preventDefault(); }; b.onclick = fn; fmt.appendChild(b); return b;
+    }
+    function sel(title, opts, fn){
+      var x = document.createElement('select'); x.title = title;
+      opts.forEach(function(o){ var op = document.createElement('option'); op.value = o[0]; op.textContent = o[1]; x.appendChild(op); });
+      x.onchange = function(){ if (x.value) fn(x.value); x.selectedIndex = 0; }; fmt.appendChild(x); return x;
+    }
+    function sep(){ var d = document.createElement('span'); d.className = 'sep'; fmt.appendChild(d); }
+    var lb = document.createElement('span'); lb.className = 'lb'; lb.textContent = 'Chữ:'; fmt.appendChild(lb);
+    btn('<b>B</b>', 'In đậm (Ctrl+B)', function(){ cmd('bold', null, false); });
+    btn('<i>I</i>', 'In nghiêng (Ctrl+I)', function(){ cmd('italic', null, false); });
+    btn('<u>U</u>', 'Gạch dưới (Ctrl+U)', function(){ cmd('underline', null, false); });
+    sep();
+    sel('Cỡ chữ', [['', 'Cỡ chữ'], ['15', 'Nhỏ (15)'], ['17', 'Hơi nhỏ (17)'], ['19', 'Vừa (19)'], ['22', 'To (22)'], ['26', 'Rất to (26)'], ['32', 'Tiêu đề (32)']], function(v){ setSize(v); });
+    sel('Kiểu chữ', [['', 'Kiểu chữ'], ['Times New Roman', 'Times New Roman'], ['Arial', 'Arial'], ['Tahoma', 'Tahoma'], ['Verdana', 'Verdana'], ['Georgia', 'Georgia'], ['Segoe UI', 'Segoe UI']], function(v){ cmd('fontName', v); });
+    sep();
+    var lb2 = document.createElement('span'); lb2.className = 'lb'; lb2.textContent = 'Màu:'; fmt.appendChild(lb2);
+    [['#2f2a22', 'Đen'], ['#7d2f2b', 'Đỏ rượu'], ['#c0392b', 'Đỏ tươi'], ['#a3702a', 'Vàng đất'], ['#55663a', 'Xanh rêu'], ['#2f6f6a', 'Xanh ngọc'], ['#2c5d8a', 'Xanh dương'], ['#5b3f63', 'Tím mận']].forEach(function(c){
+      btn('', 'Chữ màu ' + c[1], function(){ cmd('foreColor', c[0]); }, 'sw', c[0]);
+    });
+    sep();
+    btn('<span style="background:#fff1a8;padding:0 4px">Tô vàng</span>', 'Tô nền vàng cho chữ', function(){ cmd('hiliteColor', '#fff1a8'); });
+    btn('Xóa định dạng', 'Bỏ màu, cỡ, kiểu chữ của đoạn đang bôi đen', function(){ cmd('removeFormat', null, false); });
+    document.body.appendChild(fmt);
+  }
+  function note(h){ noteEl.innerHTML = h; noteEl.style.display = h ? 'block' : 'none'; }
+  function toggle(){
+    editing = !editing;
+    document.body.contentEditable = editing ? 'true' : 'false';
+    document.body.spellcheck = false;
+    document.body.classList.toggle('sua-on', editing);
+    bar.setAttribute('contenteditable', 'false');
+    btnEdit.textContent = editing ? '✓ XONG SỬA' : '✎ SỬA';
+    btnEdit.className = editing ? 'off' : '';
+    btnSave.style.display = editing || dirty ? 'block' : 'none';
+    btnImg.style.display = editing ? 'block' : 'none';
+    btnDel.style.display = editing ? 'block' : 'none';
+    if (fmt) fmt.style.display = editing ? 'flex' : 'none';
+    note(editing ? 'Bấm vào chữ bất kỳ để sửa, như sửa Word. Ctrl+Z để hoàn tác. Đổi màu, cỡ, kiểu chữ: <b>bôi đen</b> chữ rồi chọn trên thanh <b>Chữ / Màu</b>. Thêm hình: bấm vào đoạn văn rồi bấm <b>🖼 CHÈN HÌNH</b>. Xóa một khung hay đoạn (kể cả khung trống): bấm vào nó rồi bấm <b>🗑 XÓA KHUNG</b> (hoặc dán hình bằng Ctrl+V). Xong bấm <b>💾 LƯU</b>.' : '');
+  }
+  function build(){
+    bar = document.createElement('div'); bar.id = 'suabar'; bar.setAttribute('contenteditable', 'false');
+    noteEl = document.createElement('div'); noteEl.className = 'note'; noteEl.style.display = 'none';
+    btnEdit = document.createElement('button'); btnEdit.textContent = '✎ SỬA'; btnEdit.onclick = toggle;
+    btnSave = document.createElement('button'); btnSave.className = 'save'; btnSave.textContent = '💾 LƯU'; btnSave.style.display = 'none'; btnSave.onclick = save;
+    fileIn = document.createElement('input'); fileIn.type = 'file'; fileIn.accept = 'image/*'; fileIn.style.display = 'none';
+    fileIn.onchange = function(){ if (fileIn.files[0]) insertImage(fileIn.files[0]); fileIn.value = ''; };
+    btnImg = document.createElement('button'); btnImg.className = 'img'; btnImg.textContent = '🖼 CHÈN HÌNH'; btnImg.style.display = 'none';
+    btnImg.onmousedown = function(e){ e.preventDefault(); };
+    btnImg.onclick = function(){ if (!curLeaf()) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi bấm 🖼 CHÈN HÌNH.'); return; } fileIn.click(); };
+    btnDel = document.createElement('button'); btnDel.className = 'del'; btnDel.textContent = '🗑 XÓA KHUNG'; btnDel.style.display = 'none';
+    btnDel.onmousedown = function(e){ e.preventDefault(); }; btnDel.onclick = removeBox;
+    bar.appendChild(noteEl); bar.appendChild(btnDel); bar.appendChild(btnImg); bar.appendChild(btnSave); bar.appendChild(btnEdit); bar.appendChild(fileIn);
+    document.body.appendChild(bar);
+  }
+  document.addEventListener('click', function(e){
+    if (!editing) return;
+    var a = e.target.closest && e.target.closest('a');
+    if (a && !a.closest('#suabar,#suafmt')) { e.preventDefault(); }
+  }, true);
+  document.addEventListener('input', function(e){
+    if (!editing) return;
+    dirty = true;
+    var el = e.target.nodeType === 1 ? e.target : e.target.parentElement;
+    var sel = window.getSelection(); var n = sel && sel.anchorNode;
+    var leaf = n && (n.nodeType === 1 ? n : n.parentElement); leaf = leaf && leaf.closest('[data-sid]');
+    if (leaf) leaf.classList.add('sua-changed');
+  }, true);
+  document.addEventListener('paste', function(e){
+    if (!editing) return;
+    e.preventDefault();
+    var cd = e.clipboardData || window.clipboardData;
+    var items = cd && cd.items ? [].slice.call(cd.items) : [];
+    var imgItem = items.filter(function(it){ return it.kind === 'file' && /^image\//.test(it.type); })[0];
+    if (imgItem) { insertImage(imgItem.getAsFile()); return; }
+    var t = cd.getData('text/plain');
+    document.execCommand('insertText', false, t);
+  }, true);
+  document.addEventListener('drop', function(e){
+    if (!editing) return;
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    e.preventDefault();
+    if (f && /^image\//.test(f.type)) {
+      var r = document.caretRangeFromPoint && document.caretRangeFromPoint(e.clientX, e.clientY);
+      if (r) lastRange = r;
+      insertImage(f);
+    }
+  }, true);
+  document.addEventListener('dragover', function(e){ if (editing) e.preventDefault(); }, true);
+  window.addEventListener('beforeunload', function(e){ if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+  function start(){ init(); build(); buildFmt(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!--SUA-END-->
+<script id="lang-sw-js">(function(){function f(){var n=document.querySelector('nav.tiernav'),b=document.getElementById('btnToc');if(!n||!b)return;b.style.top=(n.getBoundingClientRect().height+8)+'px';}window.addEventListener('load',f);window.addEventListener('resize',f);f();})();</script></body></html>

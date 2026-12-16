@@ -1,0 +1,533 @@
+<!DOCTYPE html><html lang="vi"><head>
+<meta name="form-github" content="24px"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nhân sinh chỉ có một việc · Tầng 2 · Đọc trong 30 phút</title><style>
+:root{--paper:#fdf8e1;--card:#fffdf3;--ink:#2f2a22;--ink2:#6a5f4e;--line:#e2d4a8;--wine:#7d2f2b;--moss:#55663a;--ochre:#a3702a;--stone:#3f5a6b;--plum:#5b3f63;--rose:#9b3d55;--brown:#6b4f2a;--teal:#2f6f6a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:20.6px/1.65 "Times New Roman",Times,serif;overflow-x:clip}
+a{color:var(--wine)}
+.wrap{max-width:1150px;margin:0 auto;padding:0 20px}
+nav.tiernav{position:sticky;top:0;z-index:50;background:#5e2420;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:8px 10px}
+nav.tiernav a{color:#fff8ec;text-decoration:none;border:1px solid rgba(255,248,236,.5);border-radius:20px;padding:5px 14px;font-size:17.7px}
+nav.tiernav a.on{background:#fff8ec;color:var(--wine);font-weight:bold}
+header.top{background:var(--wine);color:#fff8ec;text-align:center;padding:34px 20px 30px}
+.kbadge{display:inline-block;background:#f6d46b;color:#4a1a16;font-weight:bold;font-size:25.1px;letter-spacing:.04em;border-radius:30px;padding:6px 22px;box-shadow:0 3px 0 #b8902a}
+header.top h1{font-size:59.4px;line-height:1.08;margin:.35em 0 .1em;font-weight:normal}
+header.top .sub{font-style:italic;font-size:24px;opacity:.92}
+header.top .src{font-size:17.7px;opacity:.8;margin-top:10px}
+h2.sec-h{font-size:30.9px;color:var(--wine);margin:46px 0 16px;padding-bottom:6px;border-bottom:2px solid var(--line);scroll-margin-top:70px}
+.sowhat{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:start;margin-top:30px}
+.sowhat ul{padding-left:1.1em}.sowhat li{margin:.35em 0}
+.quote{border-left:5px solid var(--ochre);background:var(--card);padding:16px 20px;font-style:italic;font-size:24px;border-radius:0 10px 10px 0}
+.quote small{display:block;font-style:normal;font-size:17.1px;color:var(--ink2);margin-top:8px}
+.parth{display:flex;align-items:baseline;gap:12px;margin:26px 0 12px;font-size:24px;font-weight:bold;scroll-margin-top:70px}
+.parth span{font-weight:normal;font-style:italic;font-size:19.4px;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:70px}
+.card .bar{color:#fff8ec;padding:9px 14px;font-size:21.1px;line-height:1.3;display:flex;gap:10px;align-items:baseline}
+.card .bar b{font-size:27.4px}
+.card svg{display:block;width:100%;max-width:300px;height:auto;margin:6px auto 0}
+.card .in{padding:4px 16px 14px;display:flex;flex-direction:column;flex:1}
+.core{font-style:italic;font-size:21.1px;margin:.4em 0}
+.card ul{padding-left:1.05em;margin:.3em 0;font-size:18.9px}.card li{margin:.25em 0}
+.ap{background:#f6eed2;border-radius:8px;padding:8px 12px;font-size:18.3px;margin:.5em 0}
+.ap b{color:var(--moss)}
+.deep{font-size:17.7px;color:var(--ink2);margin-top:auto;padding-top:8px}
+.more{font-size:18.3px;margin-top:4px}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:320px minmax(0,1fr);align-items:center}.card.wide .bar{grid-column:1/-1}
+.vong{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center}
+.vong svg{width:100%;height:auto;display:block}
+.howbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.howbox h3{margin:0 0 8px;color:var(--wine);font-size:22.9px}
+.howbox p{margin:.5em 0;font-size:19.4px}
+.lvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+a.lv{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+a.lv b{display:block;color:var(--wine);font-size:21.7px}
+a.lv.on{outline:3px solid #e0b43c}
+footer{text-align:center;color:var(--ink2);font-size:17.1px;padding:40px 20px 110px}
+/* tầng 2 */
+.toc2{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 22px;margin-top:28px}
+.toc2 ol{list-style:none;padding-left:0;margin:.3em 0;columns:2;column-gap:28px}.toc2 li{margin:.2em 0;break-inside:avoid}
+.toc2 ol ol{columns:1;padding-left:1.1em;font-size:18.3px}
+section.sec{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:26px;border-top:1px solid var(--line);padding:22px 0;scroll-margin-top:60px}
+section.sec .sh{grid-column:1/-1;display:flex;gap:12px;align-items:baseline;font-size:28.6px;line-height:1.25}
+section.sec .sh .no{color:#fff8ec;border-radius:8px;padding:2px 10px;font-size:22.9px}
+section.sec .sh .pt{font-size:17.1px;color:var(--ink2);font-style:italic}
+section.sec aside svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+section.sec aside .memo{margin-top:12px;font-style:italic;font-size:19.4px;border-left:4px solid var(--ochre);padding:4px 12px}
+section.sec aside .memo small{display:block;font-style:normal;font-size:16.6px;color:var(--ink2);margin-top:4px}
+.ex{background:#eef1e4;border-left:4px solid var(--moss);padding:10px 14px;border-radius:0 8px 8px 0;margin:.8em 0;font-size:19.4px}
+.ex b,.crit b{display:block;font-size:17.1px;letter-spacing:.05em}
+.ex b{color:var(--moss)}
+.crit{background:#f6e3e0;border-left:4px solid var(--wine);padding:10px 14px;border-radius:0 8px 8px 0;margin:.8em 0;font-size:19.4px}
+.crit b{color:var(--wine)}
+/* điều hướng */
+a.back3d{position:fixed;right:18px;bottom:104px;z-index:61;width:70px;height:70px;border-radius:50%;display:none;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff;font-size:14.3px;font-weight:bold;letter-spacing:.04em;line-height:1.1;text-align:center;background:radial-gradient(circle at 35% 30%,#4fa39b 0%,#2f6f6a 50%,#1f4f4b 100%);border:1px solid #173b38;box-shadow:0 6px 0 #173b38,0 10px 18px rgba(20,50,45,.45),inset 0 2px 0 rgba(255,255,255,.4);text-shadow:0 1px 1px rgba(0,0,0,.4)}
+a.back3d.show{display:flex}a.back3d .ic{font-size:27.4px;line-height:1;margin-bottom:2px}a.back3d:active{transform:translateY(5px);box-shadow:0 1px 0 #173b38}
+@media (max-width:640px){a.back3d{width:60px;height:60px;right:12px;bottom:88px;font-size:12.6px}}
+
+a.home3d{position:fixed;right:18px;bottom:22px;z-index:60;width:70px;height:70px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;color:#fff8ec;font-size:14.9px;font-weight:bold;letter-spacing:.05em;background:radial-gradient(circle at 35% 30%,#e0605a 0%,#b5352d 45%,#8a241f 100%);border:1px solid #5e1c18;box-shadow:0 6px 0 #5e1c18,0 10px 18px rgba(60,20,15,.45),inset 0 2px 0 rgba(255,255,255,.4);text-shadow:0 1px 1px rgba(0,0,0,.4)}
+a.home3d .ic{font-size:29.7px;line-height:1}
+a.home3d:active{transform:translateY(5px);box-shadow:0 1px 0 #5e1c18}
+.toc-btn{position:fixed;top:58px;right:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#d62828;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-size:21.7px;letter-spacing:.06em;cursor:pointer;box-shadow:0 4px 14px rgba(150,20,20,.35);font-family:inherit}
+#drawer{position:fixed;top:0;right:0;height:100%;width:min(380px,88vw);background:#fffdf3;border-left:1px solid #e2d4a8;transform:translateX(105%);transition:transform .28s;z-index:70;overflow-y:auto;padding:20px 22px 80px}
+#drawer.open{transform:none}#drawer ol{list-style:none;padding-left:0}#drawer ol ol{padding-left:1.1em;font-size:18.3px}#drawer li{margin:.3em 0}
+#drawer .dh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:8px}
+#drawer .x{background:none;border:0;font-size:34.3px;cursor:pointer;color:var(--ink2)}
+#drawer .ext{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+#scrim{position:fixed;inset:0;background:rgba(40,25,10,.25);z-index:65;display:none}#scrim.open{display:block}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vong{grid-template-columns:1fr}}
+@media (max-width:640px){
+ .toc-btn{top:56px;right:10px;font-size:17.1px;padding:9px 16px 9px 14px}header.top{padding-top:62px}a.home3d{width:60px;height:60px;right:12px;bottom:16px}
+ .kbadge{font-size:19.4px}nav.tiernav{gap:5px;padding:7px 6px}nav.tiernav a{font-size:14.3px;padding:4px 7px}.card.wide{grid-template-columns:1fr}header.top h1{font-size:41.1px}
+ .grid,.lvs,.sowhat{grid-template-columns:1fr}.toc2 ol{columns:1}
+ section.sec{grid-template-columns:1fr}section.sec aside{order:0}section.sec .body{order:1}
+ section.sec aside svg{max-width:300px;display:block;margin:0 auto}
+ h2.sec-h{font-size:26.3px}
+}
+</style><style id="gon-trang">
+details.sodo-gap{margin:10px auto 26px;max-width:860px}
+details.sodo-gap>summary{list-style:none;cursor:pointer;text-align:center;font-weight:700;font-size:24px;color:var(--wine,#7a2a25);background:#fffaf0;border:2px solid var(--wine,#7a2a25);border-radius:12px;padding:12px 18px}
+details.sodo-gap>summary::-webkit-details-marker{display:none}
+details.sodo-gap[open]>summary{margin-bottom:14px}
+.guide2 p.gon{font-size:25.1px!important;line-height:1.65;margin:8px 0 0;font-style:normal;color:#1d6b62!important;font-weight:600}
+.guide2 p.gon b{color:#c0392b!important;font-weight:800}
+@media (max-width:640px){.guide2 p.gon{font-size:22.9px!important}}
+</style><style id="lang-sw">
+.langcover{padding:0 0 14px;text-align:left}
+.langsw{display:flex;gap:10px;justify-content:flex-start;align-items:center;flex-wrap:wrap}
+.langsw a{display:inline-block;min-width:118px;text-align:center;padding:10px 18px;border-radius:10px;background:#111;color:#fff!important;border:2px solid #fff;font:700 21.7px/1.2 Arial,"Helvetica Neue",Helvetica,sans-serif!important;letter-spacing:0!important;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.langsw a.on{background:#d32f2f}
+.langsw a:hover{filter:brightness(1.15)}
+.langcover img.bia{display:block;margin:16px auto 0;width:min(300px,78vw);height:auto;border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+@media (min-width:900px){header.lc-row{display:flex;align-items:flex-start;gap:40px;text-align:left;max-width:1180px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+header.lc-row>.langcover{flex:0 0 320px;padding:0}
+header.lc-row>.hdmain{flex:1;min-width:0;text-align:center}
+header.lc-row .langcover img.bia{width:320px;margin:18px 0 0}}
+@media (max-width:640px){.langsw a{min-width:104px;padding:9px 12px;font-size:19.4px!important}}
+</style><style id="chu-to-nguoi-lon">
+/* === Chữ to cho người đọc lớn tuổi: chữ chính 20–21px, chữ phụ ≥18px === */
+nav.tiernav a{font-size:20.6px!important}
+header.top .t,header.top .t i{font-size:20.6px!important}
+header.top .s{font-size:22.9px!important}
+header.top .kbadge{font-size:20.6px!important}
+footer,footer i,.foot{font-size:20.6px!important;line-height:1.6}
+/* Tầng 1 */
+.story p,.story li{font-size:22.9px!important;line-height:1.75}
+.story p.pre{font-size:22.9px!important}
+.leg .no{font-size:20.6px!important;letter-spacing:.06em}
+.leg .pl{font-size:20.6px!important}
+.chars .cr,.chars .cr b{font-size:20.6px!important;line-height:1.55}
+.chars .ag{font-size:20.6px!important}
+.guide2 li,.guide2 li b{font-size:21.7px!important;line-height:1.6}
+.guide2 .tip{font-size:20.6px!important}
+.mk{font-size:19.4px!important}
+aside.kbox .kt{font-size:20.6px!important}
+aside.kbox p{font-size:22.9px!important;line-height:1.7}
+table td,table th{font-size:21.7px!important}
+.lv p{font-size:20.6px!important} .lv .m{font-size:20.6px!important} .lv .h{font-size:22.9px!important}
+.other a{font-size:20.6px!important}
+#drawer li a,#drawer a{font-size:20.6px!important}
+#drawer h5{font-size:20.6px!important}
+h2.band span{font-size:20.6px!important}
+/* Tầng 2 */
+.sec p,.sowhat p{font-size:22.9px!important;line-height:1.65}
+.sec p.lead{font-size:24px!important}
+.bx{font-size:21.7px!important;line-height:1.6}
+.bx .t{font-size:20.6px!important}
+.deep,.deep a{font-size:20.6px!important}
+aside .q{font-size:21.7px!important} aside .q small,.quote small{font-size:20.6px!important;line-height:1.45}
+.toc li a,.toc a{font-size:20.6px!important}
+.three div{font-size:20.6px!important} .three small{font-size:19.4px!important}
+.wheel .side li,.wheel .side p{font-size:21.7px!important}
+/* Tầng 3 (trang đầy đủ) */
+.fab{font-size:20.6px!important}
+.step{font-size:21.7px!important} .step b{font-size:20.6px!important}
+.pair{font-size:21.7px!important} .pair small{font-size:20.6px!important}
+.ch-nav,.ch-nav a{font-size:21.7px!important} .ch-nav a small{font-size:20.6px!important}
+.ch-head .lbl,.part-head .lbl,.cover .tag,.pt-head .lbl{font-size:20.6px!important}
+.ch-head .ent{font-size:22.9px!important}
+#drawer li.sub a{font-size:20.6px!important}
+a.btn3d small{font-size:20.6px!important}
+.tierbox .guide{font-size:21.7px!important}
+/* Nút tròn */
+a.home3d,a.back3d{font-size:18.3px!important} a.back3d{font-size:17.1px!important}
+/* Hình minh họa */
+.figs a.fig{width:200px!important}
+.figs a.fig span{font-size:20.6px!important}
+.figs a.fig::after{font-size:19.4px!important}
+#lb p{font-size:24px!important}
+@media (max-width:640px){.wheel svg g text{font-size:19.4px!important}.wheel svg g text:nth-child(3n+2){font-size:22.9px!important}.wheel svg>text{font-size:21.7px!important}.story p,.sec p,.sowhat p{font-size:21.7px!important}aside.kbox p{font-size:21.7px!important}.figs a.fig{width:calc(50% - 6px)!important}}
+</style><style id="chu-to-nsc">p.body,.body p,.sowhat p{font-size:24px!important;line-height:1.7}
+.ex,.crit,.memo,.ap,.howbox p,.deep,.body .ex,.body .crit,.body .ap{font-size:21.7px!important;line-height:1.65}
+small,.memo small,.src,b.crit,b.ex,.lv,.lv b,#drawer a{font-size:20.6px!important}
+@media (max-width:640px){p.body,.body p{font-size:22.9px!important}}.crit b,.ex b,b.crit,b.ex,.parth span{font-size:20.6px!important}</style><style id="giong-moi">
+.nhoi{margin:1.6em 0;padding:.9em 1.2em;border-left:5px solid #7d2f2b;background:#fbeee8;font-style:italic;font-size:25.1px!important;line-height:1.6;color:#5e2420}
+.nhoi b{font-style:normal}
+.diep{margin:1.8em 0 .4em;padding:1em 1.2em;border:2px dashed #a3702a;border-radius:12px;background:#fffaf0;font-size:24px!important;line-height:1.6;text-align:center}
+.diep .dl{display:block;font-size:20.6px;letter-spacing:.12em;color:#a3702a;font-weight:bold;margin-bottom:.3em}
+</style><style id="anh-tac-gia">
+.langcover img.bia{width:min(180px,48vw)!important}
+figure.tacgia{margin:16px auto 0;width:min(400px,92vw);text-align:center}
+figure.tacgia img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+figure.tacgia figcaption{font-size:16px!important;line-height:1.45;margin-top:7px;opacity:.85;font-style:normal;text-align:left}
+@media (min-width:900px){header.lc-row>.langcover{flex:0 0 400px!important}
+header.lc-row .langcover img.bia{width:190px!important;margin:18px auto 0!important;display:block}
+header.lc-row figure.tacgia{width:400px;margin:16px 0 0}}
+</style>
+<style id="tiernav-gon">@media (max-width:640px){nav.tiernav a{font-size:17px!important;padding:5px 10px!important}#ldback{font-size:14px!important;padding:8px 12px!important;letter-spacing:.02em!important;left:10px!important}.toc-btn{font-size:14px!important;padding:8px 12px!important;right:10px!important}}</style></head><body><style id="ldback-css">#ldback{position:fixed;top:14px;left:16px;z-index:55;display:flex;align-items:center;gap:9px;background:#7a8a05;color:#fff;border:0;border-radius:30px;padding:12px 22px 12px 18px;font-family:"Times New Roman",serif;font-size:19px;letter-spacing:.06em;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 4px 14px rgba(70,80,0,.35)}#ldback:hover{background:#8fa10a}#ldback .ic{font-size:1.2em;line-height:1}@media print{#ldback{display:none}}</style><a id="ldback" href="../index.html"><span class="ic">←</span>TRỞ VỀ TỦ SÁCH</a><script>(function(){function f(){var a=document.getElementById("ldback"),t=document.getElementById("btnToc");if(!a)return;if(t){var s=getComputedStyle(t);if(s.display!=="none"){a.style.top=s.top;a.style.fontSize=s.fontSize;a.style.padding=s.padding;}}var g=document.querySelector(".langsw");if(g){g.style.marginTop="";var ar=a.getBoundingClientRect(),gr=g.getBoundingClientRect(),need=(parseFloat(a.style.top||14)+ar.height+10)-(gr.top+window.scrollY);if(need>0&&gr.left<ar.right){g.style.marginTop=(parseFloat(getComputedStyle(g).marginTop)||0)+need+"px";}}}window.addEventListener("load",function(){f();setTimeout(f,300);});window.addEventListener("resize",f);})();</script><nav class="tiernav"><a href="tang1.html">Tầng 1 · Câu chuyện</a><a href="tang2.html" class=on>Tầng 2 · 30 phút</a><a href="index.html#b0">Tầng 3 · Bản đầy đủ</a></nav><header class="top lc-row" id="top"><div class="langcover"><div class="langsw"><a href="tang2.html" class="on">Tiếng Việt</a><a href="en-tang2.html">English</a></div><img class="bia" src="img/bia.jpg" alt="Bìa sách 人生只有一件事 (Nhân sinh chỉ có một việc), Kim Duy Thuần (金惟純)"><figure class="tacgia"><img src="img/tacgia.jpg" alt="Tác giả Kim Duy Thuần (金惟純)" loading="lazy"><figcaption>Tác giả Kim Duy Thuần (金惟純) trong buổi chia sẻ về cuốn sách <i>Nhân sinh chỉ có một việc</i>. Nguồn: 商周 (Thương Chu), bài 「人生最重要的事是什麼？《商業周刊》創辦人金惟純：人生只有一件事…」</figcaption></figure></div><!--/langcover--><div class="hdmain"><div class="kbadge">ĐỌC TRONG 30 PHÚT · TẦNG 2 / 3</div>
+<h1>Nhân sinh chỉ có một việc</h1><div class="sub">Mười hai ý trụ cột, mỗi ý một trang</div>
+<div class="src">Tóm tắt từ bộ tiểu luận đọc hiểu cuốn <i>人生只有一件事</i> của Kim Duy Thuần (NXB CITIC, 2021)</div></div><!--/hdmain--></header><main class="wrap"><h2 class="sec-h" id="s1">1. SÁCH NÀY ĐỂ LÀM GÌ?</h2><div class="sowhat"><div><p style="margin-top:0">Khoảng hai mươi năm trước, Kim Duy Thuần đứng ở chỗ mà người đời gọi là đỉnh cao. Ông là nhà báo, người sáng lập tạp chí kinh tế hàng đầu Đài Loan, nhà cửa yên ổn, bạn bè đông, cuối tuần cưỡi ngựa, bay dù lượn, lặn biển. Rồi giữa tất cả những thứ ấy, ông thấy lòng mình trống hoác, và tự hỏi một câu tưởng chỉ trẻ lên mười mới hỏi: <i>sinh ra làm người, tôi đến đây để làm gì?</i> Câu hỏi không đến lúc ông thất bại. Nó đến đúng lúc ông thắng, như thể thành công chỉ dọn sạch tiếng ồn để câu hỏi ấy được nghe rõ hơn.</p><p>Câu trả lời ông tìm được sau mấy năm trăn trở trở thành tên cuốn sách: đời người chỉ có một việc, là <b>học sống cho tốt</b>. Tiền bạc, sự nghiệp, gia đình, bệnh tật, tuổi già không phải là những việc khác đứng cạnh việc ấy, mà chỉ là đề bài. Đề bài mỗi người một khác và đổi theo từng giai đoạn; bài thi thì chỉ có một. Và thước đo của bài thi ấy đời thường đến mức khó chịu: những người quanh ta có thật lòng muốn ở bên ta, muốn giống ta hay không. Người ta không trả lời câu hỏi ấy bằng lời, mà bằng việc ở lại lâu hơn hay tìm cớ về sớm.</p><p>Tác giả không viết như một ông thầy đã tốt nghiệp. Hỏi ông đã sống tốt chưa, ông đáp: “Vẫn đang học.” Cuốn sách là nhật ký mười năm của một học trò già, kể những lần ông bị chính mình bắt quả tang, và không giấu những lần ấy. Mười hai ý dưới đây đi qua bốn chặng của con đường ông đã đi: <b>Thấy</b> (nhìn ra chính mình), <b>Chuyển</b> (chuyển hóa tấm lòng), <b>Bớt</b> (làm phép trừ) và <b>Về</b> (trở lại như trẻ thơ).</p></div><div class="quote">“Tôi đến đây để học cách sống.”<small>Ý của Kim Duy Thuần, trả lời câu hỏi “sinh ra làm người để làm gì?”</small></div></div><h2 class="sec-h" id="s2">2. MƯỜI HAI Ý TRỤ CỘT</h2><div class="parth" id="p1" style="color:#55663a">Phần 1 · Thấy<span>nhìn ra chính mình</span></div><section class="sec" id="s2-1"><div class="sh"><span class="no" style="background:#55663a">2.1</span><span>Giác sát: cái tôi vô hình</span></div>
+<div class="body"><p class="core" style="color:#55663a">Người ta không thay cái gương khi thấy vết nhọ trên mặt. Trừ khi vết nhọ ấy nằm trên mặt mình.</p><p>Suốt nhiều năm, tác giả soi gương thấy không ưa thì muốn thay cái gương. Ra ngoài, ai cũng khen ông khiêm tốn. Về nhà, vợ con hay góp ý, và ông kết luận rằng người nhà không hiểu mình. Mãi về sau ông mới chịu làm một phép tính: người ngoài gặp ông vài tiếng mỗi tuần, lúc ông chải chuốt nhất; người nhà sống với ông hai mươi bốn tiếng một ngày, kể cả lúc ông đói, mệt và tin mình đúng. Tấm gương nào thật hơn, không cần hỏi.</p><p>Ông gọi việc tập nhìn ra mình ngay lúc sự việc đang xảy ra là <b>giác sát</b> (覺察), tức tỉnh biết và quan sát. Và ông bắt quả tang chính mình ở những chỗ ít ngờ nhất: sự kiêu ngạo nấp ngay trong lòng hiếu thảo với người mẹ không biết chữ; câu “tôi đã nói với anh từ lâu rồi”, tưởng vô hại mà dội nước lạnh đúng lúc người kia vừa muốn thay đổi. Người nhà nghe câu ấy đến thuộc lòng; chỉ có ông là chưa từng nghe thấy. Ở lớp múa thiền, ông vụng nhất lớp mà vẫn thấy người khác “đúng là ngốc”, và ông mừng vì ý nghĩ chớp qua ba giây ấy đã mở hé căn phòng ông vẫn khóa kỹ.</p><p>Cái tôi vô hình không xấu xa; nó chỉ nguy hiểm vì mình không thấy. Tâm lý học gọi đó là điểm mù định kiến: ai cũng thấy định kiến của người khác, trừ của mình (Pronin và cộng sự, 2002). Thấy được, theo tác giả, là đã chữa được một nửa. Nửa còn lại là thôi đi thay cái gương.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Giác sát là nhìn, không phải đánh. Nghiền ngẫm mãi về khuyết điểm của mình làm tăng nguy cơ trầm cảm. Và gương người thân cũng có lúc méo; nên lắng nghe hết, nhưng không cần nhận hết.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b1">Bài 1</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><rect x="120" y="22" width="78" height="118" rx="38" fill="#fffdf3" stroke="#55663a" stroke-width="4"/><circle cx="62" cy="58" r="15" fill="#55663a"/><path d="M40 132 Q62 80 84 132Z" fill="#55663a"/><circle cx="159" cy="62" r="13" fill="#55663a" opacity=".35"/><path d="M140 128 Q159 84 178 128Z" fill="#55663a" opacity=".35"/><path d="M150 52 l18 22 M168 52 l-18 22" stroke="#7d2f2b" stroke-width="3"/><text x="115" y="160" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">người thân mới là tấm gương thật</text></svg><div class="memo">“Soi gương thấy không ưa, tôi muốn thay cái gương.”<small>Ý của Kim Duy Thuần</small></div></aside></section><section class="sec" id="s2-2"><div class="sh"><span class="no" style="background:#55663a">2.2</span><span>Ý niệm là gốc của họa phúc</span></div>
+<div class="body"><p class="core" style="color:#55663a">Mỗi đời người nghĩ hơn mười tỷ lần, mà gần như không lần nào được chọn lọc.</p><p>Tác giả làm một phép tính trên mặt sau tờ hóa đơn: một đời người ngủ chừng ba mươi nghìn giấc, ăn chừng một trăm nghìn bữa, nhưng nghĩ thì hơn mười tỷ lần. Mỗi ý nghĩ khơi một cảm xúc, mỗi cảm xúc đẩy ra một lời nói, mỗi lời nói gieo một hạt giống vào một mối quan hệ. Người ta học lái xe mấy tháng, học ngoại ngữ mấy năm, còn cái máy chạy mười tỷ lần mỗi đời thì cứ để nó tự chạy.</p><p>Ông mổ xẻ một buổi sáng rất bình thường. Một người chào bạn đời mà không nghe đáp. Ý nghĩ chen vào: “Người ấy hết thương mình rồi.” Từ đó là chín bậc thang đi xuống: diễn giải, cảm xúc, phán xét, gán cho người kia điều mình tưởng tượng, mất kết nối, tự giam mình, và cuối cùng là những lời nói phá hoại. Đến tối, hai người đã ở hai đầu một cuộc chiến tranh lạnh, trong khi người kia buổi sáng chỉ đang mải tìm chìa khóa xe. Vai diễn thì đổi liên tục, kịch bản thì không bao giờ đổi.</p><p>Với tác giả, vọng tưởng không hẳn là ý nghĩ sai, mà là ý nghĩ vô ích: chạy lăng xăng mà không đưa mình đến đâu. Người tỉnh không có ít ý nghĩ hơn người mê; họ chỉ cầm ý nghĩ nhẹ hơn, như cầm một tách trà mời người, người không uống thì đặt xuống. Ông không hứa sẽ hết bị cuốn đi. Ông chỉ nói kịp nhận ra “tai họa đang bắt đầu từ ý nghĩ này” đã là có phúc.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Không phải ý nghĩ nào cũng là vọng tưởng; tính toán, lo trước, phản biện là cần thiết. Cũng đừng cố đè ý nghĩ xuống: càng cấm, nó càng quay về. Với lo âu hay trầm cảm kéo dài, ý nghĩ tiêu cực có khi là triệu chứng cần thầy thuốc.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b2">Bài 2</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><circle cx="46" cy="96" r="24" fill="#55663a"/><path d="M22 150 Q46 104 70 150Z" fill="#55663a"/><circle cx="84" cy="74" r="5" fill="#fffdf3" stroke="#55663a" stroke-width="2"/><circle cx="100" cy="58" r="8" fill="#fffdf3" stroke="#55663a" stroke-width="2"/><rect x="116" y="12" width="60" height="22" rx="11" fill="#fffdf3" stroke="#55663a" stroke-width="2"/><text x="146" y="27" font-size="11.5" fill="#55663a" text-anchor="middle" font-weight="normal">ý nghĩ</text><rect x="174" y="42" width="60" height="22" rx="11" fill="#fffdf3" stroke="#55663a" stroke-width="2"/><text x="204" y="57" font-size="11.5" fill="#55663a" text-anchor="middle" font-weight="normal">diễn giải</text><rect x="116" y="72" width="60" height="22" rx="11" fill="#fffdf3" stroke="#55663a" stroke-width="2"/><text x="146" y="87" font-size="11.5" fill="#55663a" text-anchor="middle" font-weight="normal">cảm xúc</text><rect x="174" y="102" width="60" height="22" rx="11" fill="#fffdf3" stroke="#55663a" stroke-width="2"/><text x="204" y="117" font-size="11.5" fill="#55663a" text-anchor="middle" font-weight="normal">phán xét</text><text x="115" y="160" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">thấy ý nghĩ, đừng nắm ý nghĩ</text></svg><div class="memo">“Con người không bị phiền muộn bởi sự việc, mà bởi cách họ nghĩ về sự việc.”<small>Epictetus, triết gia Khắc kỷ, thế kỷ thứ nhất</small></div></aside></section><section class="sec" id="s2-3"><div class="sh"><span class="no" style="background:#55663a">2.3</span><span>Ba loại việc: của mình, của người, của Trời</span></div>
+<div class="body"><p class="core" style="color:#55663a">Phần đông chúng ta nghiêm túc nhầm chỗ: lo việc của người và của Trời, xuề xòa với việc của mình.</p><p>Ai cũng từng gặp người đàn ông ngồi trước tivi chỉ đạo trận bóng: mắng huấn luyện viên, mắng trọng tài, đỏ mặt đập bàn, trong khi nồi cơm trên bếp nhà mình đang khê. Tác giả nói ông đã sống như thế nhiều năm, cho đến khi nghe một câu thường được gắn với Byron Katie: trên đời chỉ có ba loại việc, việc của mình, việc của người khác và việc của Trời.</p><p>Trời mưa là việc của Trời; mang ô hay không, vui hay ủ rũ là việc của mình. Người khác sống ra sao, chọn gì, đối xử với ta thế nào là việc của họ. Những người tốt hay câu nhầm ở cái ao này nhất, vì họ câu bằng lòng thương: lo cho con đến mức trói buộc, làm hộ “bài tập về nhà” của người khác đến mức người ấy không bao giờ tự đứng được. Thả cần sang ao hàng xóm chưa chắc câu được cá, nhưng chắc chắn làm đục nước ao người ta.</p><p>Còn việc của mình chỉ có một: cách mình đối xử với người khác. Đó là cái ao duy nhất đáng ngồi câu cả đời, và cũng là cái ao người sống đảo ngược ít ngó tới nhất. Nghiêm túc với nó bắt đầu từ chữ “nhận”: nóng tính thì nhận là mình nóng tính, không thêm chữ “nhưng mà”. Tác giả chỉ ra gốc của phần lớn nỗi lo âu nằm ở hai mong muốn rất người: muốn người khác nghĩ tốt về mình, và muốn kiểm soát cách mọi việc diễn ra. Cả hai đều là vác ao của người khác lên vai mình.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>“Việc của người khác” không phải cớ để thờ ơ: trẻ nhỏ, cha mẹ già, người gặp nguy cần ta can thiệp. Và “việc của Trời” không phải cớ để buông xuôi: mưa là của Trời, đắp đê là của người.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b3">Bài 3</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><path d="M14 70 h56 l-8 58 h-40z" fill="#55663a" opacity="1"/><path d="M18 70 q24 -36 48 0" fill="none" stroke="#55663a" stroke-width="3" opacity="1"/><text x="42" y="146" font-size="13" fill="#2f2a22" text-anchor="middle" font-weight="bold">của mình</text><path d="M87 70 h56 l-8 58 h-40z" fill="#55663a" opacity="0.55"/><path d="M91 70 q24 -36 48 0" fill="none" stroke="#55663a" stroke-width="3" opacity="0.55"/><text x="115" y="146" font-size="13" fill="#2f2a22" text-anchor="middle" font-weight="normal">của người</text><path d="M160 70 h56 l-8 58 h-40z" fill="#55663a" opacity="0.3"/><path d="M164 70 q24 -36 48 0" fill="none" stroke="#55663a" stroke-width="3" opacity="0.3"/><text x="188" y="146" font-size="13" fill="#2f2a22" text-anchor="middle" font-weight="normal">của Trời</text><text x="42" y="102" font-size="22" fill="#fffdf3" text-anchor="middle" font-weight="bold">✓</text><text x="115" y="24" font-size="13" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">đây là việc của ai?</text></svg><div class="memo">“Xin cho con sự thanh thản để chấp nhận điều không thể thay đổi, lòng can đảm để thay đổi điều có thể, và trí tuệ để phân biệt hai điều ấy.”<small>Lời cầu nguyện thanh thản, gắn với Reinhold Niebuhr</small></div></aside></section><div class="parth" id="p2" style="color:#a3702a">Phần 2 · Chuyển<span>chuyển hóa tâm</span></div><section class="sec" id="s2-4"><div class="sh"><span class="no" style="background:#a3702a">2.4</span><span>Nhận thức, chấp nhận, thuận phục</span></div>
+<div class="body"><p class="core" style="color:#a3702a">Đi theo dòng nước mà vừa đi vừa cãi với dòng nước, đời người chỉ thành một bán thành phẩm.</p><p>Đọc xong cuốn <i>Thí nghiệm thuận phục</i> của Michael Singer, tác giả thấy xấu hổ. Singer để cuộc sống dẫn mình đi trọn vẹn, còn ông, theo chữ ông dùng, chỉ là một “bán thành phẩm”. Đời ông trông rất giống đời Singer: chưa từng đi xin việc mà lần lượt thành phóng viên, nhà văn, doanh nhân, giảng viên. Nhưng ông thiếu một mảnh nằm ở giữa: chấp nhận. Ông đi theo dòng nước, mà trong lòng vẫn nghĩ lẽ ra nước phải rẽ lối khác.</p><p>Từ đó ông rút ra công thức ba bậc: <b>nhận thức, chấp nhận, thuận phục</b>. Thấy rõ điều đang có; thôi cãi với nó; rồi để cuộc sống dẫn đường thay cái tôi. Thứ tự không đảo được. Nhiều người nhảy thẳng đến chữ “buông”, phẩy tay “thôi kệ”, mà chưa từng đối diện hay xử lý gì. Tác giả gọi đó là buông giả, như người chưa từng nhấc quả tạ mà khoe vừa đặt tạ xuống.</p><p>Ông kể chuyện chàng rể than với bố vợ rằng vợ mình tính này tật nọ. Ông bố vợ gật gù: “Con nói đúng cả. Chính vì vậy nó mới lấy con đấy!” Đời luôn vừa khớp với mình như mảnh ghép vừa khớp với chỗ trống. Không thấy điều đó, ta sống trong chữ “lẽ ra”, lơ lửng giữa không trung. Còn chấp nhận thật sự thì giống đào móng nhà: dám nhìn thẳng điều tồi tệ nhất, móng càng sâu, nhà càng xây được cao.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Thuận phục không phải cam chịu. Chấp nhận rằng một chuyện đã xảy ra không có nghĩa là để nó tiếp diễn; người bị bạo hành cần thoát ra. Và chuyện của Singer mang độ lệch của người thắng: không ai viết sách về người đi theo dòng nước mà chìm.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b4">Bài 4</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><rect x="14" y="128" width="52" height="12" fill="#a3702a" opacity="0.4"/><text x="40" y="122" font-size="11.5" fill="#2f2a22" text-anchor="middle" font-weight="normal">đối diện</text><rect x="66" y="102" width="52" height="38" fill="#a3702a" opacity="0.6000000000000001"/><text x="92" y="96" font-size="11.5" fill="#2f2a22" text-anchor="middle" font-weight="normal">chấp nhận</text><rect x="118" y="76" width="52" height="64" fill="#a3702a" opacity="0.8"/><text x="144" y="70" font-size="11.5" fill="#2f2a22" text-anchor="middle" font-weight="normal">xử lý</text><rect x="170" y="50" width="52" height="90" fill="#a3702a" opacity="1.0"/><text x="196" y="44" font-size="11.5" fill="#2f2a22" text-anchor="middle" font-weight="normal">buông</text><text x="206" y="30" font-size="22" fill="#a3702a" text-anchor="middle" font-weight="bold">→</text><text x="115" y="162" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">thứ tự không đảo được</text></svg><div class="memo">“Đối diện nó, chấp nhận nó, xử lý nó, buông bỏ nó.”<small>Pháp sư Thánh Nghiêm</small></div></aside></section><section class="sec" id="s2-5"><div class="sh"><span class="no" style="background:#a3702a">2.5</span><span>Từ “miễn cưỡng” đến “sẵn lòng”</span></div>
+<div class="body"><p class="core" style="color:#a3702a">Đằng sau phần lớn những cơn mệt vô cớ là một sự miễn cưỡng đang nấp.</p><p>Cậu bé Tom Sawyer bị phạt quét vôi hàng rào đúng ngày thứ Bảy đẹp trời. Cậu làm ra vẻ đây là việc thú vị hiếm có, và đến chiều, cả xóm xếp hàng đem táo, đem diều ra đổi lấy một lượt quét. Mark Twain viết: công việc là cái người ta buộc phải làm, còn trò chơi là cái người ta không buộc phải làm. Cùng một hàng rào; cái khác nằm trong lòng người cầm chổi.</p><p>Kim Duy Thuần từng khoe rằng không ai bắt ông dậy sớm được. Rồi ông đi làm tình nguyện, và người không ai bắt dậy sớm được lại tự dậy từ tờ mờ sáng, cọ nhà vệ sinh, lau sàn mà không thấy mệt. Bài học lớn nhất của những năm ấy là hai chữ <b>sẵn lòng</b> (願意): làm vì lòng mình muốn, không vì bị ép. Và chính ở đó, ông mới gặp mặt sự <b>miễn cưỡng</b> của mình, thứ mà người có quyền hiếm khi phải thấy, vì việc gì họ không muốn thì đã có người khác làm.</p><p>Ông ví sự miễn cưỡng như một tên du kích: nấp trong bóng tối, hiện ra dưới dạng đầu óc lăng xăng, người mệt rã rời, lòng cáu kỉnh vô cớ. Nhưng hễ bị gọi đúng tên là nó tan. Ông cũng thấy những lời nguyện lớn rỗng như cái trống, còn sự sẵn lòng trước từng việc nhỏ mới là đôi chân thật. Cái làm người ta kiệt sức không phải là làm nhiều, mà là làm vì chữ “phải”.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Chữ “sẵn lòng” có thể bị lợi dụng: nơi làm việc bắt người ta làm thêm không lương rồi gọi đó là tận tụy. Và không phải sự miễn cưỡng nào cũng nên dập đi; có khi nó là chuông báo mình đang bị đối xử bất công.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b5">Bài 5</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><path d="M115 132 C60 96 54 54 84 46 C100 42 112 52 115 62 C118 52 130 42 146 46 C176 54 170 96 115 132Z" fill="#a3702a"/><text x="115" y="92" font-size="15" fill="#fffdf3" text-anchor="middle" font-weight="bold">sẵn lòng</text><path d="M24 66 h34 M24 90 h28 M24 114 h34" stroke="#a3702a" stroke-width="3" stroke-dasharray="4 4" opacity=".5"/><path d="M172 66 h34 M178 90 h28 M172 114 h34" stroke="#a3702a" stroke-width="3" stroke-dasharray="4 4" opacity=".5"/><text x="115" y="160" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">lấy sẵn lòng đổi sẵn lòng</text></svg><div class="memo">“Biết điều ấy không bằng thích điều ấy, thích điều ấy không bằng vui với điều ấy.”<small>Khổng Tử, Luận Ngữ</small></div></aside></section><section class="sec" id="s2-6"><div class="sh"><span class="no" style="background:#a3702a">2.6</span><span>Dụng tâm: chất lượng của sự sống</span></div>
+<div class="body"><p class="core" style="color:#a3702a">Chữ “bận” trong tiếng Hán nghĩa là tâm đã vắng nhà.</p><p>Một người trẻ hỏi tác giả điều gì bổ ích nhất trong đời ông. Ông ngồi im khá lâu, rồi nhận ra mọi ký ức sâu đậm nhất, mọi thành tựu lớn nhất, không trừ cái nào, đều là những lúc ông <b>dụng tâm</b> (用心): đặt trọn lòng vào việc đang làm và người đang ở trước mặt. Còn những năm ông làm việc giỏi giang mà lòng để ở đâu đâu thì trôi qua như nước chảy qua cát.</p><p>Ông chỉ ra rằng chữ “bận” (忙) ghép từ bộ “tâm” và chữ “vong”, nghĩa là mất. Ngày nay người ta khoe mình bận như khoe huy chương; người đặt ra chữ ấy mấy nghìn năm trước thì coi nó là lời báo động. Đối nghịch với bận không phải là rảnh, vì người nằm lướt điện thoại cả ngày cũng có thể đang “bận” theo nghĩa ấy. Đối nghịch với bận là có mặt.</p><p>Cách ông đề nghị rất giản dị: đặt tâm vào một chỗ, và chỗ ấy là ý định ban đầu của việc mình làm. Ta họp để ra quyết định đúng, rồi lúc nào không biết đã họp để thắng tranh luận; nấu cơm cho người nhà ăn ngon, rồi nấu cho xong để còn làm việc khác. Việc vẫn được làm, chỉ có tấm lòng đã đi mất. Có mặt trọn với việc đang làm thì việc dù nhiều vẫn không thấy bận, chỉ thấy đầy.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Dụng tâm là chất lượng của sự có mặt, không phải số giờ làm việc; làm đến kiệt sức không phải là dụng tâm. Và một quãng để đầu óc thả lỏng có khi lại giúp nghĩ ra lời giải hay hơn.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b6">Bài 6</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><rect x="30" y="34" width="170" height="92" rx="12" fill="#fffdf3" stroke="#a3702a" stroke-width="3"/><text x="115" y="100" font-size="58" fill="#a3702a" text-anchor="middle" font-weight="normal">忙</text><text x="62" y="60" font-size="13" fill="#6a5f4e" text-anchor="middle" font-weight="normal">忄 tâm</text><text x="170" y="60" font-size="13" fill="#6a5f4e" text-anchor="middle" font-weight="normal">亡 mất</text><text x="115" y="152" font-size="13" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">bận = tâm vắng mặt</text></svg><div class="memo">“Đói thì ăn, mệt thì ngủ.”<small>Lời đáp của một thiền sư khi được hỏi tu thế nào</small></div></aside></section><section class="sec" id="s2-7"><div class="sh"><span class="no" style="background:#a3702a">2.7</span><span>Ba câu thần chú khi gặp nghịch cảnh</span></div>
+<div class="body"><p class="core" style="color:#a3702a">Ngã thì đừng vội đứng dậy; hãy nhặt báu vật dưới đất lên rồi hãy đứng.</p><p>Phần đông chúng ta ngã một cái là bật dậy ngay, phủi quần, nhìn quanh xem ai thấy, rồi đi tiếp như chưa có chuyện gì. Báu vật nằm lại dưới đất, và lần sau ta ngã đúng chỗ ấy. Tác giả thấy hầu hết những bước đột phá trong đời ông đều đến sau một lần ngã, và ngã càng đau thì đột phá càng lớn.</p><p>Ông phân biệt hai cỡ nghịch cảnh. Nghịch cảnh nhỏ thì phương pháp có tác dụng: hỏng máy thì học sửa máy. Nghịch cảnh lớn thì như mớ bòng bong, chuyện tiền dính chuyện người, chuyện người dính chuyện nhà, mọi phương pháp đều bó tay. Lúc ấy chỉ còn một lối ra là chuyển hóa tấm lòng, qua ba cánh cửa: <b>hổ thẹn</b> (“Tôi xin lỗi”), <b>từ bi</b> (“Tôi thương bạn”), <b>biết ơn</b> (“Cảm ơn bạn”). Hai cửa đầu đưa ta ra khỏi nghịch cảnh; cửa thứ ba biến nghịch cảnh thành nơi ta lớn lên, và biến người gây khó thành “quý nhân”.</p><p>Ba câu ấy đứa trẻ lên ba nào cũng được dạy. Người lớn thì vẫn biết nói, chỉ là ngày càng ít khi nói thật lòng: xin lỗi thì kèm chữ “nhưng”, thương thì ngại nói, cảm ơn thì nói với người giao hàng mà quên người ngồi cùng mâm cơm. Lời dặn của tác giả rất đời: đừng tỏ ra thông minh, hãy chịu thật thà.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Người bị bạo hành không cần “cảm ơn bài học” rồi ở lại. Nói mà không có lòng thì ba câu chỉ là khẩu hiệu. Và ép mình lúc nào cũng biết ơn, cũng vui là chối bỏ những cảm xúc rất người.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b7">Bài 7</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><rect x="20" y="22" width="148" height="34" rx="17" fill="#a3702a" opacity="0.45"/><path d="M40 56 l-6 10 l14 -10z" fill="#a3702a" opacity="0.45"/><text x="94" y="44" font-size="14" fill="#fffdf3" text-anchor="middle" font-weight="bold">Tôi xin lỗi</text><rect x="42" y="66" width="148" height="34" rx="17" fill="#a3702a" opacity="0.7"/><path d="M62 100 l-6 10 l14 -10z" fill="#a3702a" opacity="0.7"/><text x="116" y="88" font-size="14" fill="#fffdf3" text-anchor="middle" font-weight="bold">Tôi thương bạn</text><rect x="64" y="110" width="148" height="34" rx="17" fill="#a3702a" opacity="0.95"/><path d="M84 144 l-6 10 l14 -10z" fill="#a3702a" opacity="0.95"/><text x="138" y="132" font-size="14" fill="#fffdf3" text-anchor="middle" font-weight="bold">Cảm ơn bạn</text><text x="115" y="162" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">hổ thẹn · từ bi · biết ơn</text></svg><div class="memo">“Khi ngã, đừng vội đứng dậy; hãy nhìn xem dưới đất có báu vật gì, nhặt lên rồi hãy đứng.”<small>Câu nói được Kim Duy Thuần nhắc lại</small></div></aside></section><section class="sec" id="s2-8"><div class="sh"><span class="no" style="background:#a3702a">2.8</span><span>Hạnh phúc là một quyết định</span></div>
+<div class="body"><p class="core" style="color:#a3702a">Hạnh phúc thế gian luôn kèm chữ “nếu”; pháp hỷ thì không cần chữ “nếu” nào.</p><p>Một người bạn giàu có của tác giả tuyên bố trong bữa tiệc: “Tôi không bao giờ thỏa hiệp.” Cái gì không vừa ý thì anh không chấp nhận. Mà trên đời có quá nhiều thứ không vừa ý, nên dần dần người giàu ấy chỉ còn quanh quẩn với vài người quen, vài nhà hàng quen. Tiền mua được mọi thứ, trừ một thế giới rộng hơn. Tác giả đáp anh một câu: tu tâm chẳng có gì to tát, chỉ là dù chuyện gì xảy ra, mình cũng không để cho mình không vui.</p><p>Ông phân biệt hai thứ niềm vui. Hạnh phúc thế gian luôn đứng sau một chữ “nếu”: vui nếu được tăng lương, nếu con thi đậu, nếu khách ký hợp đồng. Điều kiện xảy ra thì vui được một lúc, rồi chữ “nếu” mới lại mọc lên như cỏ dại. <b>Pháp hỷ</b>, niềm vui đến từ bên trong, thì không cần chữ “nếu” nào. Tác giả thấy con đường tu sửa để đạt niềm vui ấy chậm quá, nên ông chọn lối tắt: quyết định vui trước, rồi để đời sống đi theo quyết định ấy.</p><p>Quyết thì mất một giây, giữ thì mất cả đời. Cách giữ của ông gồm hai chữ: “chào, tạm biệt”. Hễ không vui thì hỏi mình đang nghĩ gì, tìm ra ý nghĩ ấy, rồi tiễn nó ra cửa lịch sự như tiễn một vị khách không mời, không ngồi nói chuyện với nó đến khuya.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Trầm cảm là bệnh, không phải lựa chọn; người đang khổ không có lỗi vì không vui được. Và biến hạnh phúc thành một chỉ tiêu phải đạt lại làm người ta kém vui hơn.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b8">Bài 8</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><circle cx="115" cy="76" r="30" fill="#a3702a"/><line x1="153.0" y1="76.0" x2="167.0" y2="76.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="147.9" y1="95.0" x2="160.0" y2="102.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="134.0" y1="108.9" x2="141.0" y2="121.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="115.0" y1="114.0" x2="115.0" y2="128.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="96.0" y1="108.9" x2="89.0" y2="121.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="82.1" y1="95.0" x2="70.0" y2="102.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="77.0" y1="76.0" x2="63.0" y2="76.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="82.1" y1="57.0" x2="70.0" y2="50.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="96.0" y1="43.1" x2="89.0" y2="31.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="115.0" y1="38.0" x2="115.0" y2="24.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="134.0" y1="43.1" x2="141.0" y2="31.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><line x1="147.9" y1="57.0" x2="160.0" y2="50.0" stroke="#a3702a" stroke-width="3" stroke-linecap="round"/><path d="M103 80 q12 12 24 0" fill="none" stroke="#fffdf3" stroke-width="3" stroke-linecap="round"/><circle cx="105" cy="68" r="3" fill="#fffdf3"/><circle cx="125" cy="68" r="3" fill="#fffdf3"/><text x="115" y="152" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">“chào, tạm biệt” ý nghĩ gây khổ</text></svg><div class="memo">“Mọi thứ đều có thể bị tước khỏi con người, trừ một điều: tự do chọn thái độ của mình trước bất kỳ hoàn cảnh nào.”<small>Viktor Frankl, Đi tìm lẽ sống</small></div></aside></section><div class="parth" id="p3" style="color:#3f5a6b">Phần 3 · Bớt<span>làm phép trừ</span></div><section class="sec" id="s2-9"><div class="sh"><span class="no" style="background:#3f5a6b">2.9</span><span>Phép trừ: tự chấm điểm giảm về 0</span></div>
+<div class="body"><p class="core" style="color:#3f5a6b">Càng tỉnh thì càng tự chấm mình thấp, và điểm thấp ấy mở ra một con đường rộng.</p><p>Tác giả kể rằng hồi chuyên tâm “cộng thêm”, ông tự chấm mình tám mươi điểm. Nay tập trung mỗi ngày bớt đi một chút, ông chỉ tự chấm ba mươi, và thấy thế thật tuyệt vời. Học sinh nào khoe điểm tụt từ tám xuống ba mà kêu tuyệt vời thì phụ huynh phải lo. Nhưng tám mươi điểm là điểm của người đứng dưới chân đồi tưởng mình gần tới đỉnh; ba mươi điểm là điểm của người đã lên đồi và lần đầu thấy cả dãy núi phía sau.</p><p>Ông dựa vào chương 48 <i>Đạo Đức Kinh</i>: theo việc học thì mỗi ngày thêm, theo Đạo thì mỗi ngày bớt. Xã hội dạy ta phép cộng từ năm lên sáu: thêm bằng cấp, kỹ năng, tài sản. Con đường sống đi bằng phép trừ: bớt kiêu ngạo, cố chấp, tự mãn. Ông mượn hình ảnh biển đỏ và biển xanh: phát huy sở trường là bơi trong biển đỏ đông đúc; sửa sở đoản mới là vùng biển xanh, bài tập thật của đời mình.</p><p>Và ông lật ngược một câu tục ngữ: thành công cũng là mẹ của thất bại. Một người bạn của ông từng là hậu vệ dẫn bóng của đội bóng rổ trường, rồi suốt đời diễn lại vai “người cầm bóng, mọi người chạy theo” với mọi cộng sự. Lần nào việc vừa khởi sắc thì cộng sự bỏ đi. Thành công tuổi mười bảy đã thành cái khuôn đúc mọi thất bại tuổi bốn mươi.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Phép trừ không phải tự ti; điểm thấp đến từ việc nâng tiêu chuẩn, không phải coi thường mình. Phát huy sở trường vẫn có giá trị, và tác giả nhắm vào khuyết điểm của tấm lòng, không phải mọi kỹ năng còn thiếu.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b9">Bài 9</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><text x="62" y="92" font-size="46" fill="#c9b79a" text-anchor="middle" font-weight="bold">80</text><path d="M98 76 h34" stroke="#3f5a6b" stroke-width="6" stroke-linecap="round"/><path d="M126 66 l10 10 l-10 10" fill="none" stroke="#3f5a6b" stroke-width="5"/><text x="172" y="92" font-size="46" fill="#3f5a6b" text-anchor="middle" font-weight="bold">30</text><path d="M150 112 q22 -10 44 0" fill="none" stroke="#3f5a6b" stroke-width="2"/><text x="115" y="140" font-size="13" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">mỗi ngày bớt một chút</text><text x="115" y="160" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">điểm thấp mà đường rộng</text></svg><div class="memo">“Vi học nhật ích, vi Đạo nhật tổn (Theo việc học thì mỗi ngày thêm, theo Đạo thì mỗi ngày bớt).”<small>Lão Tử, Đạo Đức Kinh, chương 48</small></div></aside></section><section class="sec" id="s2-10"><div class="sh"><span class="no" style="background:#3f5a6b">2.10</span><span>“Tất cả là lỗi của tôi”</span></div>
+<div class="body"><p class="core" style="color:#3f5a6b">Ai thấy được phần lỗi của mình cũng là người nắm được phần sửa.</p><p>Tác giả từng là “người điều hành tệ nhất” trong nhóm sáng lập, để công ty lỗ liền bảy năm. Rồi cũng công ty ấy trở thành chuẩn mực của cả ngành hơn mười năm sau. Bước ngoặt, theo ông, là một ý nghĩ mà mãi gần đây ông mới gọi được tên: “Hóa ra, tất cả là lỗi của tôi.” Không phải đầu óc nhận, không phải miệng nhận, mà tận đáy lòng thừa nhận đến cùng.</p><p>Câu ấy dễ bị nghe thành tự hành hạ. Ông muốn nói điều khác: nó là một chiếc chìa khóa. Thấy gốc ở mình thì sinh hổ thẹn; hổ thẹn làm ta khiêm cung; nhận lỗi đến đâu thì gánh vác được đến đó; vòng nhận lỗi rộng bao nhiêu thì tấm lòng lớn bấy nhiêu. Người đổ lỗi cho thị trường chỉ còn biết chờ thị trường đổi; người nhận lỗi về mình có ngay việc để làm vào sáng hôm sau.</p><p>Với người lãnh đạo, ông đưa ra một chuỗi tự hỏi. Nhân viên không hiểu giá trị công ty, vì mình nói chưa rõ; nói chưa rõ, vì mình hiểu chưa sâu; hiểu chưa sâu, vì mình chưa làm đủ. Khẩu hiệu trên tường không dạy được ai; một lần sếp chịu thiệt để giữ lời thì dạy được cả công ty. Và một tổ chức mà sếp không bao giờ nhận lỗi thì nhân viên sẽ học rất nhanh một kỹ năng: giấu lỗi.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Câu này không dành cho người bị hại; người bị bạo hành không có lỗi trong điều người khác gây ra. Nhận hết lỗi cũng có thể thành gánh thay, và nhiều lỗi nằm ở hệ thống chứ không ở cá nhân.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b10">Bài 10</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><rect x="17.0" y="20" width="196" height="24" rx="12" fill="#3f5a6b" opacity="0.3"/><text x="115" y="37" font-size="12.5" fill="#2f2a22" text-anchor="middle" font-weight="normal">họ chưa hiểu</text><rect x="30.0" y="50" width="170" height="24" rx="12" fill="#3f5a6b" opacity="0.52"/><text x="115" y="67" font-size="12.5" fill="#2f2a22" text-anchor="middle" font-weight="normal">mình nói chưa rõ</text><rect x="43.0" y="80" width="144" height="24" rx="12" fill="#3f5a6b" opacity="0.74"/><text x="115" y="97" font-size="12.5" fill="#fffdf3" text-anchor="middle" font-weight="normal">mình hiểu chưa sâu</text><rect x="56.0" y="110" width="118" height="24" rx="12" fill="#3f5a6b" opacity="0.96"/><text x="115" y="127" font-size="12.5" fill="#fffdf3" text-anchor="middle" font-weight="normal">mình chưa làm đủ</text><circle cx="115" cy="148" r="9" fill="#7d2f2b"/><text x="150" y="152" font-size="13" fill="#7d2f2b" text-anchor="middle" font-weight="bold">tôi</text></svg><div class="memo">“Làm việc gì không đạt, đều quay về tìm nguyên nhân ở chính mình.”<small>Mạnh Tử</small></div></aside></section><section class="sec" id="s2-11"><div class="sh"><span class="no" style="background:#3f5a6b">2.11</span><span>Không gian và trạng thái</span></div>
+<div class="body"><p class="core" style="color:#3f5a6b">Thiếu thời gian là quả; thiếu không gian mới là nhân.</p><p>Một doanh nhân than với tác giả rằng nhân tài khó tìm, tìm được thì không giữ được, người ở lại thì việc gì cũng chạy lên hỏi. Tác giả xin ngồi dự một buổi họp ở công ty anh: hai tiếng đồng hồ, và về cơ bản chỉ có ông chủ nói. Dưới gốc một cây đại thụ tán rộng, cây con nào cũng còi cọc, không phải vì cây con kém, mà vì không có nắng.</p><p>Tác giả tự nhận ông từng như thế. Ông tự hào mình “nhìn là hiểu, nghe là biết, nói là trúng”, và đó cũng là những năm ông bận tối mắt, người quanh ông chạy như ruồi mất đầu. Ông càng giỏi, họ càng thụ động; họ càng thụ động, ông càng phải giỏi hơn. Ông liệt kê bảy dấu hiệu của người chiếm không gian: phản ứng nhanh, giỏi ăn nói, nhiều ý kiến, thiếu kiên nhẫn, tiêu chuẩn cao, cá tính mạnh, ở vị trí cao. Điều trớ trêu là cả bảy đều là những phẩm chất được khen.</p><p>Không gian còn cần trong đời sống và trong lúc căng thẳng. Nhà càng đắt càng nên để trống, kỳ nghỉ càng quý càng nên để nhàn. Giữa một cơn giận, ông học cách xin “năm phút im lặng” như huấn luyện viên xin hội ý. Vì trạng thái quyết định kết quả: lòng yên thì việc khó cũng xong, lòng loạn thì việc dễ cũng hỏng.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>Trong khủng hoảng, người đứng đầu cần nói rõ và quyết nhanh; không gian mà không có hướng thì thành hỗn loạn. Và “sự nhàn” không chia đều cho mọi người; năm phút tạm dừng có khi là khoảng trống thực tế nhất.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b11">Bài 11</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><path d="M58 44 h114 l-12 86 a14 14 0 0 1 -14 12 h-62 a14 14 0 0 1 -14 -12z" fill="#fffdf3" stroke="#3f5a6b" stroke-width="4"/><path d="M172 64 q30 4 22 30 q-6 18 -30 18" fill="none" stroke="#3f5a6b" stroke-width="4"/><text x="115" y="96" font-size="15" fill="#3f5a6b" text-anchor="middle" font-weight="normal" font-style="italic">khoảng trống</text><text x="115" y="162" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">nhờ chỗ trống mà chén dùng được</text></svg><div class="memo">“Nhồi đất làm chén, nhờ chỗ trống bên trong mà chén dùng được.”<small>Lão Tử, Đạo Đức Kinh, chương 11</small></div></aside></section><div class="parth" id="p4" style="color:#9b3d55">Phần 4 · Về<span>trở lại như trẻ thơ</span></div><section class="sec" id="s2-12"><div class="sh"><span class="no" style="background:#9b3d55">2.12</span><span>Như trẻ thơ, trở về tuổi thơ</span></div>
+<div class="body"><p class="core" style="color:#9b3d55">Học sống đến cuối là trở về như trẻ thơ, nhưng ở một tầng cao hơn.</p><p>Năm năm tuổi, cậu bé Kim Duy Thuần đội chiếc mũ rơm to đi học về thì trời đổ mưa. Người qua đường nấp dưới mái hiên, còn cậu vẫn ngân nga đi thong thả. Hai người cầm ô chỉ vào cậu mà cười. Cậu nghĩ: mình được Trời sai xuống trần gian, hai người này cũng được Trời sai đến để thử mình; họ giả vờ không biết mình là ai, thì mình cũng không vạch mặt họ. Rồi cậu đi tiếp trong mưa, thầm tự hào. Hơn năm mươi năm sau, ông đặt ký ức ấy ở cuối sách, như câu trả lời cho câu hỏi ở trang đầu.</p><p>Ông kể về một bậc tu hành ngoài chín mươi tuổi, những năm cuối bệnh nặng phải được chăm “như một đứa trẻ”. Trải nghiệm ấy tước đi mọi danh dự, địa vị vun đắp cả đời, và giúp vị ấy hiểu lời Phúc Âm: nếu không trở nên như trẻ nhỏ thì sẽ chẳng được vào Nước Trời. Tác giả rút ra bài học lớn nhất đời người: nỗ lực để có được, rồi có thể buông bất cứ lúc nào. Người học được bài này thì không phải đợi đến giường bệnh.</p><p>Thiền sư Thanh Nguyên Duy Tín đời Tống kể rằng trước khi học thiền, ông thấy núi là núi; khi học, núi không phải là núi; khi ngộ, núi lại là núi. Đứa trẻ năm tuổi và ông lão ngộ đạo cùng thấy núi là núi. Nhưng ông lão đã đi hết một vòng. Trở về không phải là quay lui, mà là về đúng chỗ cũ ở tầng cao hơn.</p>
+<div class="crit"><b>ĐỌC TỈNH TÁO</b>“Như trẻ thơ” không phải là trẻ con hay vô trách nhiệm. Không phải ai cũng có một tuổi thơ êm đềm để quay về; trở về ở đây là trở về những phẩm chất, không phải hoàn cảnh.</div>
+<div class="deep">Đọc sâu: <a href="index.html#b12">Bài 12</a> ở bản đầy đủ</div></div>
+<aside><svg viewBox="0 0 230 168" role="img" aria-label="Minh họa"><path d="M6 118 L40 60 L74 118Z" fill="#9b3d55" opacity="1" stroke="#9b3d55" stroke-width="2"/><text x="40" y="138" font-size="12" fill="#2f2a22" text-anchor="middle" font-weight="normal">núi là núi</text><path d="M81 118 L115 60 L149 118Z" fill="none" opacity="0.35" stroke="#9b3d55" stroke-width="2" stroke-dasharray="5 4"/><text x="115" y="138" font-size="12" fill="#2f2a22" text-anchor="middle" font-weight="normal">không là núi</text><path d="M156 118 L190 50 L224 118Z" fill="#9b3d55" opacity="1" stroke="#9b3d55" stroke-width="2"/><text x="190" y="138" font-size="12" fill="#2f2a22" text-anchor="middle" font-weight="normal">lại là núi</text><path d="M78 36 q37 -22 74 0" fill="none" stroke="#9b3d55" stroke-width="2"/><path d="M146 30 l7 6 l-9 3" fill="none" stroke="#9b3d55" stroke-width="2"/><text x="115" y="160" font-size="12" fill="#6a5f4e" text-anchor="middle" font-weight="normal" font-style="italic">trở về ở tầng cao hơn</text></svg><div class="memo">“Trong tâm người mới bắt đầu có nhiều khả năng; trong tâm chuyên gia thì có ít.”<small>Shunryu Suzuki, Thiền tâm, sơ tâm</small></div></aside></section><h2 class="sec-h" id="s3">3. VÒNG BỐN PHẦN: THẤY · CHUYỂN · BỚT · VỀ</h2><div class="vong"><div><svg viewBox="0 0 640 470" role="img" aria-label="Vòng bốn phần"><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d2f2b"/></marker></defs><path d="M385.9 90.0 A162 162 0 0 1 468.0 172.1" fill="none" stroke="#7d2f2b" stroke-width="3" marker-end="url(#ar)"/><path d="M468.0 303.9 A162 162 0 0 1 385.9 386.0" fill="none" stroke="#7d2f2b" stroke-width="3" marker-end="url(#ar)"/><path d="M254.1 386.0 A162 162 0 0 1 172.0 303.9" fill="none" stroke="#7d2f2b" stroke-width="3" marker-end="url(#ar)"/><path d="M172.0 172.1 A162 162 0 0 1 254.1 90.0" fill="none" stroke="#7d2f2b" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#ar)"/><circle cx="320" cy="238" r="78" fill="#7d2f2b"/><text x="320" y="230" font-size="20" fill="#fff8ec" text-anchor="middle" font-weight="bold">HỌC SỐNG</text><text x="320" y="256" font-size="20" fill="#fff8ec" text-anchor="middle" font-weight="bold">CHO TỐT</text><text x="320" y="280" font-size="12.5" fill="#f3dfc0" text-anchor="middle" font-weight="normal" font-style="italic">một việc duy nhất</text><a href="#p1"><rect x="238.0" y="40.0" width="164" height="72" rx="14" fill="#55663a"/><text x="320.0" y="66.0" font-size="15" fill="#fff8ec" text-anchor="middle" font-weight="bold">PHẦN 1 · THẤY</text><text x="320.0" y="85.0" font-size="12.5" fill="#fff8ec" text-anchor="middle" font-weight="normal" font-style="italic">nhìn ra chính mình</text><text x="320.0" y="103.0" font-size="12" fill="#fff8ec" text-anchor="middle" font-weight="normal">ý 1–3</text></a><a href="#p2"><rect x="400.0" y="202.0" width="164" height="72" rx="14" fill="#a3702a"/><text x="482.0" y="228.0" font-size="15" fill="#fff8ec" text-anchor="middle" font-weight="bold">PHẦN 2 · CHUYỂN</text><text x="482.0" y="247.0" font-size="12.5" fill="#fff8ec" text-anchor="middle" font-weight="normal" font-style="italic">chuyển hóa tâm</text><text x="482.0" y="265.0" font-size="12" fill="#fff8ec" text-anchor="middle" font-weight="normal">ý 4–8</text></a><a href="#p3"><rect x="238.0" y="364.0" width="164" height="72" rx="14" fill="#3f5a6b"/><text x="320.0" y="390.0" font-size="15" fill="#fff8ec" text-anchor="middle" font-weight="bold">PHẦN 3 · BỚT</text><text x="320.0" y="409.0" font-size="12.5" fill="#fff8ec" text-anchor="middle" font-weight="normal" font-style="italic">làm phép trừ</text><text x="320.0" y="427.0" font-size="12" fill="#fff8ec" text-anchor="middle" font-weight="normal">ý 9–11</text></a><a href="#p4"><rect x="76.0" y="202.0" width="164" height="72" rx="14" fill="#9b3d55"/><text x="158.0" y="228.00000000000003" font-size="15" fill="#fff8ec" text-anchor="middle" font-weight="bold">PHẦN 4 · VỀ</text><text x="158.0" y="247.00000000000003" font-size="12.5" fill="#fff8ec" text-anchor="middle" font-weight="normal" font-style="italic">trở lại như trẻ thơ</text><text x="158.0" y="265.0" font-size="12" fill="#fff8ec" text-anchor="middle" font-weight="normal">ý 12</text></a><text x="150" y="440" font-size="13" fill="#7d2f2b" text-anchor="middle" font-weight="normal" font-style="italic">↺ trở lại “Thấy” ở tầng cao hơn</text></svg></div><div class="howbox"><h3>Đọc vòng tròn thế nào?</h3><p><b>Đi theo chiều kim đồng hồ</b>, bắt đầu từ Phần 1 ở phía trên: muốn đổi thì trước hết phải <i>thấy</i> mình (ý 1–3); thấy rồi mới <i>chuyển</i> được tâm (ý 4–8); tâm chuyển thì tự nhiên biết <i>bớt</i> (ý 9–11); bớt đến cùng thì <i>về</i> lại sự hồn nhiên ban đầu (ý 12).</p><p><b>Ở tâm vòng là “Học sống cho tốt”</b>, việc duy nhất của đời người. Mười hai ý chỉ là mười hai cách tập làm việc ấy.</p><p><b>Mũi tên từ “Về” trở lại “Thấy”</b> không khép thành vòng tròn phẳng mà đi lên như cầu thang xoắn: người đã “về” bắt đầu một vòng thấy mới, ở một tầng cao hơn. Đây là ý chính của Bài 13 trong bản đầy đủ: các mặt đối lập (thêm và bớt, thành và bại, nhấc lên và buông xuống) không loại trừ nhau, mà chuyển hóa vào nhau.</p></div></div><h2 class="sec-h" id="s4">4. ĐỌC TIẾP · TÌM HIỂU THÊM</h2><div class="lvs"><a class="lv" href="tang1.html#top"><b>Tầng 1 · Câu chuyện · 40 phút</b>Tám đêm tháng Giêng ở phố cổ Hội An, qua đó gặp mười hai ý của cả cuốn sách.</a><a class="lv on" href="tang2.html#top"><b>Tầng 2 · 30 phút</b>Mỗi ý một trang ngắn: giải thích, ví dụ, đọc tỉnh táo.</a><a class="lv" href="index.html#b0"><b>Tầng 3 · Bản đầy đủ</b>Mười bốn bài tiểu luận, mỗi bài ba phần, đọc chừng 8 phút.</a></div></main><footer>Nhân sinh chỉ có một việc · Tầng 2 / 3 · Biên soạn cùng Claude</footer><button type="button" class="toc-btn" id="btnToc"><span>☰</span>MỤC LỤC</button>
+<div id="scrim"></div><aside id="drawer" aria-label="Mục lục"><div class="dh"><b>Mục lục</b><button type="button" class="x" id="btnClose" aria-label="Đóng">×</button></div>
+<ol><li><a href="#s1">1. Sách này để làm gì?</a></li><li><a href="#s2">2. Mười hai ý trụ cột</a><ol><li><a href="#s2-1">2.1 Giác sát: cái tôi vô hình</a></li><li><a href="#s2-2">2.2 Ý niệm là gốc của họa phúc</a></li><li><a href="#s2-3">2.3 Ba loại việc: của mình, của người, của Trời</a></li><li><a href="#s2-4">2.4 Nhận thức, chấp nhận, thuận phục</a></li><li><a href="#s2-5">2.5 Từ “miễn cưỡng” đến “sẵn lòng”</a></li><li><a href="#s2-6">2.6 Dụng tâm: chất lượng của sự sống</a></li><li><a href="#s2-7">2.7 Ba câu thần chú khi gặp nghịch cảnh</a></li><li><a href="#s2-8">2.8 Hạnh phúc là một quyết định</a></li><li><a href="#s2-9">2.9 Phép trừ: tự chấm điểm giảm về 0</a></li><li><a href="#s2-10">2.10 “Tất cả là lỗi của tôi”</a></li><li><a href="#s2-11">2.11 Không gian và trạng thái</a></li><li><a href="#s2-12">2.12 Như trẻ thơ, trở về tuổi thơ</a></li></ol></li><li><a href="#s3">3. Vòng bốn phần</a></li><li><a href="#s4">4. Đọc tiếp · tìm hiểu thêm</a></li></ol><div class="ext"><ol><li><a href="tang1.html#top">Sang Tầng 1 · Câu chuyện</a></li><li><a href="index.html#b0">Sang Tầng 3 · Bản đầy đủ</a></li><li><a href="index.html#chon-tang">Về chỗ chọn ba tầng</a></li></ol></div></aside>
+<a class="back3d" id="kwBackBtn" href="tang1.html" title="Quay lại đúng chỗ đang đọc ở Tầng 1"><span class="ic">↩</span>TẦNG 1</a><a class="home3d" href="index.html#chon-tang" title="Về chỗ chọn ba tầng"><span class="ic">⌂</span>HOME</a>
+<script>(function(){var b=document.getElementById('kwBackBtn');var u=null;try{u=sessionStorage.getItem('kwBack');}catch(e){}if(u&&location.pathname.indexOf('tang1')<0){b.href=u;b.classList.add('show');}b.addEventListener('click',function(){try{sessionStorage.removeItem('kwBack');}catch(e){}});})();</script><script>(function(){
+ var d=document.getElementById('drawer'),s=document.getElementById('scrim');
+ function o(){d.classList.add('open');s.classList.add('open');}
+ function c(){d.classList.remove('open');s.classList.remove('open');}
+ document.getElementById('btnToc').addEventListener('click',o);
+ document.getElementById('btnClose').addEventListener('click',c);
+ s.addEventListener('click',c);
+ d.addEventListener('click',function(e){if(e.target.closest('a'))c();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')c();});
+})();</script><script>(function(){
+ try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+ var fromHome=false;try{fromHome=sessionStorage.getItem('kwHome')==='1';sessionStorage.removeItem('kwHome');}catch(e){}
+ function top(){window.scrollTo(0,0);}
+ if(location.hash==='#chon-tang'&&!fromHome){try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}top();window.addEventListener('load',top);}
+ else if(!location.hash){top();window.addEventListener('load',top);}
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.home3d, a[href$="#chon-tang"]');if(a){try{sessionStorage.setItem('kwHome','1');}catch(err){}}},true);
+})();</script><!--SUA-BEGIN-->
+<style id="sua-style">
+#suabar{position:fixed;left:14px;bottom:18px;z-index:9999;display:flex;flex-direction:column;gap:8px;font-family:"Times New Roman",serif}
+#suabar button{font:bold 18.3px "Times New Roman",serif;letter-spacing:.04em;padding:11px 16px;border-radius:24px;border:1px solid #2b4f4c;cursor:pointer;color:#fff;background:#2f6f6a;box-shadow:0 4px 0 #1e4744,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.img{background:#55663a;border-color:#3a4727;box-shadow:0 4px 0 #3a4727,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.del{background:#6a5f4e;border-color:#4a4134;box-shadow:0 4px 0 #4a4134,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.save{background:#a3702a;border-color:#6e4a18;box-shadow:0 4px 0 #6e4a18,0 6px 12px rgba(0,0,0,.25)}
+#suabar button.off{background:#7d2f2b;border-color:#5e1c18;box-shadow:0 4px 0 #5e1c18,0 6px 12px rgba(0,0,0,.25)}
+#suabar .note{background:#fffdf3;border:1px solid #e2d4a8;border-radius:10px;padding:8px 12px;font-size:17.1px;max-width:260px;line-height:1.4;color:#2f2a22;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+body.sua-on [data-sid]:hover{outline:2px dashed #a3702a;outline-offset:2px}
+body.sua-on [data-sid]:focus-within{outline:2px solid #2f6f6a}
+body.sua-on .sua-changed{background:#fff3c4}
+#suafmt{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:9999;display:none;flex-wrap:wrap;align-items:center;gap:6px;max-width:min(760px,calc(100vw - 340px));background:#fffdf3;border:1px solid #e2d4a8;border-radius:14px;padding:8px 10px;box-shadow:0 4px 16px rgba(0,0,0,.2);font:17.1px "Times New Roman",serif;color:#2f2a22}
+#suafmt .lb{font-weight:bold;margin-right:2px}
+#suafmt button{font:bold 18.3px "Times New Roman",serif;min-width:34px;height:34px;padding:0 8px;border:1px solid #cdbf94;border-radius:8px;background:#fff;color:#2f2a22;cursor:pointer}
+#suafmt button:hover{background:#f6ecd0}
+#suafmt select{font:17.1px "Times New Roman",serif;height:34px;border:1px solid #cdbf94;border-radius:8px;background:#fff;padding:0 4px}
+#suafmt .sw{width:26px;min-width:26px;height:26px;padding:0;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #bbb}
+#suafmt .sep{width:1px;height:26px;background:#e2d4a8;margin:0 2px}
+@media (max-width:900px){#suafmt{top:56px;bottom:auto;max-width:calc(100vw - 20px)}}
+@media print{#suabar,#suafmt{display:none}}
+</style>
+<script id="sua-script">
+(function(){
+  var local = location.protocol === 'file:' || /[?&]sua=1/.test(location.search);
+  if (!local) return;
+  var BL = 'h1,h2,h3,h4,h5,h6,p,li,td,th,figcaption,blockquote,dt,dd,div';
+  function leaves(){
+    return [].filter.call(document.body.querySelectorAll(BL), function(e){
+      return !e.closest('#suabar,#suafmt,script,style,svg,noscript') && !e.querySelector(BL) && (e.textContent.trim() || e.querySelector('img'));
+    });
+  }
+  var P = {};
+  var seq = 0, orig = {}, editing = false, dirty = false;
+  function clean(h){ return h.replace(/\s(data-sid|contenteditable|spellcheck)="[^"]*"/g, '').replace(/\s?class="sua-changed"/g, ''); }
+  function init(){
+    var dataEl = document.getElementById('sua-data');
+    try { if (dataEl) P = JSON.parse(dataEl.textContent); } catch(err) {}
+    var L = leaves();
+    L.forEach(function(e){ var s = +e.getAttribute('data-sid'); if (s > seq) seq = s; });
+    Object.keys(P).forEach(function(s){ if (+s > seq) seq = +s; });
+    L.forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (!s || orig[s]) { seq++; s = String(seq); e.setAttribute('data-sid', s); }
+      orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+    });
+  }
+  function collect(){
+    var seen = {}, prev = null, n = 0;
+    leaves().forEach(function(e){
+      var s = e.getAttribute('data-sid');
+      if (s && !seen[s] && orig[s]) {
+        seen[s] = 1;
+        if (e.innerHTML !== orig[s].html) {
+          var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+          p.after = clean(e.innerHTML);
+        }
+        prev = s;
+      } else {
+        seq++; s = String(seq); e.setAttribute('data-sid', s);
+        var cl = (e.className || '').replace('sua-changed', '').trim();
+        P[s] = { before: null, tag: e.tagName.toLowerCase(), anchor: prev, after: clean(e.innerHTML) };
+        if (cl) P[s].cls = cl;
+        if (prev) P[s].anchorText = (P[prev] && P[prev].before != null) ? P[prev].before : (orig[prev] ? orig[prev].text : null);
+        if (e.getAttribute('style')) P[s].style = e.getAttribute('style');
+        orig[s] = { html: e.innerHTML, text: e.textContent, tag: e.tagName.toLowerCase() };
+        seen[s] = 1; prev = s;
+      }
+    });
+    Object.keys(orig).forEach(function(s){
+      if (seen[s]) return;
+      if (P[s] && P[s].before === null) { delete P[s]; return; }
+      var p = P[s] || (P[s] = { before: orig[s].text, tag: orig[s].tag });
+      p.deleted = true;
+    });
+    Object.keys(P).forEach(function(s){ n++; });
+    return n;
+  }
+  function save(){
+    var n = collect();
+    var root = document.documentElement.cloneNode(true);
+    var bar = root.querySelector('#suabar'); if (bar) bar.remove(); var fm = root.querySelector('#suafmt'); if (fm) fm.remove();
+    var b = root.querySelector('body'); b.removeAttribute('contenteditable'); b.classList.remove('sua-on');
+    [].forEach.call(root.querySelectorAll('.sua-changed'), function(e){ e.classList.remove('sua-changed'); if (!e.className) e.removeAttribute('class'); });
+    var old = root.querySelector('#sua-data'); if (old) old.remove();
+    var d = document.createElement('script'); d.type = 'application/json'; d.id = 'sua-data';
+    d.textContent = JSON.stringify(P).replace(/</g, '\\u003c');
+    root.querySelector('body').appendChild(d);
+    var html = '<!DOCTYPE html>\n' + root.outerHTML;
+    var name = (location.pathname.split('/').pop() || 'trang.html').replace(/(-DA-SUA)?\.html?$/i, '') + '-DA-SUA.html';
+    var blob = new Blob([html], { type: 'text/html' });
+    function fallback(){
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      dirty = false;
+      note('Đã lưu tệp <b>' + name + '</b> (' + n + ' chỗ sửa) vào thư mục <b>Downloads (Tải về)</b>. Bấm Ctrl+J để xem. Gửi tệp này vào chat cho Claude.');
+    }
+    if (window.showSaveFilePicker) {
+      window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Trang HTML', accept: { 'text/html': ['.html'] } }] })
+        .then(function(h){ return h.createWritable().then(function(w){ return w.write(blob).then(function(){ return w.close(); }); }).then(function(){
+          dirty = false;
+          note('Đã lưu tệp <b>' + h.name + '</b> (' + n + ' chỗ sửa) vào đúng thư mục bạn vừa chọn. Gửi tệp này vào chat cho Claude.');
+        }); })
+        .catch(function(err){ if (err && err.name === 'AbortError') { note('Bạn đã bấm Hủy, chưa lưu. Bấm <b>💾 LƯU</b> lại khi sẵn sàng.'); } else { fallback(); } });
+    } else { fallback(); }
+  }
+  var bar, btnEdit, btnSave, btnImg, btnDel, fileIn, noteEl, lastRange = null;
+  document.addEventListener('selectionchange', function(){
+    if (!editing) return;
+    var sel = window.getSelection();
+    if (sel && sel.rangeCount && !(sel.anchorNode && sel.anchorNode.parentElement && sel.anchorNode.parentElement.closest('#suabar,#suafmt'))) lastRange = sel.getRangeAt(0).cloneRange();
+  });
+  function curLeaf(){
+    var n = lastRange && lastRange.startContainer; if (!n) return null;
+    var el = n.nodeType === 1 ? n : n.parentElement;
+    return el && el.closest('[data-sid]');
+  }
+  function removeBox(){
+    var n = lastRange && lastRange.startContainer;
+    var el = n && (n.nodeType === 1 ? n : n.parentElement);
+    if (!el || el.closest('#suabar,#suafmt')) { note('Hãy bấm vào khung hoặc đoạn muốn xóa trước, rồi bấm <b>🗑 XÓA KHUNG</b>.'); return; }
+    function desc(x){ var t = (x.innerText || x.textContent || '').replace(/\s+/g, ' ').trim(); return x.querySelector('img') && !t ? 'hình này' : (t ? '«' + t.slice(0, 60) + (t.length > 60 ? '…' : '') + '»' : 'khung trống này'); }
+    var outer = el.closest('aside, figure, blockquote, .sua-img, .kbox, .callout, .tip, .chars, .guide2');
+    var inner = el.closest('li, p, h1, h2, h3, h4, h5, h6, td, [data-sid]');
+    var box = null;
+    if (outer && outer !== document.body) {
+      if (window.confirm('Xóa CẢ KHUNG ' + desc(outer) + '?')) box = outer;
+      else if (inner && inner !== outer && outer.contains(inner) && window.confirm('Chỉ xóa ĐOẠN ' + desc(inner) + '?')) box = inner;
+      else return;
+    } else if (inner && inner !== document.body) {
+      if (!window.confirm('Xóa ' + desc(inner) + '?')) return;
+      box = inner;
+    } else { note('Không tìm thấy khung để xóa ở chỗ này.'); return; }
+    box.parentNode.removeChild(box);
+    dirty = true; lastRange = null;
+    note('Đã xóa. Muốn lấy lại: bấm Ctrl+Z ngay, hoặc mở lại tệp trước khi lưu. Xong bấm <b>💾 LƯU</b>.');
+  }
+  function insertImage(file){
+    var leaf = curLeaf();
+    if (!leaf) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi chèn hình lại.'); return; }
+    var rd = new FileReader();
+    rd.onload = function(){
+      var im = new Image();
+      im.onload = function(){
+        var W = Math.min(1100, im.naturalWidth), H = Math.round(im.naturalHeight * W / im.naturalWidth);
+        var c = document.createElement('canvas'); c.width = W; c.height = H;
+        var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(im, 0, 0, W, H);
+        var url = c.toDataURL('image/jpeg', 0.82);
+        var cap = window.prompt('Chú thích dưới hình (có thể để trống):', '') || '';
+        var p = document.createElement('p'); p.className = 'sua-img';
+        p.setAttribute('style', 'text-align:center;margin:1.2em 0');
+        p.innerHTML = '<img src="' + url + '" alt="' + cap.replace(/"/g, '&quot;') + '" style="max-width:100%;height:auto;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.18)">' + (cap ? '<br><i style="font-size:.9em;color:#6a5f4e">' + cap.replace(/</g, '&lt;') + '</i>' : '');
+        leaf.parentNode.insertBefore(p, leaf.nextSibling);
+        p.classList.add('sua-changed'); dirty = true;
+        note('Đã chèn hình bên dưới đoạn bạn chọn. Muốn bỏ hình: bấm vào hình rồi nhấn Delete. Xong bấm <b>💾 LƯU</b>.');
+      };
+      im.src = rd.result;
+    };
+    rd.readAsDataURL(file);
+  }
+
+  var fmt;
+  function restore(){
+    if (!lastRange) return false;
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(lastRange); return true;
+  }
+  function cmd(name, val, css){
+    if (!restore()) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi trước, rồi mới chọn màu, cỡ chữ hay kiểu chữ.'); return; }
+    if (lastRange.collapsed && name !== 'removeFormat') { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi (kéo chuột qua chữ), rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, css !== false);
+    document.execCommand(name, false, val);
+    dirty = true;
+    var sel = window.getSelection(); if (sel.rangeCount) lastRange = sel.getRangeAt(0).cloneRange();
+  }
+  function setSize(px){
+    if (!restore() || lastRange.collapsed) { note('Hãy <b>bôi đen</b> đoạn chữ muốn đổi cỡ, rồi chọn lại.'); return; }
+    document.execCommand('styleWithCSS', false, false);
+    document.execCommand('fontSize', false, '7');
+    [].forEach.call(document.querySelectorAll('font[size="7"]'), function(f){
+      var sp = document.createElement('span'); sp.style.fontSize = px + 'px'; sp.style.lineHeight = '1.5';
+      while (f.firstChild) sp.appendChild(f.firstChild);
+      f.parentNode.replaceChild(sp, f);
+    });
+    dirty = true;
+  }
+  function buildFmt(){
+    fmt = document.createElement('div'); fmt.id = 'suafmt'; fmt.setAttribute('contenteditable', 'false');
+    function btn(label, title, fn, cls, bg){
+      var b = document.createElement('button'); b.type = 'button'; b.innerHTML = label; b.title = title; if (cls) b.className = cls; if (bg) b.style.background = bg;
+      b.onmousedown = function(e){ e.preventDefault(); }; b.onclick = fn; fmt.appendChild(b); return b;
+    }
+    function sel(title, opts, fn){
+      var x = document.createElement('select'); x.title = title;
+      opts.forEach(function(o){ var op = document.createElement('option'); op.value = o[0]; op.textContent = o[1]; x.appendChild(op); });
+      x.onchange = function(){ if (x.value) fn(x.value); x.selectedIndex = 0; }; fmt.appendChild(x); return x;
+    }
+    function sep(){ var d = document.createElement('span'); d.className = 'sep'; fmt.appendChild(d); }
+    var lb = document.createElement('span'); lb.className = 'lb'; lb.textContent = 'Chữ:'; fmt.appendChild(lb);
+    btn('<b>B</b>', 'In đậm (Ctrl+B)', function(){ cmd('bold', null, false); });
+    btn('<i>I</i>', 'In nghiêng (Ctrl+I)', function(){ cmd('italic', null, false); });
+    btn('<u>U</u>', 'Gạch dưới (Ctrl+U)', function(){ cmd('underline', null, false); });
+    sep();
+    sel('Cỡ chữ', [['', 'Cỡ chữ'], ['15', 'Nhỏ (15)'], ['17', 'Hơi nhỏ (17)'], ['19', 'Vừa (19)'], ['22', 'To (22)'], ['26', 'Rất to (26)'], ['32', 'Tiêu đề (32)']], function(v){ setSize(v); });
+    sel('Kiểu chữ', [['', 'Kiểu chữ'], ['Times New Roman', 'Times New Roman'], ['Arial', 'Arial'], ['Tahoma', 'Tahoma'], ['Verdana', 'Verdana'], ['Georgia', 'Georgia'], ['Segoe UI', 'Segoe UI']], function(v){ cmd('fontName', v); });
+    sep();
+    var lb2 = document.createElement('span'); lb2.className = 'lb'; lb2.textContent = 'Màu:'; fmt.appendChild(lb2);
+    [['#2f2a22', 'Đen'], ['#7d2f2b', 'Đỏ rượu'], ['#c0392b', 'Đỏ tươi'], ['#a3702a', 'Vàng đất'], ['#55663a', 'Xanh rêu'], ['#2f6f6a', 'Xanh ngọc'], ['#2c5d8a', 'Xanh dương'], ['#5b3f63', 'Tím mận']].forEach(function(c){
+      btn('', 'Chữ màu ' + c[1], function(){ cmd('foreColor', c[0]); }, 'sw', c[0]);
+    });
+    sep();
+    btn('<span style="background:#fff1a8;padding:0 4px">Tô vàng</span>', 'Tô nền vàng cho chữ', function(){ cmd('hiliteColor', '#fff1a8'); });
+    btn('Xóa định dạng', 'Bỏ màu, cỡ, kiểu chữ của đoạn đang bôi đen', function(){ cmd('removeFormat', null, false); });
+    document.body.appendChild(fmt);
+  }
+  function note(h){ noteEl.innerHTML = h; noteEl.style.display = h ? 'block' : 'none'; }
+  function toggle(){
+    editing = !editing;
+    document.body.contentEditable = editing ? 'true' : 'false';
+    document.body.spellcheck = false;
+    document.body.classList.toggle('sua-on', editing);
+    bar.setAttribute('contenteditable', 'false');
+    btnEdit.textContent = editing ? '✓ XONG SỬA' : '✎ SỬA';
+    btnEdit.className = editing ? 'off' : '';
+    btnSave.style.display = editing || dirty ? 'block' : 'none';
+    btnImg.style.display = editing ? 'block' : 'none';
+    btnDel.style.display = editing ? 'block' : 'none';
+    if (fmt) fmt.style.display = editing ? 'flex' : 'none';
+    note(editing ? 'Bấm vào chữ bất kỳ để sửa, như sửa Word. Ctrl+Z để hoàn tác. Đổi màu, cỡ, kiểu chữ: <b>bôi đen</b> chữ rồi chọn trên thanh <b>Chữ / Màu</b>. Thêm hình: bấm vào đoạn văn rồi bấm <b>🖼 CHÈN HÌNH</b>. Xóa một khung hay đoạn (kể cả khung trống): bấm vào nó rồi bấm <b>🗑 XÓA KHUNG</b> (hoặc dán hình bằng Ctrl+V). Xong bấm <b>💾 LƯU</b>.' : '');
+  }
+  function build(){
+    bar = document.createElement('div'); bar.id = 'suabar'; bar.setAttribute('contenteditable', 'false');
+    noteEl = document.createElement('div'); noteEl.className = 'note'; noteEl.style.display = 'none';
+    btnEdit = document.createElement('button'); btnEdit.textContent = '✎ SỬA'; btnEdit.onclick = toggle;
+    btnSave = document.createElement('button'); btnSave.className = 'save'; btnSave.textContent = '💾 LƯU'; btnSave.style.display = 'none'; btnSave.onclick = save;
+    fileIn = document.createElement('input'); fileIn.type = 'file'; fileIn.accept = 'image/*'; fileIn.style.display = 'none';
+    fileIn.onchange = function(){ if (fileIn.files[0]) insertImage(fileIn.files[0]); fileIn.value = ''; };
+    btnImg = document.createElement('button'); btnImg.className = 'img'; btnImg.textContent = '🖼 CHÈN HÌNH'; btnImg.style.display = 'none';
+    btnImg.onmousedown = function(e){ e.preventDefault(); };
+    btnImg.onclick = function(){ if (!curLeaf()) { note('Hãy bấm vào đoạn văn mà bạn muốn đặt hình <b>ngay bên dưới</b>, rồi bấm 🖼 CHÈN HÌNH.'); return; } fileIn.click(); };
+    btnDel = document.createElement('button'); btnDel.className = 'del'; btnDel.textContent = '🗑 XÓA KHUNG'; btnDel.style.display = 'none';
+    btnDel.onmousedown = function(e){ e.preventDefault(); }; btnDel.onclick = removeBox;
+    bar.appendChild(noteEl); bar.appendChild(btnDel); bar.appendChild(btnImg); bar.appendChild(btnSave); bar.appendChild(btnEdit); bar.appendChild(fileIn);
+    document.body.appendChild(bar);
+  }
+  document.addEventListener('click', function(e){
+    if (!editing) return;
+    var a = e.target.closest && e.target.closest('a');
+    if (a && !a.closest('#suabar,#suafmt')) { e.preventDefault(); }
+  }, true);
+  document.addEventListener('input', function(e){
+    if (!editing) return;
+    dirty = true;
+    var el = e.target.nodeType === 1 ? e.target : e.target.parentElement;
+    var sel = window.getSelection(); var n = sel && sel.anchorNode;
+    var leaf = n && (n.nodeType === 1 ? n : n.parentElement); leaf = leaf && leaf.closest('[data-sid]');
+    if (leaf) leaf.classList.add('sua-changed');
+  }, true);
+  document.addEventListener('paste', function(e){
+    if (!editing) return;
+    e.preventDefault();
+    var cd = e.clipboardData || window.clipboardData;
+    var items = cd && cd.items ? [].slice.call(cd.items) : [];
+    var imgItem = items.filter(function(it){ return it.kind === 'file' && /^image\//.test(it.type); })[0];
+    if (imgItem) { insertImage(imgItem.getAsFile()); return; }
+    var t = cd.getData('text/plain');
+    document.execCommand('insertText', false, t);
+  }, true);
+  document.addEventListener('drop', function(e){
+    if (!editing) return;
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    e.preventDefault();
+    if (f && /^image\//.test(f.type)) {
+      var r = document.caretRangeFromPoint && document.caretRangeFromPoint(e.clientX, e.clientY);
+      if (r) lastRange = r;
+      insertImage(f);
+    }
+  }, true);
+  document.addEventListener('dragover', function(e){ if (editing) e.preventDefault(); }, true);
+  window.addEventListener('beforeunload', function(e){ if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+  function start(){ init(); build(); buildFmt(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!--SUA-END-->
+<script id="lang-sw-js">(function(){function f(){var n=document.querySelector('nav.tiernav'),b=document.getElementById('btnToc');if(!n||!b)return;b.style.top=(n.getBoundingClientRect().height+8)+'px';}window.addEventListener('load',f);window.addEventListener('resize',f);f();})();</script></body></html>
