@@ -81,7 +81,7 @@
   .brand b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--wine);color:#f3cf7a;font-size:16px}
   .nav ul{display:flex;gap:12px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
   .nav li a{display:block;padding:10px 24px;border-radius:999px;text-decoration:none;font-size:16px;font-weight:700;letter-spacing:.04em;color:#fff;background:linear-gradient(180deg,#ea5148 0%,#c9302c 55%,#b52323 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 5px 0 #8a1c1c,0 9px 16px -4px rgba(120,20,20,.45);text-shadow:0 1px 1px rgba(0,0,0,.3);transform:translateY(0);transition:transform .08s,box-shadow .08s,filter .15s}.nav li a:hover{filter:brightness(1.07);color:#fff;background:linear-gradient(180deg,#ef5d53 0%,#d0362f 55%,#bb2626 100%)}.nav li a:active{transform:translateY(4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 1px 0 #8a1c1c,0 3px 6px -2px rgba(120,20,20,.4)}.nav li a[aria-current]{color:#fff;background:linear-gradient(180deg,#9b2020 0%,#7a1414 55%,#650e0e 100%);box-shadow:inset 0 2px 4px rgba(0,0,0,.35),0 5px 0 #420808,0 9px 16px -4px rgba(70,10,10,.5)}
-  @media (max-width:600px){.nav ul{width:100%}.nav li{flex:1}.nav li a{text-align:center;padding:10px 8px}}
+  @media (max-width:600px){.nav ul{width:100%;gap:8px}.nav li{flex:1 1 auto}.nav li a{text-align:center;padding:10px 12px;white-space:nowrap;font-size:15px;letter-spacing:.02em}}
 .brand .bt{display:flex;flex-direction:column;line-height:1.1}.brand small{font:500 13.5px/1.2 "Be Vietnam Pro",system-ui,sans-serif;color:var(--muted);letter-spacing:.03em;margin-top:4px}
 </style>
 <style id="nut3d">
@@ -101,6 +101,7 @@ nav.tiernav a:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255
   <nav class="nav">
     <a class="brand" href="../index.html"><b>L</b><span class="bt">Luong Dang Blog<small>Nhạc và Sách</small></span></a>
     <ul>
+      <li><a href="../suy-niem/index.html">Suy Niệm</a></li>
       <li><a href="../sach/index.html">Sách</a></li>
       <li><a href="index.html" aria-current="page">Nhạc</a></li>
     </ul>

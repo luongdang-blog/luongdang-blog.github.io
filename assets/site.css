@@ -57,3 +57,4 @@ footer.foot .orn{font-family:"Playfair Display",serif;color:var(--gold);letter-s
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media(max-width:600px){body{font-size:16px}.nav{padding-top:12px}.nav ul{width:100%}.nav li{flex:1}.nav li a{text-align:center;padding:10px 8px}.hero .art{width:62%;opacity:.14}}
+@media(max-width:600px){.nav ul{gap:8px}.nav li{flex:1 1 auto}.nav li a{white-space:nowrap;padding:10px 12px;font-size:15px;letter-spacing:.02em}}

@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=20261216">
+<link rel="stylesheet" href="../assets/site.css?v=20261218">
 <style>
 :root{--accent:var(--slate)}
 .hero h1{max-width:none}
@@ -81,6 +81,7 @@ nav.tiernav a:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255
   <nav class="nav">
     <a class="brand" href="../index.html"><b>L</b><span class="bt">Luong Dang Blog<small data-t="brand">Nhạc và Sách</small></span></a>
     <ul>
+      <li><a href="../suy-niem/index.html" data-t="navReflect">Suy Niệm</a></li>
       <li><a href="index.html" aria-current="page" data-t="navBooks">Sách</a></li>
       <li><a href="../nhac/index.html" data-t="navMusic">Nhạc</a></li>
     </ul>
@@ -124,14 +125,14 @@ const BOOKS = [
 ];
 const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const T={
- vi:{title:'Kệ sách – Luong Dang Blog · Nhạc và Sách',brand:'Nhạc và Sách',navBooks:'Sách',navMusic:'Nhạc',h1:'Kệ sách',
+ vi:{title:'Kệ sách – Luong Dang Blog · Nhạc và Sách',brand:'Nhạc và Sách',navReflect:'Suy Niệm',navBooks:'Sách',navMusic:'Nhạc',h1:'Kệ sách',
   intro:'Tủ sách chọn lọc những tác phẩm có ý tưởng và khái niệm đáng suy ngẫm. Để người đọc hiểu thấu những gì mỗi tác giả muốn gửi gắm, từng cuốn sách ở đây được kể lại qua ba tầng đọc:',
   t1:'<b>Tầng 1 · Câu chuyện</b>Một truyện hư cấu đưa tư tưởng của tác giả vào đời thường, để ý tưởng hiện lên qua nhân vật và cảnh đời.',
   t2:'<b>Tầng 2 · Tóm tắt</b>Những ý tưởng và khái niệm chính của tác giả, cô đọng, sáng rõ, đọc trọn trong một buổi.',
   t3:'<b>Tầng 3 · Tiểu luận</b>Một bản trình bày có hệ thống toàn bộ những khái niệm cốt lõi mà tác giả muốn gửi gắm.',
   hint:'Bấm vào tên sách để bắt đầu đọc.',foot:'© 2026 Luong Dang · Bài viết là phần tóm tắt và diễn giải riêng, không thay thế sách gốc.',
   by:' của ',top:'↑ VỀ ĐẦU TRANG',topLabel:'Về đầu trang'},
- en:{title:'Bookshelf – Luong Dang Blog · Music & Books',brand:'Music & Books',navBooks:'Books',navMusic:'Music',h1:'Bookshelf',
+ en:{title:'Bookshelf – Luong Dang Blog · Music & Books',brand:'Music & Books',navReflect:'Reflections',navBooks:'Books',navMusic:'Music',h1:'Bookshelf',
   intro:'This bookshelf gathers works whose ideas and concepts are worth pondering. So that readers can truly grasp what each author wants to convey, every book here is retold on three reading levels:',
   t1:'<b>Level 1 · The Story</b>A work of fiction that carries the author\u2019s thought into everyday life, so the ideas come alive through characters and scenes.',
   t2:'<b>Level 2 · The Summary</b>The author\u2019s main ideas and concepts, concise and clear, to be read in a single sitting.',
