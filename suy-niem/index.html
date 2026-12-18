@@ -86,15 +86,16 @@ nav.tiernav a:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255
 /* THÊM BÀI MỚI: dùng _nguon/them_tieu_luan.py (tự tạo trang Việt + Anh và chèn dòng vào đây).
    Bài mới nhất ở trên cùng. Mỗi bài ở suy-niem/<dir>/index.html (Việt) và en-index.html (Anh). */
 const ESSAYS = [
+  {"dir": "con-ruoi-trong-mat", "title": "Con ruồi trong mắt", "date": "18/12/2026", "summary": "Tùy bút về sự phức tạp của cái nhìn, viết sau khi xem hai buổi nói chuyện của Thầy Hằng Trường. Vì sao cùng một cuộc đời mà mỗi người nhìn ra một khác, và làm sao để thôi đập những con ruồi nằm ngay trong mắt mình.", "en": "The Fly in the Eye", "enSummary": "A reflection on the complexity of seeing, written after watching two talks by Venerable Hằng Trường. Why each of us sees the same life so differently, and how to stop swatting at the flies that live inside our own eyes."}
 ];
 const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const T={
  vi:{title:'Góc Suy Niệm – Luong Dang Blog',brand:'Nhạc và Sách',navReflect:'Suy Niệm',navBooks:'Sách',navMusic:'Nhạc',h1:'Góc Suy Niệm',
-  intro:'Những trang viết riêng của Luong Dang: điều chiêm nghiệm sau một cuốn sách, một biến cố, một buổi sớm ngồi yên. Chẳng dám dạy ai điều gì, chỉ ghi lại những gì đã nghĩ chín, để tự nhắc mình và để chia sẻ với người đọc cùng tần số.',
+  intro:'Những điều chiêm nghiệm sau khi đọc một cuốn sách, một sự việc, một biến cố, một buổi sớm ngồi yên. Để rồi tự nhắc mình và để chia sẻ với người đọc cùng tần số.',
   hint:'Bấm vào tên bài để đọc.',foot:'© 2026 Luong Dang · Tiểu luận cá nhân.',go:'Đọc bài suy niệm →',
   empty:'Bài suy niệm đầu tiên sẽ sớm được đăng tại đây.',top:'↑ VỀ ĐẦU TRANG',topLabel:'Về đầu trang'},
  en:{title:'Reflections – Luong Dang Blog',brand:'Music & Books',navReflect:'Reflections',navBooks:'Books',navMusic:'Music',h1:'Reflections',
-  intro:'Luong Dang\u2019s personal pages: what stayed with him after a book, an event, a quiet early morning. He would not presume to teach anyone anything; these are simply thoughts that have ripened, written down as a reminder to himself and to share with readers on the same wavelength.',
+  intro:'Reflections that linger after reading a book, after an event, a turning point, a quiet early morning. Written as a reminder to myself, and to share with readers on the same wavelength.',
   hint:'Click an essay title to read.',foot:'© 2026 Luong Dang · Personal essays.',go:'Read the essay →',
   empty:'The first reflection will be posted here soon.',top:'↑ BACK TO TOP',topLabel:'Back to top'}};
 function render(lang){

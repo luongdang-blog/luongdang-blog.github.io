@@ -17,8 +17,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css?v=20261218">
 <style>
-#ldback{display:inline-block;margin:18px 0 6px;padding:12px 22px;border-radius:10px;background:#7a8a05;color:#fff!important;text-decoration:none;font:700 18px/1.2 "Be Vietnam Pro",Arial,sans-serif;letter-spacing:.03em}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 6px}
+#ldback{display:inline-block;padding:12px 22px;border-radius:10px;background:#7a8a05;color:#fff!important;text-decoration:none;font:700 18px/1.2 "Be Vietnam Pro",Arial,sans-serif;letter-spacing:.03em}
 #ldback:hover{background:#8fa10a}
+.langsw{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.langsw a{display:inline-block;min-width:118px;text-align:center;padding:10px 18px;border-radius:10px;background:#111;color:#fff!important;border:2px solid #fff;font:700 21px/1.2 Arial,"Helvetica Neue",Helvetica,sans-serif;text-decoration:none;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.langsw a.on{background:#d32f2f}
 .essay{max-width:860px;margin:10px auto 40px;background:#fffdf7;border:1px solid #ead9b8;border-radius:22px;padding:44px clamp(20px,5vw,60px) 50px}
 .essay h1{margin:0 0 8px;font:700 clamp(34px,5vw,48px)/1.2 "Playfair Display",Georgia,serif;color:#2b1d14}
 .essay .meta{font-size:17px;color:#7a1414;font-weight:600;margin-bottom:26px}
@@ -27,7 +31,7 @@
 .essay .body h2{font:700 28px/1.3 "Playfair Display",Georgia,serif;color:#1f3a34;margin:1.4em 0 .6em}
 .essay .body blockquote{margin:1.2em 0;padding:6px 0 6px 22px;border-left:4px solid #8e1f1f;font-style:italic;color:#4a3a2e}
 .essay .body .sep{text-align:center;color:#b08a4a;letter-spacing:.4em}
-@media(max-width:600px){.essay{padding:28px 18px 34px;border-radius:16px}#ldback{font-size:16px;padding:10px 16px}}
+@media(max-width:600px){.essay{padding:28px 18px 34px;border-radius:16px}#ldback{font-size:16px;padding:10px 16px}.langsw a{min-width:96px;padding:8px 12px;font-size:17px}}
 </style>
 <style id="nut3d">
 #ldback,.toc-btn,#fab-toc,.langsw a{background-image:linear-gradient(180deg,rgba(255,255,255,.32) 0%,rgba(255,255,255,.07) 48%,rgba(0,0,0,.12) 100%)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -2px 0 rgba(0,0,0,.2),0 5px 0 rgba(0,0,0,.34),0 10px 18px -4px rgba(0,0,0,.4)!important;text-shadow:0 1px 1px rgba(0,0,0,.35);transition:transform .08s,box-shadow .08s,filter .15s}
@@ -51,7 +55,7 @@ nav.tiernav a:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255
       <li><a href="../../nhac/index.html">Nhạc</a></li>
     </ul>
   </nav>
-  <a id="ldback" href="../index.html">← TRỞ VỀ GÓC SUY NIỆM</a>
+  <div class="topbar"><a id="ldback" href="../index.html">← TRỞ VỀ GÓC SUY NIỆM</a><div class="langsw" role="group" aria-label="Ngôn ngữ / Language"><a href="index.html" data-lang="vi" class="on">Tiếng Việt</a><a href="en-index.html" data-lang="en">English</a></div><script>document.querySelectorAll(".langsw a").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("ld-lang",a.dataset.lang)}catch(e){}})});try{localStorage.setItem("ld-lang","vi")}catch(e){}</script></div>
   <article class="essay">
     <h1>Con ruồi trong mắt</h1>
     <div class="meta">Luong Dang · 18/12/2026</div>
