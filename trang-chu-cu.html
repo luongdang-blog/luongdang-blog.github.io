@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Góc của Luong Dang: nhạc Việt phối khí hay, tóm tắt và phân tích sách.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luongdang-blog.github.io/">
+<meta property="og:site_name" content="Luong Dang Blog – Nhạc và Sách">
+<meta property="og:title" content="Luong Dang – Nhạc và Sách">
+<meta property="og:description" content="Nhạc Việt phối khí hay, tóm tắt và phân tích sách.">
+<meta property="og:image" content="https://luongdang-blog.github.io/og-blog.jpg?v=1">
+<meta name="twitter:card" content="summary_large_image">
+<title>Luong Dang Blog – Nhạc và Sách</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=20261218">
+<style>
+.hero.home{--accent:var(--wine);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero.home .art{position:static;width:100%;opacity:1;max-width:380px;justify-self:end}
+.rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.room{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
+.room:hover{transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(70,40,30,.5);border-color:var(--c)}
+.room .pic{background:var(--c);aspect-ratio:16/10;display:grid;place-items:center;position:relative}
+.room .pic svg{width:72%;height:auto}
+.room .tag{align-self:flex-start}
+.room .txt{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.room h2{font-size:26px;margin:0}
+.room p{margin:0;color:var(--muted);font-size:15.5px}
+.room .go{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;color:var(--c);font-size:15px}
+.room .go span:last-child{transition:transform .2s}
+.room:hover .go span:last-child{transform:translateX(4px)}
+.r1{--c:var(--wine)}.r2{--c:var(--slate)}.r3{--c:var(--teal)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:40px}
+.about .panel{padding:24px 26px}
+.about h3{font:700 21px/1.2 "Playfair Display",serif;margin:0 0 8px}
+.about p{margin:0;color:var(--muted);font-size:15.5px}
+.about ul{margin:6px 0 0;padding-left:20px;color:var(--muted);font-size:15.5px}
+@media(max-width:900px){.rooms{grid-template-columns:minmax(0,1fr)}.room{flex-direction:row}.room .pic{aspect-ratio:auto;width:38%;flex:none}.room .pic svg{width:80%}}
+@media(max-width:760px){.hero.home{grid-template-columns:minmax(0,1fr)}.hero.home .art{justify-self:center;max-width:300px}.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.room{flex-direction:column}.room .pic{width:auto;aspect-ratio:16/8}.room .pic svg{width:52%}}
+</style>
+<style id="nut3d">
+#ldback,.toc-btn,#fab-toc,.langsw a{background-image:linear-gradient(180deg,rgba(255,255,255,.32) 0%,rgba(255,255,255,.07) 48%,rgba(0,0,0,.12) 100%)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -2px 0 rgba(0,0,0,.2),0 5px 0 rgba(0,0,0,.34),0 10px 18px -4px rgba(0,0,0,.4)!important;text-shadow:0 1px 1px rgba(0,0,0,.35);transition:transform .08s,box-shadow .08s,filter .15s}
+#ldback:hover,.toc-btn:hover,#fab-toc:hover,.langsw a:hover{filter:brightness(1.1)}
+#ldback:active,.toc-btn:active,#fab-toc:active,.langsw a:active{transform:translateY(4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 1px 0 rgba(0,0,0,.34),0 3px 6px -2px rgba(0,0,0,.35)!important}
+nav.tiernav a{background-image:linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.04) 50%,rgba(0,0,0,.14) 100%)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 3px 0 rgba(0,0,0,.4),0 6px 10px -3px rgba(0,0,0,.4)!important;transition:transform .08s,box-shadow .08s,filter .15s}
+nav.tiernav a:hover{filter:brightness(1.12)}
+nav.tiernav a:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 0 rgba(0,0,0,.4)!important}
+.bk .go{background-image:linear-gradient(180deg,#fff7f4 0%,#f9e6e2 52%,#efcfc7 100%)!important;box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(160,80,70,.12),0 5px 0 #d6a398,0 11px 18px -6px rgba(120,60,50,.45)!important;transition:transform .08s,box-shadow .08s,filter .15s}
+.bk .go:hover{filter:brightness(1.03)}
+.bk .go:active{transform:translateY(4px);box-shadow:inset 0 1px 0 #fff,0 1px 0 #d6a398,0 3px 6px -2px rgba(120,60,50,.4)!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav">
+    <a class="brand" href="index.html"><b>L</b><span class="bt">Luong Dang Blog<small>Nhạc và Sách</small></span></a>
+    <ul>
+      <li><a href="suy-niem/index.html">Suy Niệm</a></li>
+      <li><a href="sach/index.html">Sách</a></li>
+      <li><a href="nhac/index.html">Nhạc</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero home">
+    <div>
+      <h1>Nhạc hay và sách quý</h1>
+      <p>Góc nhỏ của Luong Dang: những bản phối nhạc Việt đáng nghe lại, và những cuốn sách được đọc kỹ, viết lại bằng tiếng Việt.</p>
+    </div>
+    <svg class="art" viewBox="0 0 380 300" aria-hidden="true">
+      <defs>
+        <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3cf7a"/><stop offset="1" stop-color="#c99a52"/></linearGradient>
+      </defs>
+      <ellipse cx="190" cy="276" rx="170" ry="14" fill="#000" opacity=".18"/>
+      <!-- sách xếp chồng -->
+      <rect x="40" y="226" width="200" height="40" rx="5" fill="#3f5674"/><rect x="40" y="226" width="200" height="8" rx="4" fill="#5b7398"/>
+      <rect x="52" y="186" width="180" height="40" rx="5" fill="#f7f0e4"/><rect x="52" y="186" width="14" height="40" fill="#b98a4b"/>
+      <rect x="64" y="148" width="166" height="38" rx="5" fill="#2f6f6a"/><rect x="64" y="148" width="166" height="7" rx="3" fill="#4b8f88"/>
+      <!-- đĩa hát -->
+      <circle cx="268" cy="132" r="100" fill="#2a1f1c"/>
+      <circle cx="268" cy="132" r="86" fill="none" stroke="#45352f" stroke-width="1.5"/>
+      <circle cx="268" cy="132" r="72" fill="none" stroke="#45352f" stroke-width="1.5"/>
+      <circle cx="268" cy="132" r="58" fill="none" stroke="#45352f" stroke-width="1.5"/>
+      <path d="M190 92 A90 90 0 0 1 236 46" stroke="rgba(255,255,255,.22)" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <circle cx="268" cy="132" r="34" fill="url(#hg)"/><circle cx="268" cy="132" r="5" fill="#2a1f1c"/>
+      <!-- nốt nhạc -->
+      <g fill="#f3cf7a"><circle cx="70" cy="96" r="11"/><rect x="79" y="40" width="4" height="58"/><path d="M83 40 q24 8 22 30 q-6 -14 -22 -14z"/></g>
+      <g fill="#fbf3e8" opacity=".85"><circle cx="128" cy="64" r="7"/><rect x="134" y="24" width="3" height="42"/></g>
+    </svg>
+  </header>
+
+  <section class="rooms" aria-label="Hai chuyên mục">
+    <a class="room r1" href="nhac/index.html">
+      <div class="pic">
+        <svg viewBox="0 0 200 130" aria-hidden="true">
+          <ellipse cx="100" cy="122" rx="70" ry="6" fill="#000" opacity=".2"/>
+          <circle cx="100" cy="62" r="56" fill="#2a1f1c"/>
+          <circle cx="100" cy="62" r="46" fill="none" stroke="#45352f"/><circle cx="100" cy="62" r="36" fill="none" stroke="#45352f"/>
+          <path d="M56 40 A50 50 0 0 1 82 14" stroke="rgba(255,255,255,.22)" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <circle cx="100" cy="62" r="19" fill="#c98d83"/><circle cx="100" cy="62" r="3" fill="#f7f0e4"/>
+          <g fill="#f3cf7a"><circle cx="170" cy="40" r="7"/><rect x="175" y="6" width="3" height="36"/></g>
+        </svg>
+      </div>
+      <div class="txt">
+        <span class="tag">Hơn 100 bài · cập nhật theo Notion</span>
+        <h2>Nhạc</h2>
+        <p>Tình ca và nhạc xưa Việt Nam qua những bản phối mới: acoustic, ambient, tango, rock, giao hưởng.</p>
+        <div class="go"><span>Vào nghe</span><span>→</span></div>
+      </div>
+    </a>
+
+    <a class="room r2" href="sach/index.html">
+      <div class="pic">
+        <svg viewBox="0 0 200 130" aria-hidden="true">
+          <ellipse cx="100" cy="120" rx="80" ry="6" fill="#000" opacity=".2"/>
+          <path d="M100 30 Q60 18 22 26 V112 Q60 104 100 116Z" fill="#fffaf3"/>
+          <path d="M100 30 Q140 18 178 26 V112 Q140 104 100 116Z" fill="#efe4d2"/>
+          <path d="M100 30 V116" stroke="#c9b79c" stroke-width="2"/>
+          <g stroke="#b5a48b" stroke-width="2" stroke-linecap="round"><path d="M36 46 H86"/><path d="M36 58 H86"/><path d="M36 70 H78"/><path d="M36 82 H86"/><path d="M114 46 H164"/><path d="M114 58 H156"/><path d="M114 70 H164"/></g>
+          <path d="M146 26 V62 l8 -7 l8 7 V26z" fill="#b98a4b"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <span class="tag">Ba tầng đọc · song ngữ Việt – Anh</span>
+        <h2>Sách</h2>
+        <p>Mỗi cuốn kể lại bằng tiếng Việt theo ba tầng: một câu chuyện, một bản tóm tắt 30 phút và bản đầy đủ.</p>
+        <div class="go"><span>Vào đọc</span><span>→</span></div>
+      </div>
+    </a>
+  </section>
+
+  <section class="about">
+    <div class="panel">
+      <h3>Về trang này</h3>
+      <p>Trang được xây dần từng phần. Nhạc đã có đủ danh sách, Sách sẽ lần lượt đăng từng cuốn.</p>
+    </div>
+    <div class="panel">
+      <h3>Đang có và sắp có</h3>
+      <ul>
+        <li>Nhạc: hơn 100 bản phối, xếp theo ABC, tìm có dấu hay không dấu</li>
+        <li>Sách: kệ sách đang được sắp xếp lại, sách mới sẽ sớm đăng</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© 2026 Luong Dang</span>
+    <span class="orn">♪ ✦ ♪</span>
+  </footer>
+</div>
+</body>
+</html>
