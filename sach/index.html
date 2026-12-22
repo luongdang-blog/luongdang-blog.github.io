@@ -123,11 +123,9 @@ nav.tiernav a:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255
 {
 /* THÊM SÁCH MỚI: thư mục sách đặt ở sach/<dir>/ (index.html, tang1.html, tang2.html, en-*.html, img/bia.jpg).
    Chép một dòng bên dưới, đặt LÊN ĐẦU danh sách (sách mới nhất ở trên cùng).
-   Trang mở đầu khi bấm vào sách: sách làm theo 3 TẦNG SUY NIỆM PHẢI có start:'tang2.html' (mở thẳng trang Suy niệm);
-   sách 3 TẦNG TIỂU LUẬN không cần start (index.html đã là trang tiểu luận). Bản tiếng Anh tự mở en-<start>.
    Trang song ngữ: mỗi dòng PHẢI có en (tên sách tiếng Anh) và enAuthor (tên tác giả tiếng Anh). */
 const BOOKS = [
-  {dir:'nho-giao-tran-trong-kim', start:'tang2.html', title:'Nho giáo', author:'Trần Trọng Kim', en:'Confucianism (Nho giáo)', enAuthor:'Trần Trọng Kim'},
+  {dir:'nho-giao-tran-trong-kim', title:'Nho giáo', author:'Trần Trọng Kim', en:'Confucianism (Nho giáo)', enAuthor:'Trần Trọng Kim'},
   {dir:'co-mot-giai-phap-tam-linh-cho-moi-van-de', title:'Có một giải pháp tâm linh cho mọi vấn đề', author:'Wayne W. Dyer', en:"There's a Spiritual Solution to Every Problem", enAuthor:'Wayne W. Dyer'},
   {dir:'7-thoi-quen-cua-nguoi-hieu-qua', title:'7 thói quen của người hiệu quả', author:'Stephen R. Covey', cover:'bia-ke.jpg', en:'The 7 Habits of Highly Effective People', enAuthor:'Stephen R. Covey'},
   {dir:'nhan-sinh-chi-co-mot-viec', title:'Nhân sinh chỉ có một việc', author:'Kim Duy Thuần', en:'The Only Thing in Life', enAuthor:'Jin Weichun'},
@@ -156,7 +154,7 @@ function render(lang){
   document.querySelectorAll('.langsw a').forEach(a=>a.classList.toggle('on',a.dataset.lang===lang));
   const tb=document.getElementById('totop'); if(tb){tb.textContent=L.top; tb.setAttribute('aria-label',L.topLabel);}
   document.getElementById('shelf').innerHTML = BOOKS.map(b=>{
-    const en=lang==='en'&&b.en, st=b.start||'index.html', url=esc(b.dir)+'/'+(en?'en-'+st:st);
+    const en=lang==='en'&&b.en, url=esc(b.dir)+'/'+(en?'en-index.html':'index.html');
     const name=en?esc(b.en)+L.by+esc(b.enAuthor||b.author):esc(b.title)+T.vi.by+esc(b.author);
     return `<article class="bk">
     <a class="cov" href="${url}" tabindex="-1" aria-hidden="true"><img src="${esc(b.dir)}/img/${esc(b.cover||'bia.jpg')}" alt="" loading="lazy"></a>
