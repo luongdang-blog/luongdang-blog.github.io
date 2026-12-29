@@ -29,6 +29,8 @@
 .hero p{max-width:none;opacity:1;font-size:19.5px;line-height:1.6;text-align:justify}
 .hero .art{fill:none;stroke:#1f3a34;stroke-width:2;opacity:.18}
 .hero .hint{margin-top:16px;font-size:18px;opacity:.85}
+.hero .count{display:inline-block;margin-top:14px;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid rgba(31,58,52,.25);box-shadow:0 3px 0 rgba(31,58,52,.18);font-size:18px;color:#1f3a34;text-align:left}
+.hero .count b{font-size:22px;color:#7a1414}
 .shelf{display:flex;flex-direction:column;gap:26px;margin-top:8px}
 .bk{background:#f6eedc;border:1px solid #ead9b8;border-radius:22px;padding:28px 30px 32px;display:flex;flex-direction:column;gap:14px}
 .es h2{margin:0;font:700 clamp(26px,3.2vw,34px)/1.25 "Playfair Display",Georgia,serif;color:#2b1d14}
@@ -79,6 +81,7 @@ nav.tiernav a:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255
     <h1 data-t="h1">Góc Suy Niệm</h1>
     <p data-t="intro">Những điều chiêm nghiệm sau khi đọc một cuốn sách, một sự việc, một biến cố, một buổi sớm ngồi yên. Để rồi tự nhắc mình và để chia sẻ với người đọc cùng tần số.</p>
     <p class="hint" data-t="hint">Bấm vào tên bài để đọc.</p>
+    <p class="count" id="count"></p>
   </header>
 
   <div id="shelf" class="shelf"></div>
@@ -119,6 +122,8 @@ function render(lang){
   const L=T[lang]; document.documentElement.lang=lang; document.title=L.title;
   document.querySelectorAll('[data-t]').forEach(e=>{const v=L[e.dataset.t]; if(v!=null) e.innerHTML=v;});
   document.querySelectorAll('.langsw a').forEach(a=>a.classList.toggle('on',a.dataset.lang===lang));
+  const n=ESSAYS.length, ce=document.getElementById('count');
+  if(ce) ce.innerHTML = lang==='en' ? `<b>${n}</b> ${n===1?'reflection':'reflections'} published` : `Đã đăng <b>${n}</b> bài suy niệm`;
   const tb=document.getElementById('totop'); if(tb){tb.textContent=L.top; tb.setAttribute('aria-label',L.topLabel);}
   document.getElementById('shelf').innerHTML = ESSAYS.length ? ESSAYS.map(e=>{
     const en=lang==='en'&&e.en, url=esc(e.dir)+'/'+(en?'en-index.html':'index.html');
